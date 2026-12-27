@@ -43,6 +43,10 @@ Other props, including `ref`, go to the `<svg>`.
 
 Every icon is a component set whose variants are labelled `Fill=Outline|Solid|Tonal, Style=Sharp|Soft|Round`. The set's description becomes its search tags, and the heading of the frame it sits in becomes its category. An icon with a problem is skipped and keeps its previous version.
 
+## Site
+
+Every push to `main` tests the library and publishes the site to https://alexwydee.github.io/WyDeeIcons/.
+
 ## License
 
 MIT
