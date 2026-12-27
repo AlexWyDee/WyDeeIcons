@@ -1,0 +1,16 @@
+{
+  "name": "04 Box",
+  "component": "Icon04Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1892",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number four",
+    "#4"
+  ]
+}

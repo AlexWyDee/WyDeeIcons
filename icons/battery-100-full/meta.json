@@ -1,0 +1,17 @@
+{
+  "name": "Battery 100 Full",
+  "component": "Battery100Full",
+  "category": "Power",
+  "figmaId": "646:773",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "battery",
+    "power",
+    "charge"
+  ]
+}

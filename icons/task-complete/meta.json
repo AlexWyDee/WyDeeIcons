@@ -1,0 +1,15 @@
+{
+  "name": "Task Complete",
+  "component": "TaskComplete",
+  "category": "General Actions",
+  "figmaId": "1974:127",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "complete task",
+    "checkmark",
+    "finished"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Neutral Face",
+  "component": "NeutralFace",
+  "category": "People",
+  "figmaId": "791:123",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "neutral",
+    "annoyed",
+    "no emotion"
+  ]
+}

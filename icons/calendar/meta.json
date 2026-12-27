@@ -1,0 +1,15 @@
+{
+  "name": "Calendar",
+  "component": "Calendar",
+  "category": "Date & Time",
+  "figmaId": "1:2228",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar"
+  ]
+}

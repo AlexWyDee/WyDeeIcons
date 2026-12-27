@@ -1,0 +1,19 @@
+{
+  "name": "Carrot",
+  "component": "Carrot",
+  "category": "Food & Dining",
+  "figmaId": "815:942",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "food",
+    "vegetable",
+    "legume",
+    "root",
+    "plant"
+  ]
+}

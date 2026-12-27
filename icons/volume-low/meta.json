@@ -1,0 +1,16 @@
+{
+  "name": "Volume Low",
+  "component": "VolumeLow",
+  "category": "Audio",
+  "figmaId": "1:2908",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "volume",
+    "low"
+  ]
+}

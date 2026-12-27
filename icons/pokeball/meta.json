@@ -1,0 +1,19 @@
+{
+  "name": "pokeball",
+  "component": "Pokeball",
+  "category": "Objects",
+  "figmaId": "1:4654",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "pokemon",
+    "pikachu",
+    "capture",
+    "game",
+    "anime"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Person Check",
+  "component": "PersonCheck",
+  "category": "People",
+  "figmaId": "1:2931",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user",
+    "person",
+    "head",
+    "check"
+  ]
+}

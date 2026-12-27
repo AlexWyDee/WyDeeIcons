@@ -1,0 +1,16 @@
+{
+  "name": "Align to Top",
+  "component": "AlignToTop",
+  "category": "Layout",
+  "figmaId": "1:1401",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-top"
+  ]
+}

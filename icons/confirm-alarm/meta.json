@@ -1,0 +1,16 @@
+{
+  "name": "Confirm Alarm",
+  "component": "ConfirmAlarm",
+  "category": "Date & Time",
+  "figmaId": "764:719",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add alarm"
+  ]
+}

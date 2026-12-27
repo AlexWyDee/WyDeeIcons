@@ -1,0 +1,19 @@
+{
+  "name": "Double Chevron Box Up",
+  "component": "DoubleChevronBoxUp",
+  "category": "Arrows",
+  "figmaId": "43:5511",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "box"
+  ]
+}

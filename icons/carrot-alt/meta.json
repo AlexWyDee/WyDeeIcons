@@ -1,0 +1,19 @@
+{
+  "name": "Carrot Alt",
+  "component": "CarrotAlt",
+  "category": "Food & Dining",
+  "figmaId": "815:965",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "food",
+    "vegetable",
+    "legume",
+    "root",
+    "plant"
+  ]
+}

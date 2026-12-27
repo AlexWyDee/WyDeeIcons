@@ -1,0 +1,17 @@
+{
+  "name": "Cloudy Night",
+  "component": "CloudyNight",
+  "category": "Weather & Nature",
+  "figmaId": "702:1513",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "moon",
+    "night time",
+    "weather"
+  ]
+}

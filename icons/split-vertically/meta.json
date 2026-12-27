@@ -1,0 +1,17 @@
+{
+  "name": "Split Vertically",
+  "component": "SplitVertically",
+  "category": "Arrows",
+  "figmaId": "1:352",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "separator-vertical",
+    "expand",
+    "unfold",
+    "split"
+  ]
+}

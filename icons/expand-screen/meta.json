@@ -1,0 +1,17 @@
+{
+  "name": "Expand Screen",
+  "component": "ExpandScreen",
+  "category": "Layout",
+  "figmaId": "1:1031",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "aspect ratio",
+    "full screen",
+    "expand"
+  ]
+}

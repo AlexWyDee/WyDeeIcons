@@ -1,0 +1,18 @@
+{
+  "name": "Daily Routine",
+  "component": "DailyRoutine",
+  "category": "Weather & Nature",
+  "figmaId": "2184:338",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "schedule",
+    "circadian rhythm",
+    "ritual",
+    "habit"
+  ]
+}

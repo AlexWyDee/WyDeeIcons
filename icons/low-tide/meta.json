@@ -1,0 +1,21 @@
+{
+  "name": "Low Tide",
+  "component": "LowTide",
+  "category": "Weather & Nature",
+  "figmaId": "2609:223",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "waves",
+    "surf",
+    "weather",
+    "sport",
+    "shred",
+    "gnarly",
+    "beach"
+  ]
+}

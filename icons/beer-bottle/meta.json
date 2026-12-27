@@ -1,0 +1,17 @@
+{
+  "name": "Beer Bottle",
+  "component": "BeerBottle",
+  "category": "Objects",
+  "figmaId": "698:175",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "glass bottle",
+    "beer",
+    "alcohol"
+  ]
+}

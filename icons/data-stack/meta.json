@@ -1,0 +1,17 @@
+{
+  "name": "Data Stack",
+  "component": "DataStack",
+  "category": "Data",
+  "figmaId": "1:3778",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "stack",
+    "apps",
+    "data"
+  ]
+}

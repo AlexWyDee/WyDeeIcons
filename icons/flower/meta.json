@@ -1,0 +1,18 @@
+{
+  "name": "Flower",
+  "component": "Flower",
+  "category": "Objects",
+  "figmaId": "575:345",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "plants",
+    "nature",
+    "environment",
+    "beauty"
+  ]
+}

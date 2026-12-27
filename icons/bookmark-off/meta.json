@@ -1,0 +1,16 @@
+{
+  "name": "Bookmark Off",
+  "component": "BookmarkOff",
+  "category": "General Actions",
+  "figmaId": "1:2020",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bookmark",
+    "save off"
+  ]
+}

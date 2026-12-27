@@ -1,0 +1,15 @@
+{
+  "name": "Bolt",
+  "component": "Bolt",
+  "category": "Power",
+  "figmaId": "1:4033",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "energy charge"
+  ]
+}

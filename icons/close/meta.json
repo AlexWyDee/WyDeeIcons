@@ -1,0 +1,16 @@
+{
+  "name": "Close",
+  "component": "Close",
+  "category": "General Actions",
+  "figmaId": "1:2657",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "x",
+    "close",
+    "cancel",
+    "no"
+  ]
+}

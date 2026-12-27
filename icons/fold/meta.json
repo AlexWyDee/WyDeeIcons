@@ -1,0 +1,16 @@
+{
+  "name": "Fold",
+  "component": "Fold",
+  "category": "Arrows",
+  "figmaId": "1:2895",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "fold",
+    "collapse",
+    "compress"
+  ]
+}

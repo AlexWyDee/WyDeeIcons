@@ -1,0 +1,14 @@
+{
+  "name": "Quarter Lines Horizontal",
+  "component": "QuarterLinesHorizontal",
+  "category": "Layout",
+  "figmaId": "1:1340",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout",
+    "quarter horizontal lines"
+  ]
+}

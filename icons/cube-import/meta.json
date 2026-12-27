@@ -1,0 +1,16 @@
+{
+  "name": "Cube Import",
+  "component": "CubeImport",
+  "category": "Data",
+  "figmaId": "406:2423",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package import alt",
+    "cube"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Capital",
+  "component": "Capital",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "814:917",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "government",
+    "capital"
+  ]
+}

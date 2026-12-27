@@ -1,0 +1,16 @@
+{
+  "name": "Magic Wand",
+  "component": "MagicWand",
+  "category": "AI Related",
+  "figmaId": "6:37",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "auto",
+    "adjustments"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Hourglass",
+  "component": "Hourglass",
+  "category": "Date & Time",
+  "figmaId": "1:4594",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "empty",
+    "time",
+    "wait",
+    "loading",
+    "glass"
+  ]
+}

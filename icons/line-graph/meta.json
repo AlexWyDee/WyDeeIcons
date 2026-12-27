@@ -1,0 +1,16 @@
+{
+  "name": "Line Graph",
+  "component": "LineGraph",
+  "category": "Data",
+  "figmaId": "1:3448",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data visualization",
+    "graph"
+  ]
+}

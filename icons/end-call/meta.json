@@ -1,0 +1,22 @@
+{
+  "name": "End Call",
+  "component": "EndCall",
+  "category": "Communication",
+  "figmaId": "1:1121",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "x",
+    "end",
+    "close",
+    "hang up",
+    "block"
+  ]
+}

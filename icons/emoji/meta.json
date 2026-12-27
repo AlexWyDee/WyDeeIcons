@@ -1,0 +1,17 @@
+{
+  "name": "Emoji",
+  "component": "Emoji",
+  "category": "People",
+  "figmaId": "834:90",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "react",
+    "smile",
+    "face"
+  ]
+}

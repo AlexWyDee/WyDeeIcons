@@ -1,0 +1,17 @@
+{
+  "name": "Write Code Box",
+  "component": "WriteCodeBox",
+  "category": "Development",
+  "figmaId": "43:5705",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "terminal",
+    "code box"
+  ]
+}

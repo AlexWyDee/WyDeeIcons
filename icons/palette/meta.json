@@ -1,0 +1,16 @@
+{
+  "name": "Palette",
+  "component": "Palette",
+  "category": "Objects",
+  "figmaId": "1:4410",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "paint",
+    "color"
+  ]
+}

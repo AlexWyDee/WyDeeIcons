@@ -1,0 +1,17 @@
+{
+  "name": "Rombus AI",
+  "component": "RombusAI",
+  "category": "AI Related",
+  "figmaId": "586:55936",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "shape"
+  ]
+}

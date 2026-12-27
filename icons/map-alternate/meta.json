@@ -1,0 +1,17 @@
+{
+  "name": "Map Alternate",
+  "component": "MapAlternate",
+  "category": "World & Navigation",
+  "figmaId": "519:63",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "navigation",
+    "guide",
+    "travel"
+  ]
+}

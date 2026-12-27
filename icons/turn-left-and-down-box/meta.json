@@ -1,0 +1,18 @@
+{
+  "name": "Turn Left and Down Box",
+  "component": "TurnLeftAndDownBox",
+  "category": "Arrows",
+  "figmaId": "43:5621",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "turn",
+    "direction",
+    "navigation"
+  ]
+}

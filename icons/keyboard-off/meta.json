@@ -1,0 +1,20 @@
+{
+  "name": "keyboard off",
+  "component": "KeyboardOff",
+  "category": "Devices",
+  "figmaId": "1:4842",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "keys",
+    "type",
+    "write",
+    "device",
+    "off",
+    "disconnected"
+  ]
+}

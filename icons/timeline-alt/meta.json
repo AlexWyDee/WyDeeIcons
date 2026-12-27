@@ -1,0 +1,19 @@
+{
+  "name": "Timeline Alt",
+  "component": "TimelineAlt",
+  "category": "Data",
+  "figmaId": "824:115",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "project",
+    "time",
+    "progression",
+    "track",
+    "deadline"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Bed Alt",
+  "component": "BedAlt",
+  "category": "Objects",
+  "figmaId": "698:228",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "sleep",
+    "bedtime",
+    "slumber",
+    "room",
+    "night time"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Collapse Box",
+  "component": "CollapseBox",
+  "category": "Arrows",
+  "figmaId": "43:5742",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "diagonal-minimize",
+    "collapse box"
+  ]
+}

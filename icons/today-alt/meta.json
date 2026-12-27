@@ -1,0 +1,16 @@
+{
+  "name": "Today Alt",
+  "component": "TodayAlt",
+  "category": "Date & Time",
+  "figmaId": "1:2436",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "event"
+  ]
+}

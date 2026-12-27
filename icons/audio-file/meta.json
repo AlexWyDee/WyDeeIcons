@@ -1,0 +1,19 @@
+{
+  "name": "Audio File",
+  "component": "AudioFile",
+  "category": "Docs",
+  "figmaId": "2595:182",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "mp3",
+    "wav",
+    "mp4",
+    "song",
+    "sound recording"
+  ]
+}

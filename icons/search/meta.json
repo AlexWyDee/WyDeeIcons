@@ -1,0 +1,15 @@
+{
+  "name": "Search",
+  "component": "Search",
+  "category": "General Actions",
+  "figmaId": "1:2280",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "search",
+    "query",
+    "investigate"
+  ]
+}

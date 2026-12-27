@@ -1,0 +1,16 @@
+{
+  "name": "Stop Box",
+  "component": "StopBox",
+  "category": "Playback",
+  "figmaId": "2656:425",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media play",
+    "playback"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bookmark Add",
+  "component": "BookmarkAdd",
+  "category": "General Actions",
+  "figmaId": "661:2519",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bookmark",
+    "save"
+  ]
+}

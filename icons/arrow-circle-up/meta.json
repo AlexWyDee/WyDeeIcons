@@ -1,0 +1,19 @@
+{
+  "name": "Arrow Circle Up",
+  "component": "ArrowCircleUp",
+  "category": "Arrows",
+  "figmaId": "803:788",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "circle"
+  ]
+}

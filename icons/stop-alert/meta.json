@@ -1,0 +1,17 @@
+{
+  "name": "Stop Alert",
+  "component": "StopAlert",
+  "category": "Alerting",
+  "figmaId": "1:1968",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "stop",
+    "warning",
+    "alert"
+  ]
+}

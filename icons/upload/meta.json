@@ -1,0 +1,13 @@
+{
+  "name": "Upload",
+  "component": "Upload",
+  "category": "Data",
+  "figmaId": "1:3013",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "upload"
+  ]
+}

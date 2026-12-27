@@ -1,0 +1,16 @@
+{
+  "name": "Bookmark Saved",
+  "component": "BookmarkSaved",
+  "category": "General Actions",
+  "figmaId": "684:134",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bookmark",
+    "save"
+  ]
+}

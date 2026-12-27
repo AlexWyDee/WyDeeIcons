@@ -1,0 +1,15 @@
+{
+  "name": "Tune",
+  "component": "Tune",
+  "category": "Settings",
+  "figmaId": "1:2637",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "tune",
+    "settings",
+    "preferences"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Chevron Box Up",
+  "component": "ChevronBoxUp",
+  "category": "Arrows",
+  "figmaId": "803:895",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "box"
+  ]
+}

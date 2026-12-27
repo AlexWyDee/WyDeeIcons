@@ -1,0 +1,16 @@
+{
+  "name": "03 Box",
+  "component": "Icon03Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1884",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number three",
+    "#3"
+  ]
+}

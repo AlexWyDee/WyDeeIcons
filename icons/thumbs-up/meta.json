@@ -1,0 +1,21 @@
+{
+  "name": "Thumbs Up",
+  "component": "ThumbsUp",
+  "category": "General Actions",
+  "figmaId": "426:2451",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "agree",
+    "like",
+    "thumbs up",
+    "yes",
+    "confirm",
+    "rate",
+    "hand"
+  ]
+}

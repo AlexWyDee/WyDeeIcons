@@ -1,0 +1,16 @@
+{
+  "name": "Snail",
+  "component": "Snail",
+  "category": "Objects",
+  "figmaId": "1986:73",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "slow",
+    "slo-mo",
+    "pace",
+    "speed"
+  ]
+}

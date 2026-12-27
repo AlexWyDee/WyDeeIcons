@@ -1,0 +1,19 @@
+{
+  "name": "School",
+  "component": "School",
+  "category": "Objects",
+  "figmaId": "1:3081",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "school",
+    "education",
+    "graduate",
+    "learn",
+    "student"
+  ]
+}

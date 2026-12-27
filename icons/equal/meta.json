@@ -1,0 +1,15 @@
+{
+  "name": "Equal",
+  "component": "Equal",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:3570",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "equal",
+    "math",
+    "operation"
+  ]
+}

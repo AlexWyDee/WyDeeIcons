@@ -1,0 +1,17 @@
+{
+  "name": "Clipboard",
+  "component": "Clipboard",
+  "category": "Docs",
+  "figmaId": "1:515",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "clipboard",
+    "copy",
+    "paste"
+  ]
+}

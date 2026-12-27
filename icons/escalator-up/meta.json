@@ -1,0 +1,17 @@
+{
+  "name": "Escalator Up",
+  "component": "EscalatorUp",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "600:4383",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "building",
+    "travel",
+    "floors"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Log In Alt",
+  "component": "LogInAlt",
+  "category": "General Actions",
+  "figmaId": "319:2506",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "enter",
+    "sign in"
+  ]
+}

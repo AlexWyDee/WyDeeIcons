@@ -1,0 +1,19 @@
+{
+  "name": "Delete Archive",
+  "component": "DeleteArchive",
+  "category": "Objects",
+  "figmaId": "785:3149",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "remove",
+    "destroy",
+    "archive",
+    "store",
+    "hide"
+  ]
+}

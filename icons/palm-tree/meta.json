@@ -1,0 +1,19 @@
+{
+  "name": "Palm Tree",
+  "component": "PalmTree",
+  "category": "Weather & Nature",
+  "figmaId": "762:631",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "nature",
+    "west coast",
+    "beach",
+    "vacation",
+    "tropical"
+  ]
+}

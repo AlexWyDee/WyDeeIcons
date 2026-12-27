@@ -1,0 +1,20 @@
+{
+  "name": "Split Vertically Box",
+  "component": "SplitVerticallyBox",
+  "category": "Arrows",
+  "figmaId": "43:5540",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "separator-vertical",
+    "expand",
+    "unfold",
+    "split",
+    "box"
+  ]
+}

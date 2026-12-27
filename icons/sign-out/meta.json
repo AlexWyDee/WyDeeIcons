@@ -1,0 +1,17 @@
+{
+  "name": "Sign Out",
+  "component": "SignOut",
+  "category": "General Actions",
+  "figmaId": "2200:66",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "log out",
+    "leave",
+    "exit",
+    "vacate user",
+    "account"
+  ]
+}

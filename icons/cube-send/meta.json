@@ -1,0 +1,16 @@
+{
+  "name": "Cube Send",
+  "component": "CubeSend",
+  "category": "Data",
+  "figmaId": "1:3664",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package export",
+    "cube"
+  ]
+}

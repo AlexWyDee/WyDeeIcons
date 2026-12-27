@@ -1,0 +1,19 @@
+{
+  "name": "Franc Circle",
+  "component": "FrancCircle",
+  "category": "Monetary",
+  "figmaId": "767:1233",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "france",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

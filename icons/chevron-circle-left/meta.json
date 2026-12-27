@@ -1,0 +1,19 @@
+{
+  "name": "Chevron Circle Left",
+  "component": "ChevronCircleLeft",
+  "category": "Arrows",
+  "figmaId": "803:991",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "circle"
+  ]
+}

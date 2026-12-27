@@ -1,0 +1,17 @@
+{
+  "name": "Man",
+  "component": "Man",
+  "category": "People",
+  "figmaId": "792:174",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "male",
+    "mens bathroom",
+    "boys"
+  ]
+}

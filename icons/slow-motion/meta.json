@@ -1,0 +1,19 @@
+{
+  "name": "Slow Motion",
+  "component": "SlowMotion",
+  "category": "Playback",
+  "figmaId": "1973:119",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "motion",
+    "speed",
+    "slow",
+    "editing",
+    "action",
+    "video",
+    "playpack"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Collapse",
+  "component": "Collapse",
+  "category": "Arrows",
+  "figmaId": "1:326",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "diagonal-minimize",
+    "collapse"
+  ]
+}

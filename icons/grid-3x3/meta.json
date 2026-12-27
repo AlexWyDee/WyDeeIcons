@@ -1,0 +1,17 @@
+{
+  "name": "Grid 3x3",
+  "component": "Grid3x3",
+  "category": "Layout",
+  "figmaId": "1:1216",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "grid",
+    "split 3x3"
+  ]
+}

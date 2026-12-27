@@ -1,0 +1,15 @@
+{
+  "name": "Pipeline Success",
+  "component": "PipelineSuccess",
+  "category": "Writing",
+  "figmaId": "603:2801",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "complete"
+  ]
+}

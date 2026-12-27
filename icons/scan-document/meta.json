@@ -1,0 +1,17 @@
+{
+  "name": "Scan Document",
+  "component": "ScanDocument",
+  "category": "Docs",
+  "figmaId": "1:584",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "page-break",
+    "scan"
+  ]
+}

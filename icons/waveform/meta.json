@@ -1,0 +1,17 @@
+{
+  "name": "Waveform",
+  "component": "Waveform",
+  "category": "Audio",
+  "figmaId": "698:1215",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "audio",
+    "sound",
+    "wave",
+    "noise",
+    "signal waveform"
+  ]
+}

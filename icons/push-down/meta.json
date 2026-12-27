@@ -1,0 +1,16 @@
+{
+  "name": "Push Down",
+  "component": "PushDown",
+  "category": "Arrows",
+  "figmaId": "1:272",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

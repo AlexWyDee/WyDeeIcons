@@ -1,0 +1,16 @@
+{
+  "name": "Wine Glass",
+  "component": "WineGlass",
+  "category": "Objects",
+  "figmaId": "1:5204",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "wine glass",
+    "drink"
+  ]
+}

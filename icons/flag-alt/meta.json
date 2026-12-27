@@ -1,0 +1,16 @@
+{
+  "name": "Flag Alt",
+  "component": "FlagAlt",
+  "category": "Objects",
+  "figmaId": "1:5123",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "marker",
+    "goal 2"
+  ]
+}

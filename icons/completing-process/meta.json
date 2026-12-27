@@ -1,0 +1,16 @@
+{
+  "name": "Completing Process",
+  "component": "CompletingProcess",
+  "category": "Misc",
+  "figmaId": "698:1237",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "complete",
+    "check",
+    "success",
+    "load"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Minimize",
+  "component": "Minimize",
+  "category": "General Actions",
+  "figmaId": "1:3235",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "minimize",
+    "collapse"
+  ]
+}

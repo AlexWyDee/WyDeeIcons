@@ -1,0 +1,13 @@
+{
+  "name": "Biomarker",
+  "component": "Biomarker",
+  "category": "Data",
+  "figmaId": "931:53",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "biomarker expression mask"
+  ]
+}

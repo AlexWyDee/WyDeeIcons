@@ -1,0 +1,16 @@
+{
+  "name": "Pull Down",
+  "component": "PullDown",
+  "category": "Arrows",
+  "figmaId": "1:248",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

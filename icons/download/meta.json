@@ -1,0 +1,13 @@
+{
+  "name": "Download",
+  "component": "Download",
+  "category": "Data",
+  "figmaId": "1:2503",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "download"
+  ]
+}

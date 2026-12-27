@@ -1,0 +1,16 @@
+{
+  "name": "Bi-directional Turn",
+  "component": "BiDirectionalTurn",
+  "category": "Arrows",
+  "figmaId": "1:303",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "turn",
+    "direction",
+    "navigation"
+  ]
+}

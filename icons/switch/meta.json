@@ -1,0 +1,14 @@
+{
+  "name": "Switch",
+  "component": "Switch",
+  "category": "Arrows",
+  "figmaId": "1:338",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "double arrow",
+    "switch"
+  ]
+}

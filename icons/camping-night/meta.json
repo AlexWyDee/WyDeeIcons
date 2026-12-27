@@ -1,0 +1,19 @@
+{
+  "name": "Camping Night",
+  "component": "CampingNight",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "751:308",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "book",
+    "notes",
+    "generate"
+  ]
+}

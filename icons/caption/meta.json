@@ -1,0 +1,16 @@
+{
+  "name": "Caption",
+  "component": "Caption",
+  "category": "Layout",
+  "figmaId": "1:1514",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "text caption",
+    "content block"
+  ]
+}

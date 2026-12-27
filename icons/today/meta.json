@@ -1,0 +1,16 @@
+{
+  "name": "Today",
+  "component": "Today",
+  "category": "Date & Time",
+  "figmaId": "1:2458",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "day"
+  ]
+}

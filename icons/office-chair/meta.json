@@ -1,0 +1,19 @@
+{
+  "name": "Office Chair",
+  "component": "OfficeChair",
+  "category": "Objects",
+  "figmaId": "512:839",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "office",
+    "work place",
+    "desk",
+    "chair",
+    "admin"
+  ]
+}

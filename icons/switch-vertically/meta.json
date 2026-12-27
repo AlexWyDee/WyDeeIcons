@@ -1,0 +1,15 @@
+{
+  "name": "Switch Vertically",
+  "component": "SwitchVertically",
+  "category": "Arrows",
+  "figmaId": "1:366",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "double arrow",
+    "switch-vertical",
+    "bi-directional"
+  ]
+}

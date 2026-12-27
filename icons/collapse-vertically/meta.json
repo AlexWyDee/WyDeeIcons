@@ -1,0 +1,16 @@
+{
+  "name": "Collapse Vertically",
+  "component": "CollapseVertically",
+  "category": "Arrows",
+  "figmaId": "64:2515",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "collapse",
+    "fold"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Brightness",
+  "component": "Brightness",
+  "category": "Misc",
+  "figmaId": "1:2326",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "brightness full"
+  ]
+}

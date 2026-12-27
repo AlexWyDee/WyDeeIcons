@@ -1,0 +1,13 @@
+{
+  "name": "Typography",
+  "component": "Typography",
+  "category": "Writing",
+  "figmaId": "655:2466",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "text"
+  ]
+}

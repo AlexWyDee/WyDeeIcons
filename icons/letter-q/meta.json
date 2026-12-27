@@ -1,0 +1,18 @@
+{
+  "name": "Letter Q",
+  "component": "LetterQ",
+  "category": "Letters",
+  "figmaId": "2205:543",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "alphabet",
+    "romanic",
+    "type",
+    "lettering"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Box",
+  "component": "Box",
+  "category": "Objects",
+  "figmaId": "1:4927",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package",
+    "ship",
+    "cube"
+  ]
+}

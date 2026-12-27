@@ -1,0 +1,16 @@
+{
+  "name": "Table Rows",
+  "component": "TableRows",
+  "category": "Data",
+  "figmaId": "209:2408",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "table",
+    "data",
+    "metadata",
+    "database"
+  ]
+}

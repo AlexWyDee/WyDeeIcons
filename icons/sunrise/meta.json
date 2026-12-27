@@ -1,0 +1,16 @@
+{
+  "name": "Sunrise",
+  "component": "Sunrise",
+  "category": "Weather & Nature",
+  "figmaId": "751:331",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "weather",
+    "sunrise",
+    "astrological",
+    "dawk"
+  ]
+}

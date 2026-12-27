@@ -1,0 +1,19 @@
+{
+  "name": "Move Up",
+  "component": "MoveUp",
+  "category": "General Actions",
+  "figmaId": "1989:112",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shift",
+    "move",
+    "reorder",
+    "adjust",
+    "nudge"
+  ]
+}

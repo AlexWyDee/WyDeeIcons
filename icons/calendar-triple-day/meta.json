@@ -1,0 +1,16 @@
+{
+  "name": "Calendar Triple Day",
+  "component": "CalendarTripleDay",
+  "category": "Date & Time",
+  "figmaId": "2238:183",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar view",
+    "three days"
+  ]
+}

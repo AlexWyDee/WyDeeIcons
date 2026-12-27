@@ -1,0 +1,15 @@
+{
+  "name": "Pipeline Failure",
+  "component": "PipelineFailure",
+  "category": "Writing",
+  "figmaId": "603:2806",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "issue"
+  ]
+}

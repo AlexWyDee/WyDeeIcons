@@ -1,0 +1,16 @@
+{
+  "name": "Round Beaker",
+  "component": "RoundBeaker",
+  "category": "Objects",
+  "figmaId": "2328:167",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "lab",
+    "science"
+  ]
+}

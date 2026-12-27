@@ -1,0 +1,15 @@
+{
+  "name": "Alt",
+  "component": "Alt",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1157:574",
+  "width": 27,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key",
+    "alt",
+    "word"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Dollar Alt",
+  "component": "DollarAlt",
+  "category": "Monetary",
+  "figmaId": "767:1161",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "america",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Purchase Receipt",
+  "component": "PurchaseReceipt",
+  "category": "Misc",
+  "figmaId": "832:75",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "record"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Fingerprint",
+  "component": "Fingerprint",
+  "category": "Misc",
+  "figmaId": "1:4007",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "touch id"
+  ]
+}

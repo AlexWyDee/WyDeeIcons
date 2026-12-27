@@ -1,0 +1,16 @@
+{
+  "name": "Speedometer Alt",
+  "component": "SpeedometerAlt",
+  "category": "Misc",
+  "figmaId": "698:1244",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "speed",
+    "gauge",
+    "measure",
+    "fast"
+  ]
+}

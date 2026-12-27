@@ -1,52 +1,47 @@
 # WyDee Icons
 
-A React icon library with ~950 pictogram icons and ~6,900 total variants across three styles and three fills.
-
-## Installation
-
-```bash
-npm install wydee-icons
-# or
-yarn add wydee-icons
-# or
-pnpm add wydee-icons
-```
-
-React 17+ is required as a peer dependency.
+A React icon library with over 1,000 icons. Every icon comes in three shapes (sharp, soft, round), and most come in three fills (outline, solid, tonal).
 
 ## Usage
 
+Pick a shape by choosing the import path, then use it across your app:
+
 ```tsx
-import { Arrow, Sparkle, Search } from 'wydee-icons';
+import { Home, Search } from 'wydee-icons/round'; // or /sharp, /soft
 
-// Standard icon — style + fill props
-<Arrow style="Round" fill="Solid" />
-
-// Outline-only icon — style prop only
-<Sparkle style="Soft" />
-
-// With extra SVG props
-<Search style="Sharp" fill="Tonal" className="w-5 h-5" aria-label="Search" />
+<Home />
+<Home fill="solid" />
+<Home fill="tonal" secondaryColor="#7aa7ff" />
+<Search size={32} aria-label="Search" />
 ```
 
-All extra props (`className`, `onClick`, `aria-label`, etc.) are forwarded to the underlying `<svg>` element.
+Icons take the surrounding text color. Requires React 17 or later. The package is ESM only.
 
-## Props
+| Prop | Default | Notes |
+|---|---|---|
+| `fill` | `'outline'` | `'outline'`, `'solid'` or `'tonal'`. Outline-only icons reject the others in TypeScript. |
+| `size` | `24` | Height, as a number or CSS length. Wide icons keep their proportions. |
+| `secondaryColor` | icon color | Color of the lighter layers in tonal icons. |
+| `secondaryOpacity` | as drawn | Becomes `1` when `secondaryColor` is set. |
+| `title` | none | Accessible name. Icons without a `title` or `aria-label` are hidden from screen readers. |
 
-### Standard icons
+Other props, including `ref`, go to the `<svg>`.
 
-| Prop | Type | Default | Options |
-|------|------|---------|---------|
-| `style` | `Style` | `'Sharp'` | `'Sharp'` \| `'Soft'` \| `'Round'` |
-| `fill` | `Fill` | `'Outline'` | `'Outline'` \| `'Solid'` \| `'Tonal'` |
+## How it works
 
-### Outline-only icons
+- `icons/<name>/` holds one cleaned SVG per variant plus `meta.json`. Figma is the source; don't edit these by hand.
+- `npm run sync` updates `icons/` from the Figma library and lists anything that needs fixing there. `npm run sync -- --check` only reports.
+- `npm run build` checks the set is complete, generates the components and compiles them to `dist/`.
+- `npm test` builds, then runs the tests and type checks.
+- `npm run site` runs the website in `site/`: a home page and a searchable library of every icon. `npm run site:build` builds it to `site/dist/`.
 
-| Prop | Type | Default | Options |
-|------|------|---------|---------|
-| `style` | `Style` | `'Sharp'` | `'Sharp'` \| `'Soft'` \| `'Round'` |
+## Syncing from Figma
 
-These icons only exist in the Outline fill and do not accept a `fill` prop.
+1. In Figma, open **Settings → Security → Personal access tokens** and create a token with the **File content: read** scope.
+2. Create a file named `.env` in this folder containing `FIGMA_TOKEN=` followed by the token. Git ignores this file; never commit or share it.
+3. Run `npm run sync`, check the changes with `git diff`, then run `npm test`.
+
+Every icon is a component set whose variants are labelled `Fill=Outline|Solid|Tonal, Style=Sharp|Soft|Round`. The set's description becomes its search tags, and the heading of the frame it sits in becomes its category. An icon with a problem is skipped and keeps its previous version.
 
 ## License
 

@@ -1,0 +1,15 @@
+{
+  "name": "Square Bracket",
+  "component": "SquareBracket",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "605:196",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "operation",
+    "math",
+    "parenthesis"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "07 Box",
+  "component": "Icon07Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1842",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number seven",
+    "#7"
+  ]
+}

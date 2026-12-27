@@ -1,0 +1,16 @@
+{
+  "name": "Zoom Out",
+  "component": "ZoomOut",
+  "category": "General Actions",
+  "figmaId": "789:85",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "zoom out",
+    "shrink area",
+    "view",
+    "smaller"
+  ]
+}

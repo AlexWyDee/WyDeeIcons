@@ -1,0 +1,16 @@
+{
+  "name": "Equal Off",
+  "component": "EqualOff",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:3577",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "does not equal",
+    "off",
+    "operation",
+    "math"
+  ]
+}

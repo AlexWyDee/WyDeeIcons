@@ -1,0 +1,13 @@
+{
+  "name": "Check List",
+  "component": "CheckList",
+  "category": "Writing",
+  "figmaId": "1:3017",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "list check"
+  ]
+}

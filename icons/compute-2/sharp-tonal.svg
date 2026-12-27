@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path opacity="0.3" fill-rule="evenodd" d="M21 3H3v18h18z"/>
+  <path d="M6.5 19H5v-1.5h1.5z"/>
+  <path d="M10.894 19H9.083v-1.5h1.81z"/>
+  <path d="M14.917 19h-1.75v-1.5h1.75z"/>
+  <path d="M19 19h-1.5v-1.5H19z"/>
+  <path fill-rule="evenodd" d="M15 15H9V9h6zm-4.5-4.5v3h3v-3z"/>
+  <path d="M6.5 14.917H5v-1.533h1.5z"/>
+  <path d="M19 14.917h-1.5v-1.533H19z"/>
+  <path d="M6.5 10.691H5V9.083h1.5z"/>
+  <path d="M19 10.632h-1.5V9.083H19z"/>
+  <path d="M6.5 6.5H5V5h1.5z"/>
+  <path d="M10.894 6.5H9.083V5h1.81z"/>
+  <path d="M14.917 6.5h-1.75V5h1.75z"/>
+  <path d="M19 6.5h-1.5V5H19z"/>
+</svg>

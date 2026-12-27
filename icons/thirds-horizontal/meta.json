@@ -1,0 +1,16 @@
+{
+  "name": "Thirds Horizontal",
+  "component": "ThirdsHorizontal",
+  "category": "Layout",
+  "figmaId": "1:1582",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "third horizontal"
+  ]
+}

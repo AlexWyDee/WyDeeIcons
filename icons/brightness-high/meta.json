@@ -1,0 +1,17 @@
+{
+  "name": "Brightness High",
+  "component": "BrightnessHigh",
+  "category": "Weather & Nature",
+  "figmaId": "1:2856",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "brightness",
+    "sun",
+    "maximum"
+  ]
+}

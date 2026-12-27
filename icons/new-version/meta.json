@@ -1,0 +1,17 @@
+{
+  "name": "New Version",
+  "component": "NewVersion",
+  "category": "General Actions",
+  "figmaId": "946:183",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "copy",
+    "duplicate",
+    "stack 3"
+  ]
+}

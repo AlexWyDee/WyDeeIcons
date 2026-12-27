@@ -1,0 +1,17 @@
+{
+  "name": "Wallet",
+  "component": "Wallet",
+  "category": "Objects",
+  "figmaId": "753:369",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cards",
+    "money",
+    "purse"
+  ]
+}

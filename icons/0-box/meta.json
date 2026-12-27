@@ -1,0 +1,16 @@
+{
+  "name": "0 Box",
+  "component": "Icon0Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1714",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number zero",
+    "#0"
+  ]
+}

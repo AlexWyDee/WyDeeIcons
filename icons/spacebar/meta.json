@@ -1,0 +1,13 @@
+{
+  "name": "Spacebar",
+  "component": "Spacebar",
+  "category": "Writing",
+  "figmaId": "1:3120",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "spacebar"
+  ]
+}

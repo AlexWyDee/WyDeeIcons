@@ -1,0 +1,17 @@
+{
+  "name": "Gift Alt 2",
+  "component": "GiftAlt2",
+  "category": "Objects",
+  "figmaId": "629:1000",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "present",
+    "reward",
+    "birthday"
+  ]
+}

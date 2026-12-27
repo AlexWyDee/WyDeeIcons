@@ -1,0 +1,18 @@
+{
+  "name": "Copy Document",
+  "component": "CopyDocument",
+  "category": "Docs",
+  "figmaId": "1:713",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "documents",
+    "files",
+    "copy",
+    "duplicate"
+  ]
+}

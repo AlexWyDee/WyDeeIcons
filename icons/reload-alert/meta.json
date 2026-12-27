@@ -1,0 +1,18 @@
+{
+  "name": "Reload Alert",
+  "component": "ReloadAlert",
+  "category": "Arrows",
+  "figmaId": "1:380",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "reload",
+    "restart",
+    "refresh",
+    "alert",
+    "warning"
+  ]
+}

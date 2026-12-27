@@ -1,0 +1,17 @@
+{
+  "name": "Corner Drag Bottom Left",
+  "component": "CornerDragBottomLeft",
+  "category": "Misc",
+  "figmaId": "2181:196",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "window",
+    "resize",
+    "adjust",
+    "responsive",
+    "anchor"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Pause Box",
+  "component": "PauseBox",
+  "category": "Playback",
+  "figmaId": "2656:400",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media play",
+    "playback"
+  ]
+}

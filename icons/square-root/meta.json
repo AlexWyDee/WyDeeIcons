@@ -1,0 +1,15 @@
+{
+  "name": "Square Root",
+  "component": "SquareRoot",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "600:4049",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "math",
+    "split",
+    "factor"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Sync Stop",
+  "component": "SyncStop",
+  "category": "Arrows",
+  "figmaId": "1960:74",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "data sync",
+    "halt",
+    "stop",
+    "end"
+  ]
+}

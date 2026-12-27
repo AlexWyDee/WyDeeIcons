@@ -1,0 +1,19 @@
+{
+  "name": "Bed",
+  "component": "Bed",
+  "category": "Objects",
+  "figmaId": "698:200",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "sleep",
+    "bedtime",
+    "slumber",
+    "room",
+    "night time"
+  ]
+}

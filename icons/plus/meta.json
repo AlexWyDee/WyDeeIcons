@@ -1,0 +1,15 @@
+{
+  "name": "Plus",
+  "component": "Plus",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:2517",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "plus",
+    "add",
+    "new"
+  ]
+}

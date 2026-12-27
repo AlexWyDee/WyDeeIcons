@@ -1,0 +1,19 @@
+{
+  "name": "Traffic Light",
+  "component": "TrafficLight",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "714:196",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "book",
+    "notes",
+    "generate"
+  ]
+}

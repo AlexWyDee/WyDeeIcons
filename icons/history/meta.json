@@ -1,0 +1,16 @@
+{
+  "name": "History",
+  "component": "History",
+  "category": "Arrows",
+  "figmaId": "830:14",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "history",
+    "recount",
+    "historical",
+    "past"
+  ]
+}

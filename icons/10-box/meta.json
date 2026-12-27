@@ -1,0 +1,16 @@
+{
+  "name": "10 Box",
+  "component": "Icon10Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1704",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number ten",
+    "#10"
+  ]
+}

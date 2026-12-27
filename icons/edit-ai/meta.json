@@ -1,0 +1,19 @@
+{
+  "name": "Edit AI",
+  "component": "EditAI",
+  "category": "AI Related",
+  "figmaId": "577:625",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "edit",
+    "smart",
+    "change"
+  ]
+}

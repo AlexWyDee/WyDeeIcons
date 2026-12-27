@@ -1,0 +1,16 @@
+{
+  "name": "Justify Center",
+  "component": "JustifyCenter",
+  "category": "Writing",
+  "figmaId": "1:2037",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "text",
+    "align",
+    "justify",
+    "center"
+  ]
+}

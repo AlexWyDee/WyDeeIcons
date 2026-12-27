@@ -1,0 +1,15 @@
+{
+  "name": "Puzzle",
+  "component": "Puzzle",
+  "category": "Objects",
+  "figmaId": "1:5062",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "extension"
+  ]
+}

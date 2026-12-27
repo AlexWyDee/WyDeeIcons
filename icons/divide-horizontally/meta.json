@@ -1,0 +1,17 @@
+{
+  "name": "Divide Horizontally",
+  "component": "DivideHorizontally",
+  "category": "Layout",
+  "figmaId": "1069:181",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "divider",
+    "separate",
+    "break"
+  ]
+}

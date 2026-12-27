@@ -1,0 +1,17 @@
+{
+  "name": "Add New Item Alt",
+  "component": "AddNewItemAlt",
+  "category": "General Actions",
+  "figmaId": "946:178",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "copy",
+    "duplicate",
+    "stack 2"
+  ]
+}

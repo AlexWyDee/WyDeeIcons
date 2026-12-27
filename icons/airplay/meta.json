@@ -1,0 +1,18 @@
+{
+  "name": "AirPlay",
+  "component": "AirPlay",
+  "category": "Misc",
+  "figmaId": "646:971",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "apple",
+    "connect",
+    "stream",
+    "cast"
+  ]
+}

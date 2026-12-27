@@ -1,0 +1,16 @@
+{
+  "name": "Progress Pie 5/8",
+  "component": "ProgressPie5Of8",
+  "category": "Misc",
+  "figmaId": "2182:258",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "ratio",
+    "progress",
+    "tracking",
+    "indicator"
+  ]
+}

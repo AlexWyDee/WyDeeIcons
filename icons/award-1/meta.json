@@ -1,0 +1,17 @@
+{
+  "name": "award 1",
+  "component": "Award1",
+  "category": "Objects",
+  "figmaId": "1:4944",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "achievement",
+    "reward",
+    "medal"
+  ]
+}

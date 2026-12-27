@@ -1,0 +1,18 @@
+{
+  "name": "Circle Array",
+  "component": "CircleArray",
+  "category": "Layout",
+  "figmaId": "2183:299",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "grid",
+    "arrangement",
+    "alignment",
+    "organize"
+  ]
+}

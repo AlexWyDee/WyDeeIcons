@@ -1,0 +1,13 @@
+{
+  "name": "Underline",
+  "component": "Underline",
+  "category": "Writing",
+  "figmaId": "791:71",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "rich text underline"
+  ]
+}

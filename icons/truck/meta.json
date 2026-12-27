@@ -1,0 +1,19 @@
+{
+  "name": "Truck",
+  "component": "Truck",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1962:90",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shipping",
+    "lori",
+    "carrier",
+    "delivery",
+    "moving"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Shrink",
+  "component": "Shrink",
+  "category": "Arrows",
+  "figmaId": "1:320",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "minimize",
+    "collapse"
+  ]
+}

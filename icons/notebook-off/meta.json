@@ -1,0 +1,17 @@
+{
+  "name": "Notebook Off",
+  "component": "NotebookOff",
+  "category": "Docs",
+  "figmaId": "1:614",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "notebook off",
+    "bookmark",
+    "save"
+  ]
+}

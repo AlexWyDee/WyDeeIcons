@@ -1,0 +1,17 @@
+{
+  "name": "Lifebuoy Square",
+  "component": "LifebuoySquare",
+  "category": "Objects",
+  "figmaId": "1:4161",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "support",
+    "help",
+    "information"
+  ]
+}

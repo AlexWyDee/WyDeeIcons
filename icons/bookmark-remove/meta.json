@@ -1,0 +1,16 @@
+{
+  "name": "Bookmark Remove",
+  "component": "BookmarkRemove",
+  "category": "General Actions",
+  "figmaId": "661:2668",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bookmark",
+    "save"
+  ]
+}

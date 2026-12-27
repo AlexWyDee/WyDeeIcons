@@ -1,0 +1,17 @@
+{
+  "name": "Paragraph Outline",
+  "component": "ParagraphOutline",
+  "category": "Writing",
+  "figmaId": "585:55710",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "text",
+    "read",
+    "outlines"
+  ]
+}

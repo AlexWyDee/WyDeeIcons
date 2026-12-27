@@ -1,0 +1,19 @@
+{
+  "name": "Gallery",
+  "component": "Gallery",
+  "category": "Objects",
+  "figmaId": "2180:173",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "library",
+    "collection",
+    "art",
+    "museum",
+    "portraits"
+  ]
+}

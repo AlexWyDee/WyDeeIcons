@@ -1,0 +1,19 @@
+{
+  "name": "Personal Device",
+  "component": "PersonalDevice",
+  "category": "Devices",
+  "figmaId": "826:162",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "account",
+    "user",
+    "personal",
+    "private",
+    "phone"
+  ]
+}

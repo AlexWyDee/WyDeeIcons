@@ -1,0 +1,17 @@
+{
+  "name": "Eleven O'clock",
+  "component": "ElevenOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1760",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "11 o'click",
+    "time",
+    "square"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Add Box",
+  "component": "AddBox",
+  "category": "General Actions",
+  "figmaId": "1:2676",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add",
+    "circle",
+    "plus"
+  ]
+}

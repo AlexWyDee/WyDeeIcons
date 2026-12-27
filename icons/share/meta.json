@@ -1,0 +1,17 @@
+{
+  "name": "Share",
+  "component": "Share",
+  "category": "General Actions",
+  "figmaId": "1:3136",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "share",
+    "social",
+    "send"
+  ]
+}

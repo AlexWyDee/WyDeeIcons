@@ -1,0 +1,17 @@
+{
+  "name": "Clipboard Timer",
+  "component": "ClipboardTimer",
+  "category": "Docs",
+  "figmaId": "1:836",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "clipboard",
+    "report",
+    "time"
+  ]
+}

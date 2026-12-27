@@ -1,0 +1,16 @@
+{
+  "name": "Pie Chart",
+  "component": "PieChart",
+  "category": "Data",
+  "figmaId": "1:3456",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data visualization",
+    "pie chart"
+  ]
+}

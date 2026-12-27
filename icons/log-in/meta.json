@@ -1,0 +1,14 @@
+{
+  "name": "Log In",
+  "component": "LogIn",
+  "category": "General Actions",
+  "figmaId": "1:2779",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "enter",
+    "sign in"
+  ]
+}

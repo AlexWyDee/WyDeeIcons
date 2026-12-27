@@ -1,0 +1,20 @@
+{
+  "name": "Light Bulb",
+  "component": "LightBulb",
+  "category": "Objects",
+  "figmaId": "1:5186",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bulb",
+    "idea",
+    "explore",
+    "intuition",
+    "discovery",
+    "enable insights"
+  ]
+}

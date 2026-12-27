@@ -1,0 +1,19 @@
+{
+  "name": "Incoming Call",
+  "component": "IncomingCall",
+  "category": "Communication",
+  "figmaId": "1:1112",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "incoming",
+    "inbound"
+  ]
+}

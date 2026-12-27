@@ -1,0 +1,15 @@
+{
+  "name": "Medical Cross",
+  "component": "MedicalCross",
+  "category": "Alerting",
+  "figmaId": "1:4252",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "emergency"
+  ]
+}

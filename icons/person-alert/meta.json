@@ -1,0 +1,16 @@
+{
+  "name": "Person Alert",
+  "component": "PersonAlert",
+  "category": "People",
+  "figmaId": "1:2940",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user exclamation",
+    "warning alert"
+  ]
+}

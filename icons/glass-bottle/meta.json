@@ -1,0 +1,18 @@
+{
+  "name": "Glass Bottle",
+  "component": "GlassBottle",
+  "category": "Food & Dining",
+  "figmaId": "812:872",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "milk",
+    "container",
+    "juice",
+    "paper box"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Add New Item",
+  "component": "AddNewItem",
+  "category": "General Actions",
+  "figmaId": "946:161",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "copy",
+    "duplicate",
+    "stack 1"
+  ]
+}

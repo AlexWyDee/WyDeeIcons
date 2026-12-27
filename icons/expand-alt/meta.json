@@ -1,0 +1,15 @@
+{
+  "name": "Expand Alt",
+  "component": "ExpandAlt",
+  "category": "Arrows",
+  "figmaId": "610:2855",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "diagonal",
+    "expand alt"
+  ]
+}

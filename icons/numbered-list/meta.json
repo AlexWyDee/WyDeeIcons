@@ -1,0 +1,13 @@
+{
+  "name": "Numbered List",
+  "component": "NumberedList",
+  "category": "Writing",
+  "figmaId": "2592:182",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "list check"
+  ]
+}

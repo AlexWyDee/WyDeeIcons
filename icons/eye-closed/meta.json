@@ -1,0 +1,17 @@
+{
+  "name": "Eye Closed",
+  "component": "EyeClosed",
+  "category": "General Actions",
+  "figmaId": "715:262",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "book",
+    "notes",
+    "generate"
+  ]
+}

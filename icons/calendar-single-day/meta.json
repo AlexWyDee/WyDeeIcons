@@ -1,0 +1,16 @@
+{
+  "name": "Calendar Single Day",
+  "component": "CalendarSingleDay",
+  "category": "Date & Time",
+  "figmaId": "2238:139",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar view",
+    "single day"
+  ]
+}

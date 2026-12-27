@@ -1,0 +1,16 @@
+{
+  "name": "Align to Left",
+  "component": "AlignToLeft",
+  "category": "Layout",
+  "figmaId": "1:1481",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-left"
+  ]
+}

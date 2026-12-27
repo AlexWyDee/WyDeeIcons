@@ -1,0 +1,17 @@
+{
+  "name": "Plug",
+  "component": "Plug",
+  "category": "Power",
+  "figmaId": "1:4690",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "logic",
+    "plus",
+    "power"
+  ]
+}

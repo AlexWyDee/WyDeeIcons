@@ -1,0 +1,16 @@
+{
+  "name": "Paste",
+  "component": "Paste",
+  "category": "Shapes",
+  "figmaId": "1:2549",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "drag drop-2",
+    "paste"
+  ]
+}

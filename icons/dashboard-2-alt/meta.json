@@ -1,0 +1,16 @@
+{
+  "name": "Dashboard 2 Alt",
+  "component": "Dashboard2Alt",
+  "category": "Layout",
+  "figmaId": "1:1306",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "cards split"
+  ]
+}

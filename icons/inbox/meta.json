@@ -1,0 +1,16 @@
+{
+  "name": "Inbox",
+  "component": "Inbox",
+  "category": "Communication",
+  "figmaId": "1:2596",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "inbox",
+    "mail"
+  ]
+}

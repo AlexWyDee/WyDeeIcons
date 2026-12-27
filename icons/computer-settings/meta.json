@@ -1,0 +1,18 @@
+{
+  "name": "Computer Settings",
+  "component": "ComputerSettings",
+  "category": "Settings",
+  "figmaId": "2190:728",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "settings",
+    "preferences",
+    "configuration",
+    "computer"
+  ]
+}

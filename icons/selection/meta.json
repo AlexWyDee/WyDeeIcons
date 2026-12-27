@@ -1,0 +1,15 @@
+{
+  "name": "Selection",
+  "component": "Selection",
+  "category": "Misc",
+  "figmaId": "105:2408",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "freeform",
+    "selection",
+    "shape"
+  ]
+}

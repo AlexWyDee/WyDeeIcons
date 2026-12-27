@@ -1,0 +1,16 @@
+{
+  "name": "Location Pin",
+  "component": "LocationPin",
+  "category": "World & Navigation",
+  "figmaId": "1:3178",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "map pin",
+    "location"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Clipboard Text",
+  "component": "ClipboardText",
+  "category": "Docs",
+  "figmaId": "1:446",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "clipboard",
+    "copy",
+    "text",
+    "content"
+  ]
+}

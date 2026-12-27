@@ -1,0 +1,17 @@
+{
+  "name": "Mac Command Key",
+  "component": "MacCommandKey",
+  "category": "Keys & Shortcuts",
+  "figmaId": "231:2407",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "command symbol",
+    "alt",
+    "word"
+  ]
+}

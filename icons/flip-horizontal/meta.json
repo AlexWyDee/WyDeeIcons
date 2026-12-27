@@ -1,0 +1,16 @@
+{
+  "name": "Flip Horizontal",
+  "component": "FlipHorizontal",
+  "category": "Layout",
+  "figmaId": "1:2739",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "flip horizontal",
+    "mirror"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sub Item End",
+  "component": "SubItemEnd",
+  "category": "Misc",
+  "figmaId": "843:42",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "child tree end"
+  ]
+}

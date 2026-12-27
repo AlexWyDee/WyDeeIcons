@@ -1,0 +1,16 @@
+{
+  "name": "Compute 1",
+  "component": "Compute1",
+  "category": "Data",
+  "figmaId": "965:144",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data",
+    "compute"
+  ]
+}

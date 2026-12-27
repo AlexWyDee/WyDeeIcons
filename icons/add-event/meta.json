@@ -1,0 +1,18 @@
+{
+  "name": "Add Event",
+  "component": "AddEvent",
+  "category": "Date & Time",
+  "figmaId": "1:2406",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "add",
+    "new",
+    "plus"
+  ]
+}

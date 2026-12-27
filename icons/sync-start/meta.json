@@ -1,0 +1,16 @@
+{
+  "name": "Sync Start",
+  "component": "SyncStart",
+  "category": "Arrows",
+  "figmaId": "1961:82",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "data sync",
+    "begin",
+    "commence",
+    "play"
+  ]
+}

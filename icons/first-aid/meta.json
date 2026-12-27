@@ -1,0 +1,16 @@
+{
+  "name": "First-aid",
+  "component": "FirstAid",
+  "category": "Objects",
+  "figmaId": "1:4799",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "first aid-kit",
+    "toolbox"
+  ]
+}

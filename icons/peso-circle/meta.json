@@ -1,0 +1,19 @@
+{
+  "name": "Peso Circle",
+  "component": "PesoCircle",
+  "category": "Monetary",
+  "figmaId": "767:1247",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "mexico",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

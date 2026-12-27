@@ -1,0 +1,20 @@
+{
+  "name": "Identification Badge",
+  "component": "IdentificationBadge",
+  "category": "People",
+  "figmaId": "522:434",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "id",
+    "identification",
+    "passport",
+    "license",
+    "card",
+    "badge"
+  ]
+}

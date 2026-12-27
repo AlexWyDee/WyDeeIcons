@@ -1,0 +1,16 @@
+{
+  "name": "Subtract Illustration",
+  "component": "SubtractIllustration",
+  "category": "General Actions",
+  "figmaId": "1035:360",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "pen tool",
+    "subtract"
+  ]
+}

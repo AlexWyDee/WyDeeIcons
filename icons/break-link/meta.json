@@ -1,0 +1,17 @@
+{
+  "name": "Break Link",
+  "component": "BreakLink",
+  "category": "General Actions",
+  "figmaId": "757:464",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "book",
+    "notes",
+    "generate"
+  ]
+}

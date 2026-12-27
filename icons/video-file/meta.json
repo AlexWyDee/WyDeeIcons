@@ -1,0 +1,18 @@
+{
+  "name": "Video File",
+  "component": "VideoFile",
+  "category": "Docs",
+  "figmaId": "2595:204",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "mp4",
+    "mov",
+    "movie",
+    "video"
+  ]
+}

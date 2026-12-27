@@ -1,0 +1,17 @@
+{
+  "name": "Settings",
+  "component": "Settings",
+  "category": "Settings",
+  "figmaId": "1:3170",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "settings",
+    "gear",
+    "preferences"
+  ]
+}

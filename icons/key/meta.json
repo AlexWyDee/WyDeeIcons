@@ -1,0 +1,19 @@
+{
+  "name": "key",
+  "component": "Key",
+  "category": "Objects",
+  "figmaId": "1:5015",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "access",
+    "unlock",
+    "secret",
+    "private",
+    "lock"
+  ]
+}

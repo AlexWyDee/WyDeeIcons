@@ -1,0 +1,17 @@
+{
+  "name": "Warning Box",
+  "component": "WarningBox",
+  "category": "Alerting",
+  "figmaId": "1:1958",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "help support",
+    "warning",
+    "alert"
+  ]
+}

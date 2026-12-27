@@ -1,0 +1,20 @@
+{
+  "name": "Add Sticky Note",
+  "component": "AddStickyNote",
+  "category": "Docs",
+  "figmaId": "405:2403",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add",
+    "paper",
+    "note",
+    "square",
+    "plus"
+  ]
+}

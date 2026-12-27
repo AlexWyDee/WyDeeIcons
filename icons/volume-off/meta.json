@@ -1,0 +1,16 @@
+{
+  "name": "Volume Off",
+  "component": "VolumeOff",
+  "category": "Audio",
+  "figmaId": "1:2924",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "volume off",
+    "mute"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "triangle recycle",
+  "component": "TriangleRecycle",
+  "category": "Misc",
+  "figmaId": "1:4209",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "reuse",
+    "refurbish"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Timeline Vertical",
+  "component": "TimelineVertical",
+  "category": "Data",
+  "figmaId": "2559:207",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "story",
+    "path",
+    "activity",
+    "time"
+  ]
+}

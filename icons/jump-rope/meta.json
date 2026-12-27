@@ -1,0 +1,14 @@
+{
+  "name": "Jump Rope",
+  "component": "JumpRope",
+  "category": "Objects",
+  "figmaId": "1:2667",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "jump rope",
+    "route"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Pause Call",
+  "component": "PauseCall",
+  "category": "Communication",
+  "figmaId": "1:1162",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "pause",
+    "on hold"
+  ]
+}

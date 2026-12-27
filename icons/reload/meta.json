@@ -1,0 +1,16 @@
+{
+  "name": "Reload",
+  "component": "Reload",
+  "category": "Arrows",
+  "figmaId": "1:387",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "reload",
+    "restart",
+    "refresh"
+  ]
+}

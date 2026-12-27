@@ -1,0 +1,17 @@
+{
+  "name": "Five O'clock Alt",
+  "component": "FiveOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1632",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "05 o'click",
+    "time",
+    "round"
+  ]
+}

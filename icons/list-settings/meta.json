@@ -1,0 +1,16 @@
+{
+  "name": "List Settings",
+  "component": "ListSettings",
+  "category": "Settings",
+  "figmaId": "2190:542",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "settings",
+    "preferences",
+    "configuration",
+    "bullet"
+  ]
+}

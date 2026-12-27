@@ -1,0 +1,19 @@
+{
+  "name": "Info Box 2",
+  "component": "InfoBox2",
+  "category": "Alerting",
+  "figmaId": "1:2572",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "information",
+    "help",
+    "support",
+    "more",
+    "details"
+  ]
+}

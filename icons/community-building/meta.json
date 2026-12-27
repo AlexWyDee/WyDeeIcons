@@ -1,0 +1,18 @@
+{
+  "name": "Community Building",
+  "component": "CommunityBuilding",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1:4912",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "residence",
+    "apartment",
+    "dwelling",
+    "home"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Fast Mail",
+  "component": "FastMail",
+  "category": "Communication",
+  "figmaId": "1:2763",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "mail fast",
+    "send"
+  ]
+}

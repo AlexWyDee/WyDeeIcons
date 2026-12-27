@@ -1,0 +1,17 @@
+{
+  "name": "Hexagon",
+  "component": "Hexagon",
+  "category": "Shapes",
+  "figmaId": "1:4228",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "six",
+    "shape",
+    "polygon"
+  ]
+}

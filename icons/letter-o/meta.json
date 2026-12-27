@@ -1,0 +1,18 @@
+{
+  "name": "Letter O",
+  "component": "LetterO",
+  "category": "Letters",
+  "figmaId": "2205:363",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "alphabet",
+    "romanic",
+    "type",
+    "lettering"
+  ]
+}

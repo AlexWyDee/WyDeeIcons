@@ -1,0 +1,15 @@
+{
+  "name": "Check Box Alt",
+  "component": "CheckBoxAlt",
+  "category": "General Actions",
+  "figmaId": "1:2607",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "checkbox"
+  ]
+}

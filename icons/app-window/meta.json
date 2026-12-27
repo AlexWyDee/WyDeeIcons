@@ -1,0 +1,18 @@
+{
+  "name": "App Window",
+  "component": "AppWindow",
+  "category": "Layout",
+  "figmaId": "1:1090",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "app window",
+    "viewport",
+    "desktop",
+    "controls"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cloud Upload",
+  "component": "CloudUpload",
+  "category": "Data",
+  "figmaId": "1:2379",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cloud upload"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Telephone",
+  "component": "Telephone",
+  "category": "Communication",
+  "figmaId": "1:1180",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone"
+  ]
+}

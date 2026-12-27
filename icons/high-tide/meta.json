@@ -1,0 +1,21 @@
+{
+  "name": "High Tide",
+  "component": "HighTide",
+  "category": "Weather & Nature",
+  "figmaId": "2609:201",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "waves",
+    "surf",
+    "weather",
+    "sport",
+    "shred",
+    "gnarly",
+    "beach"
+  ]
+}

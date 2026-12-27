@@ -1,0 +1,17 @@
+{
+  "name": "Unlock",
+  "component": "Unlock",
+  "category": "General Actions",
+  "figmaId": "1:3102",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "unlock",
+    "privacy",
+    "security"
+  ]
+}

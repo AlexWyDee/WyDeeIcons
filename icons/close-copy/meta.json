@@ -1,0 +1,19 @@
+{
+  "name": "Close Copy",
+  "component": "CloseCopy",
+  "category": "General Actions",
+  "figmaId": "2604:204",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "remove",
+    "subtract",
+    "depricate",
+    "delete",
+    "cut"
+  ]
+}

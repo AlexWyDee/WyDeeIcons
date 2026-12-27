@@ -1,0 +1,17 @@
+{
+  "name": "map",
+  "component": "Map",
+  "category": "World & Navigation",
+  "figmaId": "1:4468",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "navigation",
+    "guide",
+    "travel"
+  ]
+}

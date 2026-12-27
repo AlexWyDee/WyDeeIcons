@@ -1,0 +1,16 @@
+{
+  "name": "Align to Center Horizontally",
+  "component": "AlignToCenterHorizontally",
+  "category": "Layout",
+  "figmaId": "1:1488",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-center"
+  ]
+}

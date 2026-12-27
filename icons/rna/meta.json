@@ -1,0 +1,14 @@
+{
+  "name": "RNA",
+  "component": "RNA",
+  "category": "Misc",
+  "figmaId": "1230:236",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "transcript",
+    "gene"
+  ]
+}

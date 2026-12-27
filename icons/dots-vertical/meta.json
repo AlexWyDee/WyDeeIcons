@@ -1,0 +1,14 @@
+{
+  "name": "Dots Vertical",
+  "component": "DotsVertical",
+  "category": "General Actions",
+  "figmaId": "63:2490",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "menu",
+    "options"
+  ]
+}

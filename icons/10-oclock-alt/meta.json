@@ -1,0 +1,17 @@
+{
+  "name": "10 O'clock Alt",
+  "component": "Icon10OclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1616",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "10 o'click",
+    "time",
+    "round"
+  ]
+}

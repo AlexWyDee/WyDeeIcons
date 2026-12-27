@@ -1,0 +1,20 @@
+{
+  "name": "Article",
+  "component": "Article",
+  "category": "Communication",
+  "figmaId": "1:1068",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "message",
+    "thread",
+    "comment",
+    "typing",
+    "text",
+    "article"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Co-register",
+  "component": "CoRegister",
+  "category": "Misc",
+  "figmaId": "1183:199",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "co-register",
+    "align"
+  ]
+}

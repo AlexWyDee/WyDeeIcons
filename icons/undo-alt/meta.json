@@ -1,0 +1,18 @@
+{
+  "name": "Undo Alt",
+  "component": "UndoAlt",
+  "category": "Arrows",
+  "figmaId": "803:734",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "refresh",
+    "restart",
+    "box"
+  ]
+}

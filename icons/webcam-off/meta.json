@@ -1,0 +1,17 @@
+{
+  "name": "Webcam Off",
+  "component": "WebcamOff",
+  "category": "Devices",
+  "figmaId": "1:3972",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "computer-camera",
+    "webcam off"
+  ]
+}

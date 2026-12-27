@@ -1,0 +1,17 @@
+{
+  "name": "Video Camera",
+  "component": "VideoCamera",
+  "category": "Media",
+  "figmaId": "1:4882",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "camcorder",
+    "tape",
+    "film"
+  ]
+}

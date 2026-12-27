@@ -1,0 +1,17 @@
+{
+  "name": "Personal Desktop",
+  "component": "PersonalDesktop",
+  "category": "Devices",
+  "figmaId": "826:140",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user",
+    "account",
+    "profile"
+  ]
+}

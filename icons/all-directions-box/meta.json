@@ -1,0 +1,17 @@
+{
+  "name": "All Directions Box",
+  "component": "AllDirectionsBox",
+  "category": "Arrows",
+  "figmaId": "43:5756",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrows-move",
+    "all directions",
+    "move"
+  ]
+}

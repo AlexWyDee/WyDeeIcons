@@ -1,0 +1,13 @@
+{
+  "name": "Circle Dotted",
+  "component": "CircleDotted",
+  "category": "Shapes",
+  "figmaId": "1:4022",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "dotted small"
+  ]
+}

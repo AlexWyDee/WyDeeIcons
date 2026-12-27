@@ -1,0 +1,14 @@
+{
+  "name": "Grip Horizontal",
+  "component": "GripHorizontal",
+  "category": "Layout",
+  "figmaId": "1:4222",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "dots",
+    "drag"
+  ]
+}

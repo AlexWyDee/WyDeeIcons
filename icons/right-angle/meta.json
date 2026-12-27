@@ -1,0 +1,16 @@
+{
+  "name": "Right Angle",
+  "component": "RightAngle",
+  "category": "Misc",
+  "figmaId": "412:41",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "angle",
+    "corner",
+    "edge",
+    "style"
+  ]
+}

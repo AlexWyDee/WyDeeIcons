@@ -1,0 +1,17 @@
+{
+  "name": "Microphone Off",
+  "component": "MicrophoneOff",
+  "category": "Audio",
+  "figmaId": "1:3221",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "microphone off",
+    "mic",
+    "audio"
+  ]
+}

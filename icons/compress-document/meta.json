@@ -1,0 +1,17 @@
+{
+  "name": "Compress Document",
+  "component": "CompressDocument",
+  "category": "Docs",
+  "figmaId": "1:782",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file zip",
+    "compress"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Heading",
+  "component": "Heading",
+  "category": "Writing",
+  "figmaId": "1075:192",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "title",
+    "text"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Chart Box",
+  "component": "ChartBox",
+  "category": "Data",
+  "figmaId": "1:3436",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data visualization",
+    "bar chart",
+    "box"
+  ]
+}

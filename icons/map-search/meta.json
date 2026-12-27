@@ -1,0 +1,18 @@
+{
+  "name": "Map Search",
+  "component": "MapSearch",
+  "category": "World & Navigation",
+  "figmaId": "1:4491",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "navigation",
+    "guide",
+    "travel",
+    "find"
+  ]
+}

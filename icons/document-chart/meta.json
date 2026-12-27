@@ -1,0 +1,17 @@
+{
+  "name": "Document Chart",
+  "component": "DocumentChart",
+  "category": "Docs",
+  "figmaId": "1:404",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file-analytics",
+    "data. chart"
+  ]
+}

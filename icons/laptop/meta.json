@@ -1,0 +1,17 @@
+{
+  "name": "Laptop",
+  "component": "Laptop",
+  "category": "Devices",
+  "figmaId": "1:3805",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "laptop",
+    "computer"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "SD Card",
+  "component": "SDCard",
+  "category": "Devices",
+  "figmaId": "1:3847",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "sd-card",
+    "memory",
+    "save"
+  ]
+}

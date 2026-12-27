@@ -1,0 +1,15 @@
+{
+  "name": "Control",
+  "component": "Control",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1157:569",
+  "width": 29,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key",
+    "control",
+    "word"
+  ]
+}

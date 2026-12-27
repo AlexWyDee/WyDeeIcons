@@ -1,0 +1,17 @@
+{
+  "name": "Ruler Alt",
+  "component": "RulerAlt",
+  "category": "Objects",
+  "figmaId": "1:4570",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "measure",
+    "length",
+    "distance"
+  ]
+}

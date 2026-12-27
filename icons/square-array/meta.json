@@ -1,0 +1,18 @@
+{
+  "name": "Square Array",
+  "component": "SquareArray",
+  "category": "Layout",
+  "figmaId": "2183:318",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "grid",
+    "arrangement",
+    "alignment",
+    "organize"
+  ]
+}

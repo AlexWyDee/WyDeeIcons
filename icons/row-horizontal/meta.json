@@ -1,0 +1,16 @@
+{
+  "name": "Row Horizontal",
+  "component": "RowHorizontal",
+  "category": "Layout",
+  "figmaId": "2238:111",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "half vertical"
+  ]
+}

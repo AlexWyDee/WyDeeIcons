@@ -1,0 +1,19 @@
+{
+  "name": "Euro Circle",
+  "component": "EuroCircle",
+  "category": "Monetary",
+  "figmaId": "767:1175",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "euro",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

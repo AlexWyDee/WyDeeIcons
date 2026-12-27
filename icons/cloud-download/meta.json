@@ -1,0 +1,15 @@
+{
+  "name": "Cloud Download",
+  "component": "CloudDownload",
+  "category": "Data",
+  "figmaId": "1:2370",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cloud download"
+  ]
+}

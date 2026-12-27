@@ -1,0 +1,14 @@
+{
+  "name": "Third Lines Vertical",
+  "component": "ThirdLinesVertical",
+  "category": "Layout",
+  "figmaId": "1:1430",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout",
+    "third vertical lines"
+  ]
+}

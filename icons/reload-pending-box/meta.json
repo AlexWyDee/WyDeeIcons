@@ -1,0 +1,19 @@
+{
+  "name": "Reload Pending Box",
+  "component": "ReloadPendingBox",
+  "category": "Arrows",
+  "figmaId": "43:5672",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "reload",
+    "dot",
+    "pending",
+    "box"
+  ]
+}

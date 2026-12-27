@@ -1,0 +1,17 @@
+{
+  "name": "Eye Off",
+  "component": "EyeOff",
+  "category": "General Actions",
+  "figmaId": "1:1996",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "eye",
+    "visible off",
+    "hide"
+  ]
+}

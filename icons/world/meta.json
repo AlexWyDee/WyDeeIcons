@@ -1,0 +1,16 @@
+{
+  "name": "World",
+  "component": "World",
+  "category": "World & Navigation",
+  "figmaId": "1:5000",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "globe",
+    "web"
+  ]
+}

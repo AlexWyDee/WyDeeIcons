@@ -1,0 +1,16 @@
+{
+  "name": "Add Emoji",
+  "component": "AddEmoji",
+  "category": "People",
+  "figmaId": "834:100",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add new emoji",
+    "reaction"
+  ]
+}

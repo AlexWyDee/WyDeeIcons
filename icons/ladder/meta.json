@@ -1,0 +1,15 @@
+{
+  "name": "Ladder",
+  "component": "Ladder",
+  "category": "Objects",
+  "figmaId": "1:4699",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "climb",
+    "elevation",
+    "firefighter"
+  ]
+}

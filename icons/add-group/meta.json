@@ -1,0 +1,17 @@
+{
+  "name": "Add Group",
+  "component": "AddGroup",
+  "category": "People",
+  "figmaId": "1:2092",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add multiple users",
+    "add",
+    "new group"
+  ]
+}

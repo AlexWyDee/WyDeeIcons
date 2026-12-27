@@ -1,0 +1,17 @@
+{
+  "name": "Half Horizontal Placeholder",
+  "component": "HalfHorizontalPlaceholder",
+  "category": "Layout",
+  "figmaId": "563:141",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "half",
+    "split horizontal"
+  ]
+}

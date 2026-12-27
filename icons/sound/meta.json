@@ -1,0 +1,17 @@
+{
+  "name": "Sound",
+  "component": "Sound",
+  "category": "Audio",
+  "figmaId": "698:1208",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "audio",
+    "sound",
+    "wave",
+    "noise",
+    "signal"
+  ]
+}

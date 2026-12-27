@@ -1,0 +1,16 @@
+{
+  "name": "Align to Center Vertically",
+  "component": "AlignToCenterVertically",
+  "category": "Layout",
+  "figmaId": "1:1392",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-middle"
+  ]
+}

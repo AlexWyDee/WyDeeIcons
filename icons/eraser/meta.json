@@ -1,0 +1,17 @@
+{
+  "name": "Eraser",
+  "component": "Eraser",
+  "category": "General Actions",
+  "figmaId": "1:2256",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "eraser",
+    "remove",
+    "undo"
+  ]
+}

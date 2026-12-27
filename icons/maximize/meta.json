@@ -1,0 +1,15 @@
+{
+  "name": "Maximize",
+  "component": "Maximize",
+  "category": "General Actions",
+  "figmaId": "1:2661",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "maximize",
+    "fullscreen",
+    "expand"
+  ]
+}

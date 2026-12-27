@@ -1,0 +1,17 @@
+{
+  "name": "Escalator Down",
+  "component": "EscalatorDown",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "600:4405",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "building",
+    "travel",
+    "floors"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Mail Send",
+  "component": "MailSend",
+  "category": "Communication",
+  "figmaId": "1:2748",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "forward",
+    "email",
+    "letter",
+    "marketing",
+    "message"
+  ]
+}

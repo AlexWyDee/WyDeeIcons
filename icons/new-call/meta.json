@@ -1,0 +1,20 @@
+{
+  "name": "New Call",
+  "component": "NewCall",
+  "category": "Communication",
+  "figmaId": "1:1155",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "plus",
+    "add",
+    "new"
+  ]
+}

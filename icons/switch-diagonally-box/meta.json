@@ -1,0 +1,16 @@
+{
+  "name": "Switch Diagonally Box",
+  "component": "SwitchDiagonallyBox",
+  "category": "Arrows",
+  "figmaId": "43:5730",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow double",
+    "swap position boxed"
+  ]
+}

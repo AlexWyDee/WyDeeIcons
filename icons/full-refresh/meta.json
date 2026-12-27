@@ -1,0 +1,16 @@
+{
+  "name": "Full Refresh",
+  "component": "FullRefresh",
+  "category": "Arrows",
+  "figmaId": "1957:67",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "redo",
+    "reload",
+    "refresh",
+    "rotate"
+  ]
+}

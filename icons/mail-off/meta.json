@@ -1,0 +1,19 @@
+{
+  "name": "mail off",
+  "component": "MailOff",
+  "category": "Communication",
+  "figmaId": "1:4624",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "email",
+    "letter",
+    "marketing",
+    "message",
+    "off"
+  ]
+}

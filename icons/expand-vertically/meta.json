@@ -1,0 +1,16 @@
+{
+  "name": "Expand Vertically",
+  "component": "ExpandVertically",
+  "category": "Arrows",
+  "figmaId": "1:299",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "expand",
+    "unfold"
+  ]
+}

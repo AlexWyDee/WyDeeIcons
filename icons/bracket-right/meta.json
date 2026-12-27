@@ -1,0 +1,15 @@
+{
+  "name": "Bracket Right",
+  "component": "BracketRight",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "605:189",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "operation",
+    "math",
+    "parenthesis"
+  ]
+}

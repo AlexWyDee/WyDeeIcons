@@ -1,0 +1,19 @@
+{
+  "name": "Message AI",
+  "component": "MessageAI",
+  "category": "AI Related",
+  "figmaId": "577:492",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "message",
+    "auto-reply",
+    "generate text"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "presentation off",
+  "component": "PresentationOff",
+  "category": "Data",
+  "figmaId": "1:4283",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "showcase",
+    "present",
+    "bar graph",
+    "slideshow",
+    "off",
+    "disconnected"
+  ]
+}

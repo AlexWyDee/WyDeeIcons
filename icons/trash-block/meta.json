@@ -1,0 +1,18 @@
+{
+  "name": "Trash Block",
+  "component": "TrashBlock",
+  "category": "General Actions",
+  "figmaId": "14:6216",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "trash",
+    "delete",
+    "remove",
+    "x"
+  ]
+}

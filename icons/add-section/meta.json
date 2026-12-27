@@ -1,0 +1,14 @@
+{
+  "name": "Add Section",
+  "component": "AddSection",
+  "category": "General Actions",
+  "figmaId": "1:2133",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "new item",
+    "placeholder"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Triangle Ticks Beaker",
+  "component": "TriangleTicksBeaker",
+  "category": "Objects",
+  "figmaId": "2328:122",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "lab",
+    "science"
+  ]
+}

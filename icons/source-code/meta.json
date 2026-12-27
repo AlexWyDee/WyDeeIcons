@@ -1,0 +1,13 @@
+{
+  "name": "Source Code",
+  "component": "SourceCode",
+  "category": "Development",
+  "figmaId": "1:3275",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "source code block"
+  ]
+}

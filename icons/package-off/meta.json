@@ -1,0 +1,17 @@
+{
+  "name": "Package Off",
+  "component": "PackageOff",
+  "category": "Data",
+  "figmaId": "1:3694",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package off",
+    "box",
+    "shipping"
+  ]
+}

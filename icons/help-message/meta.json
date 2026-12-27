@@ -1,0 +1,17 @@
+{
+  "name": "Help Message",
+  "component": "HelpMessage",
+  "category": "Alerting",
+  "figmaId": "1:2082",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "live help",
+    "question",
+    "chat support"
+  ]
+}

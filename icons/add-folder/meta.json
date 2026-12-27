@@ -1,0 +1,19 @@
+{
+  "name": "Add Folder",
+  "component": "AddFolder",
+  "category": "Docs",
+  "figmaId": "1:552",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add folder",
+    "plus",
+    "organize",
+    "catalogue",
+    "new"
+  ]
+}

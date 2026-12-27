@@ -1,0 +1,16 @@
+{
+  "name": "Add Illustration",
+  "component": "AddIllustration",
+  "category": "General Actions",
+  "figmaId": "1035:343",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "pen tool",
+    "add"
+  ]
+}

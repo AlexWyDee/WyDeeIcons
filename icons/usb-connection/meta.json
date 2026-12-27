@@ -1,0 +1,16 @@
+{
+  "name": "USB Connection",
+  "component": "USBConnection",
+  "category": "Connectivity",
+  "figmaId": "760:543",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "usb",
+    "device",
+    "connection",
+    "port"
+  ]
+}

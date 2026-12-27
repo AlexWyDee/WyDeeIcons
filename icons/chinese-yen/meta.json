@@ -1,0 +1,19 @@
+{
+  "name": "Chinese Yen",
+  "component": "ChineseYen",
+  "category": "Monetary",
+  "figmaId": "767:1189",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "china",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

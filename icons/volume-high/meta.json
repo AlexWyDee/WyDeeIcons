@@ -1,0 +1,15 @@
+{
+  "name": "Volume High",
+  "component": "VolumeHigh",
+  "category": "Audio",
+  "figmaId": "1:2915",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "volume high"
+  ]
+}

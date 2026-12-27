@@ -1,0 +1,17 @@
+{
+  "name": "Rain",
+  "component": "Rain",
+  "category": "Weather & Nature",
+  "figmaId": "702:1485",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "raining",
+    "wet",
+    "inclement weather"
+  ]
+}

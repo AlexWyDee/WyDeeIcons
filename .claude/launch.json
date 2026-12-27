@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "icon-site", "runtimeExecutable": "npm", "runtimeArgs": ["run", "site"], "port": 5199 }
+  ]
+}

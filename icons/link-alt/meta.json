@@ -1,0 +1,13 @@
+{
+  "name": "Link Alt",
+  "component": "LinkAlt",
+  "category": "Data",
+  "figmaId": "791:62",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "rich text link"
+  ]
+}

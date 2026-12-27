@@ -1,0 +1,16 @@
+{
+  "name": "Reload Pending",
+  "component": "ReloadPending",
+  "category": "Arrows",
+  "figmaId": "1:374",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "reload",
+    "restart",
+    "refresh"
+  ]
+}

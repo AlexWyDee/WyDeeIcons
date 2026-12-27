@@ -1,0 +1,113 @@
+import { StrictMode, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import { createRoot } from 'react-dom/client';
+import * as round from 'wydee-icons/round';
+import * as sharp from 'wydee-icons/sharp';
+import * as soft from 'wydee-icons/soft';
+import '../scroll.js';
+import '../transitions.js';
+import { CategoryChips, CategorySheet } from './categories.jsx';
+import icons from '../../dist/generated/icons.json';
+
+const SETS = { sharp, soft, round };
+const CATEGORIES = [...new Set(icons.map((i) => i.category))].filter(Boolean).sort();
+
+const small = matchMedia('(max-width: 700px)');
+const watchSmall = (update) => {
+  small.addEventListener('change', update);
+  return () => small.removeEventListener('change', update);
+};
+
+function Choice({ label, options, value, onChange }) {
+  return (
+    <fieldset className="choice">
+      <legend className="hidden">{label}</legend>
+      {options.map((option) => (
+        <label key={option}>
+          <input type="radio" name={label} checked={value === option} onChange={() => onChange(option)} />
+          <span>{option[0].toUpperCase() + option.slice(1)}</span>
+        </label>
+      ))}
+    </fieldset>
+  );
+}
+
+function Library() {
+  const [query, setQuery] = useState('');
+  const [shape, setShape] = useState('round');
+  const [fill, setFill] = useState('outline');
+  const [active, setActive] = useState([]); // categories switched on; none means all
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const isSmall = useSyncExternalStore(watchSmall, () => small.matches);
+  const [copied, setCopied] = useState(null); // { slug, ok }
+
+  const shown = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return icons.filter((i) =>
+      (!active.length || active.includes(i.category)) &&
+      (!q || [i.name, ...i.tags].some((t) => t.toLowerCase().includes(q))));
+  }, [query, active]);
+
+  useEffect(() => {
+    if (!isSmall) setSheetOpen(false);
+  }, [isSmall]);
+
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(null), 1600);
+    return () => clearTimeout(timer);
+  }, [copied]);
+
+  const copy = async (icon, used) => {
+    const attr = used === 'outline' ? '' : ` fill="${used}"`;
+    const code = `import { ${icon.component} } from 'wydee-icons/${shape}';\n\n<${icon.component}${attr} />`;
+    let ok = true;
+    try {
+      await navigator.clipboard.writeText(code);
+    } catch {
+      ok = false;
+    }
+    setCopied({ slug: icon.slug, ok });
+  };
+
+  const message = copied && (copied.ok ? 'Code copied' : 'Couldn’t copy');
+
+  return (
+    <>
+      <div inert={isSmall && sheetOpen ? '' : undefined}>
+        <h1 className="hidden">Library</h1>
+        <div className="tools">
+          <input
+            type="search"
+            aria-label="Search icons"
+            placeholder={`Search ${icons.length} icons`}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+          <Choice label="Shape" options={['sharp', 'soft', 'round']} value={shape} onChange={setShape} />
+          <Choice label="Fill" options={['outline', 'solid', 'tonal']} value={fill} onChange={setFill} />
+        </div>
+        {!isSmall && <CategoryChips categories={CATEGORIES} active={active} onChange={setActive} />}
+        <p className="hidden" role="status">{message || ((query || active.length > 0) && `${shown.length} icons found`)}</p>
+        <div className="grid">
+          {shown.map((icon) => {
+            const Icon = SETS[shape][icon.component];
+            const used = icon.fills.includes(fill) ? fill : 'outline';
+            return (
+              <button key={icon.slug} type="button" title="Copy code" onClick={() => copy(icon, used)}>
+                <Icon size={32} fill={used} />
+                <span className="name">{copied?.slug === icon.slug ? message : icon.name}</span>
+                {used !== fill && <span className="muted">Outline only</span>}
+              </button>
+            );
+          })}
+        </div>
+        {!shown.length && <p className="muted">No icons match “{query}”{active.length > 0 && ' in the selected categories'}.</p>}
+      </div>
+      {isSmall && (
+        <CategorySheet categories={CATEGORIES} active={active} onChange={setActive} open={sheetOpen} setOpen={setSheetOpen} />
+      )}
+    </>
+  );
+}
+
+createRoot(document.getElementById('root')).render(<StrictMode><Library /></StrictMode>);

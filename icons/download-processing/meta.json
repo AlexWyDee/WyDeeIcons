@@ -1,0 +1,16 @@
+{
+  "name": "Download Processing",
+  "component": "DownloadProcessing",
+  "category": "Misc",
+  "figmaId": "698:1223",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "download",
+    "process",
+    "load",
+    "arrow"
+  ]
+}

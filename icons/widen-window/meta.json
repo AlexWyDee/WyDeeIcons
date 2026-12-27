@@ -1,0 +1,16 @@
+{
+  "name": "Widen Window",
+  "component": "WidenWindow",
+  "category": "Layout",
+  "figmaId": "1:1536",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "viewport wide",
+    "expand"
+  ]
+}

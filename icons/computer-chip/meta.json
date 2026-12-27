@@ -1,0 +1,18 @@
+{
+  "name": "Computer Chip",
+  "component": "ComputerChip",
+  "category": "Objects",
+  "figmaId": "2330:213",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "compute",
+    "technology",
+    "transistor",
+    "motherboard"
+  ]
+}

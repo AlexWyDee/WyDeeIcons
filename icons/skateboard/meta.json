@@ -1,0 +1,17 @@
+{
+  "name": "Skateboard",
+  "component": "Skateboard",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "2574:232",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "sport",
+    "xgames",
+    "ride",
+    "skate",
+    "surf"
+  ]
+}

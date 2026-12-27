@@ -1,0 +1,17 @@
+{
+  "name": "Expand Box",
+  "component": "ExpandBox",
+  "category": "Arrows",
+  "figmaId": "43:5749",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "diagonal",
+    "expand box"
+  ]
+}

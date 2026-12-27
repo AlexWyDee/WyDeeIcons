@@ -1,0 +1,17 @@
+{
+  "name": "Four O'clock",
+  "component": "FourOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1936",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "04 o'click",
+    "time",
+    "square"
+  ]
+}

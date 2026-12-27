@@ -1,0 +1,16 @@
+{
+  "name": "Speedometer",
+  "component": "Speedometer",
+  "category": "Data",
+  "figmaId": "1:3541",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dashboard",
+    "speedometer"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Wallet Alt",
+  "component": "WalletAlt",
+  "category": "Objects",
+  "figmaId": "753:400",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cards",
+    "money",
+    "purse"
+  ]
+}

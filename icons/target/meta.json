@@ -1,0 +1,13 @@
+{
+  "name": "Target",
+  "component": "Target",
+  "category": "Misc",
+  "figmaId": "1:4214",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "circle"
+  ]
+}

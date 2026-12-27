@@ -1,0 +1,16 @@
+{
+  "name": "Undo",
+  "component": "Undo",
+  "category": "Arrows",
+  "figmaId": "811:843",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "restart",
+    "refresh",
+    "undo",
+    "retry"
+  ]
+}

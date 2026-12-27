@@ -1,0 +1,17 @@
+{
+  "name": "One O'clock",
+  "component": "OneOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1900",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "01 o'click",
+    "time",
+    "square"
+  ]
+}

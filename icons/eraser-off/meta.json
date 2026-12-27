@@ -1,0 +1,17 @@
+{
+  "name": "Eraser Off",
+  "component": "EraserOff",
+  "category": "General Actions",
+  "figmaId": "1:2264",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "eraser off",
+    "remove",
+    "undo"
+  ]
+}

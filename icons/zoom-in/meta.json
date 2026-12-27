@@ -1,0 +1,17 @@
+{
+  "name": "Zoom in",
+  "component": "ZoomIn",
+  "category": "General Actions",
+  "figmaId": "789:78",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "increase area",
+    "zoom in",
+    "enhance",
+    "enlarge",
+    "bigger"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Distribute Vertically",
+  "component": "DistributeVertically",
+  "category": "Layout",
+  "figmaId": "1:1505",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "distribute"
+  ]
+}

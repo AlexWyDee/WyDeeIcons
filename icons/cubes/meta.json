@@ -1,0 +1,16 @@
+{
+  "name": "Cubes",
+  "component": "Cubes",
+  "category": "Data",
+  "figmaId": "1:3657",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "packages",
+    "stack"
+  ]
+}

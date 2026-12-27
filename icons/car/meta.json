@@ -1,0 +1,19 @@
+{
+  "name": "Car",
+  "component": "Car",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "640:10721",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "travel",
+    "transportation",
+    "drive",
+    "road",
+    "vehicle"
+  ]
+}

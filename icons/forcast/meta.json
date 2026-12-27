@@ -1,0 +1,15 @@
+{
+  "name": "Forcast",
+  "component": "Forcast",
+  "category": "Data",
+  "figmaId": "780:3141",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "predict",
+    "future",
+    "data"
+  ]
+}

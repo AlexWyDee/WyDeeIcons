@@ -1,0 +1,15 @@
+{
+  "name": "Thermometer",
+  "component": "Thermometer",
+  "category": "Objects",
+  "figmaId": "1:4601",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "temperature"
+  ]
+}

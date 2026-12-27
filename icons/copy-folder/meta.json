@@ -1,0 +1,19 @@
+{
+  "name": "Copy Folder",
+  "component": "CopyFolder",
+  "category": "Docs",
+  "figmaId": "1:540",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "folders",
+    "organize",
+    "catalogue",
+    "copy",
+    "duplicate"
+  ]
+}

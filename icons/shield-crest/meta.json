@@ -1,0 +1,21 @@
+{
+  "name": "Shield Crest",
+  "component": "ShieldCrest",
+  "category": "Misc",
+  "figmaId": "576:394",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shield",
+    "security",
+    "safety",
+    "x",
+    "close",
+    "magic",
+    "ai"
+  ]
+}

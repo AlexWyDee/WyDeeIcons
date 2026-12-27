@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WyDee Icons</title>
+    <meta name="description" content="A multi-voice collection of SVG icons, in three shapes and three fills." />
+    <link rel="stylesheet" href="./style.css" />
+    <noscript><style>.home { --wipe: 1; } .controls { display: none; }</style></noscript>
+  </head>
+  <body class="home">
+    <header class="header">
+      <div class="bar">
+        <a class="logo" href="./">WyDee Icons</a>
+        <nav aria-label="Main">
+          <a href="./" aria-current="page">Home</a>
+          <a href="./library/">Library</a>
+          <a href="./license/">License</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="hero-pin">
+          <div class="hero-reveal">
+            <div class="hero-frame"><img src="./hero.jpg" alt="" data-sand="tan" /></div>
+            <div class="hero-icons"></div>
+            <form class="controls" aria-label="Icon style" autocomplete="off">
+              <fieldset class="pill">
+                <legend class="hidden">Shape</legend>
+                <label title="Sharp">
+                  <input type="radio" name="shape" value="sharp" aria-label="Sharp" checked />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M2.5 17.5v-10L10 1.667 17.5 7.5v10zm13.75-1.25V8.111L10 3.251 3.75 8.11v8.139z"/><path d="M14.167 13.958H5.833v-1.875h1.25v.625h5.834v-.625h1.25z"/></g></svg>
+                </label>
+                <label title="Normal">
+                  <input type="radio" name="shape" value="normal" aria-label="Normal" />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M4.167 17.5c-.92 0-1.667-.746-1.667-1.666V8.315c0-.514.237-1 .643-1.315l5.834-4.537a1.67 1.67 0 0 1 2.046 0L16.857 7c.406.316.643.801.643 1.315v7.519c0 .92-.746 1.666-1.667 1.666zm11.666-1.25c.23 0 .417-.186.417-.416V8.315c0-.128-.06-.25-.16-.329L10.255 3.45a.42.42 0 0 0-.512 0L3.911 7.986a.42.42 0 0 0-.161.33v7.518c0 .23.187.416.417.416z"/><path d="M14.167 13.125c0 .46-.373.834-.834.834H6.667a.833.833 0 0 1-.834-.834V12.5c0-.23.187-.416.417-.416h.417c.23 0 .416.186.416.416v.209h5.834V12.5c0-.23.186-.416.416-.416h.417c.23 0 .417.186.417.416z"/></g></svg>
+                </label>
+                <label title="Round">
+                  <input type="radio" name="shape" value="round" aria-label="Round" />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M7.833 17.5c-1.867 0-2.8 0-3.513-.363a3.33 3.33 0 0 1-1.457-1.457c-.363-.713-.363-1.646-.363-3.513v-2.059c0-.957 0-1.435.123-1.876.11-.39.29-.758.53-1.084.273-.368.65-.662 1.406-1.25l2.167-1.685c1.17-.91 1.756-1.366 2.403-1.54a3.33 3.33 0 0 1 1.742 0c.647.174 1.232.63 2.403 1.54L15.441 5.9c.756.587 1.133.881 1.406 1.25.24.325.42.692.53 1.083.123.44.123.92.123 1.876v2.059c0 1.867 0 2.8-.363 3.513a3.33 3.33 0 0 1-1.457 1.457c-.713.363-1.646.363-3.513.363zm5.084-1.25c1.166 0 1.75 0 2.196-.227.392-.2.71-.518.91-.91.227-.446.227-1.03.227-2.196V9.742c0-.599 0-.898-.077-1.173a2.1 2.1 0 0 0-.331-.678c-.17-.23-.407-.413-.879-.78l-2.916-2.27c-.732-.568-1.098-.853-1.503-.962a2.1 2.1 0 0 0-1.088 0c-.405.109-.77.394-1.502.963L5.037 7.11c-.472.368-.709.551-.879.781-.15.204-.263.434-.33.678-.078.275-.078.574-.078 1.173v3.175c0 1.166 0 1.75.227 2.196.2.392.519.71.91.91.446.227 1.03.227 2.196.227z"/><path d="M14.167 12.351c0 .888-.72 1.607-1.607 1.607H7.44c-.887 0-1.607-.72-1.607-1.607 0-.148.12-.268.268-.268h.857c.07 0 .125.056.125.125a.5.5 0 0 0 .5.5h4.834a.5.5 0 0 0 .5-.5c0-.069.056-.125.125-.125h.857c.148 0 .268.12.268.268"/></g></svg>
+                </label>
+              </fieldset>
+              <fieldset class="pill">
+                <legend class="hidden">Fill</legend>
+                <label title="Outline">
+                  <input type="radio" name="fill" value="outline" aria-label="Outline" checked />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M7.833 17.5c-1.867 0-2.8 0-3.513-.363a3.33 3.33 0 0 1-1.457-1.457c-.363-.713-.363-1.646-.363-3.513v-2.059c0-.957 0-1.435.123-1.876.11-.39.29-.758.53-1.084.273-.368.65-.662 1.406-1.25l2.167-1.685c1.17-.91 1.756-1.366 2.403-1.54a3.33 3.33 0 0 1 1.742 0c.647.174 1.232.63 2.403 1.54L15.441 5.9c.756.587 1.133.881 1.406 1.25.24.325.42.692.53 1.083.123.44.123.92.123 1.876v2.059c0 1.867 0 2.8-.363 3.513a3.33 3.33 0 0 1-1.457 1.457c-.713.363-1.646.363-3.513.363zm5.084-1.25c1.166 0 1.75 0 2.196-.227.392-.2.71-.518.91-.91.227-.446.227-1.03.227-2.196V9.742c0-.599 0-.898-.077-1.173a2.1 2.1 0 0 0-.331-.678c-.17-.23-.407-.413-.879-.78l-2.916-2.27c-.732-.568-1.098-.853-1.503-.962a2.1 2.1 0 0 0-1.088 0c-.405.109-.77.394-1.502.963L5.037 7.11c-.472.368-.709.551-.879.781-.15.204-.263.434-.33.678-.078.275-.078.574-.078 1.173v3.175c0 1.166 0 1.75.227 2.196.2.392.519.71.91.91.446.227 1.03.227 2.196.227z"/><path d="M14.167 12.351c0 .888-.72 1.607-1.607 1.607H7.44c-.887 0-1.607-.72-1.607-1.607 0-.148.12-.268.268-.268h.857c.07 0 .125.056.125.125a.5.5 0 0 0 .5.5h4.834a.5.5 0 0 0 .5-.5c0-.069.056-.125.125-.125h.857c.148 0 .268.12.268.268"/></g></svg>
+                </label>
+                <label title="Solid">
+                  <input type="radio" name="fill" value="solid" aria-label="Solid" />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.559 5.899c-.756.587-1.133.881-1.406 1.25-.24.325-.42.692-.53 1.083-.123.44-.123.92-.123 1.876v2.059c0 1.867 0 2.8.363 3.513.32.627.83 1.137 1.457 1.457.713.363 1.646.363 3.513.363h4.334c1.867 0 2.8 0 3.513-.363a3.33 3.33 0 0 0 1.457-1.457c.363-.713.363-1.646.363-3.513v-2.059c0-.957 0-1.435-.123-1.876a3.3 3.3 0 0 0-.53-1.084c-.273-.368-.65-.662-1.406-1.25l-2.167-1.685c-1.17-.91-1.756-1.366-2.403-1.54a3.33 3.33 0 0 0-1.742 0c-.647.174-1.232.63-2.403 1.54zm1.542 7.018a.27.27 0 0 0-.268.268c0 .887.72 1.607 1.607 1.607h5.12c.887 0 1.607-.72 1.607-1.607a.27.27 0 0 0-.268-.268h-.857a.125.125 0 0 0-.125.125.5.5 0 0 1-.5.5H7.583a.5.5 0 0 1-.5-.5.125.125 0 0 0-.125-.125z" clip-rule="evenodd"/></svg>
+                </label>
+                <label title="Tonal">
+                  <input type="radio" name="fill" value="tonal" aria-label="Tonal" />
+                  <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.559 5.899c-.756.587-1.133.881-1.406 1.25-.24.325-.42.692-.53 1.083-.123.44-.123.92-.123 1.876v2.059c0 1.867 0 2.8.363 3.513.32.627.83 1.137 1.457 1.457.713.363 1.646.363 3.513.363h4.334c1.867 0 2.8 0 3.513-.363a3.33 3.33 0 0 0 1.457-1.457c.363-.713.363-1.646.363-3.513v-2.059c0-.957 0-1.435-.123-1.876a3.3 3.3 0 0 0-.53-1.084c-.273-.368-.65-.662-1.406-1.25l-2.167-1.685c-1.17-.91-1.756-1.366-2.403-1.54a3.33 3.33 0 0 0-1.742 0c-.647.174-1.232.63-2.403 1.54z" clip-rule="evenodd" opacity=".3"/><path d="M12.56 14.792H7.44c-.887 0-1.607-.72-1.607-1.607 0-.148.12-.268.268-.268h.857c.07 0 .125.056.125.125a.5.5 0 0 0 .5.5h4.834a.5.5 0 0 0 .5-.5c0-.07.056-.125.125-.125h.857c.148 0 .268.12.268.268 0 .887-.72 1.607-1.607 1.607"/></svg>
+                </label>
+              </fieldset>
+              <fieldset class="pill color">
+                <legend class="hidden">Color</legend>
+                <button type="button" name="swatch" aria-label="Pick a color" aria-expanded="false" aria-controls="picker"></button>
+                <input type="text" name="hex" value="#FFFFFF" maxlength="7" spellcheck="false" aria-label="Hex color" />
+              </fieldset>
+              <div class="picker" id="picker" role="group" aria-label="Color picker">
+                <div class="shade" role="slider" tabindex="0" aria-label="Saturation and brightness" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                <input type="range" name="hue" min="0" max="359" value="0" aria-label="Hue" />
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="content">
+        <section>
+          <h1>What are WyDee Icons?</h1>
+          <p>
+            A multi-voice collection of SVG icons originating from the Stratify Design System, WyDee Icons are designed
+            to support a variety of styles and use-cases while maintaining a sleek and mature appearance. With this
+            collection, I aim to bring a touch of modernity to product iconography while upholding clarity and
+            unambiguousness in pictography.
+          </p>
+          <p class="aside">It should go without saying, but nothing here was made with ai.</p>
+        </section>
+        <section>
+          <h2>What’s included?</h2>
+          <dl class="stats">
+            <div class="callout"><dt>Pictograms</dt><dd class="number">%PICTOGRAMS%</dd></div>
+            <div class="callout"><dt>Variants</dt><dd class="number">%VARIANTS%</dd></div>
+            <div class="styles">
+              <div class="callout"><dt>Fill Styles</dt><dd>Outline  /  Solid  /  Tonal</dd></div>
+              <div class="callout"><dt>Shape Styles</dt><dd>Sharp  /  Normal  /  Round</dd></div>
+            </div>
+            <div class="callout"><dt>Categories</dt><dd class="number">%CATEGORIES%</dd></div>
+          </dl>
+        </section>
+        <section>
+          <h2>Get started.</h2>
+          <div class="callout start"><p class="label">Placeholder</p></div>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="./home.js"></script>
+  </body>
+</html>

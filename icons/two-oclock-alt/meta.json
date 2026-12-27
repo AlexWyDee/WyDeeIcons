@@ -1,0 +1,17 @@
+{
+  "name": "Two O'clock Alt",
+  "component": "TwoOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1680",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "02 o'click",
+    "time",
+    "round"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sync Alert",
+  "component": "SyncAlert",
+  "category": "Arrows",
+  "figmaId": "1960:67",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "data sync",
+    "alerting",
+    "error",
+    "warning",
+    "exclamation"
+  ]
+}

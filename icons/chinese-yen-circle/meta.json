@@ -1,0 +1,19 @@
+{
+  "name": "Chinese Yen Circle",
+  "component": "ChineseYenCircle",
+  "category": "Monetary",
+  "figmaId": "767:1203",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "china",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

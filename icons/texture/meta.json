@@ -1,0 +1,14 @@
+{
+  "name": "Texture",
+  "component": "Texture",
+  "category": "Shapes",
+  "figmaId": "1:4187",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "mist",
+    "lines"
+  ]
+}

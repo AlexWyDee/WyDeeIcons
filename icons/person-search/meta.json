@@ -1,0 +1,15 @@
+{
+  "name": "Person Search",
+  "component": "PersonSearch",
+  "category": "People",
+  "figmaId": "1:2983",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user search"
+  ]
+}

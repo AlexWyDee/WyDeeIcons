@@ -1,0 +1,16 @@
+{
+  "name": "Browser Window Alt",
+  "component": "BrowserWindowAlt",
+  "category": "Layout",
+  "figmaId": "589:126035",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "browser window",
+    "desktop"
+  ]
+}

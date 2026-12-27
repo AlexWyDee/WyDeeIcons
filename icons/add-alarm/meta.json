@@ -1,0 +1,16 @@
+{
+  "name": "Add Alarm",
+  "component": "AddAlarm",
+  "category": "Date & Time",
+  "figmaId": "1:2156",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add alarm"
+  ]
+}

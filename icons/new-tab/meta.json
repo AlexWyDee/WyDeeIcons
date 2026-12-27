@@ -1,0 +1,18 @@
+{
+  "name": "New Tab",
+  "component": "NewTab",
+  "category": "General Actions",
+  "figmaId": "2604:182",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new item",
+    "add",
+    "duplicate",
+    "copy"
+  ]
+}

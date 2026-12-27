@@ -1,0 +1,18 @@
+{
+  "name": "Statements",
+  "component": "Statements",
+  "category": "Monetary",
+  "figmaId": "1933:68",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "money",
+    "financial",
+    "records",
+    "dollar"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "mail open",
+  "component": "MailOpen",
+  "category": "Communication",
+  "figmaId": "1:4646",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": []
+}

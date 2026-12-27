@@ -1,0 +1,15 @@
+{
+  "name": "Subtract",
+  "component": "Subtract",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "122:2409",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "subtract",
+    "minus",
+    "remove"
+  ]
+}

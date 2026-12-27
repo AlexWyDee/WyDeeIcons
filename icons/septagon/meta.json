@@ -1,0 +1,17 @@
+{
+  "name": "Septagon",
+  "component": "Septagon",
+  "category": "Shapes",
+  "figmaId": "794:230",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "seven",
+    "shape",
+    "polygon"
+  ]
+}

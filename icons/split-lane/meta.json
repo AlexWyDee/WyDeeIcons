@@ -1,0 +1,17 @@
+{
+  "name": "Split Lane",
+  "component": "SplitLane",
+  "category": "Arrows",
+  "figmaId": "425:2128",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrows",
+    "history",
+    "recount",
+    "historical",
+    "past"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Search Text",
+  "component": "SearchText",
+  "category": "Writing",
+  "figmaId": "1:3074",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "list search"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "View 360",
+  "component": "View360",
+  "category": "World & Navigation",
+  "figmaId": "1:4263",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "web",
+    "internet"
+  ]
+}

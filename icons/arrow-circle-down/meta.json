@@ -1,0 +1,19 @@
+{
+  "name": "Arrow Circle Down",
+  "component": "ArrowCircleDown",
+  "category": "Arrows",
+  "figmaId": "803:1480",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "circle"
+  ]
+}

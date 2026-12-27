@@ -1,0 +1,20 @@
+{
+  "name": "Add Person",
+  "component": "AddPerson",
+  "category": "People",
+  "figmaId": "1:2114",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add",
+    "plus",
+    "user",
+    "person",
+    "head"
+  ]
+}

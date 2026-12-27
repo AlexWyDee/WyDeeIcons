@@ -1,0 +1,14 @@
+{
+  "name": "Person Walking",
+  "component": "PersonWalking",
+  "category": "People",
+  "figmaId": "1:5090",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "mobility",
+    "travel"
+  ]
+}

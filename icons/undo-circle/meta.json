@@ -1,0 +1,17 @@
+{
+  "name": "Undo Circle",
+  "component": "UndoCircle",
+  "category": "Arrows",
+  "figmaId": "1:2704",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "redo",
+    "refresh",
+    "circle"
+  ]
+}

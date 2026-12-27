@@ -1,0 +1,16 @@
+{
+  "name": "Flag",
+  "component": "Flag",
+  "category": "Objects",
+  "figmaId": "1:5128",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "marker",
+    "goal"
+  ]
+}

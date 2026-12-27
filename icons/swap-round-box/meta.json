@@ -1,0 +1,17 @@
+{
+  "name": "Swap Round Box",
+  "component": "SwapRoundBox",
+  "category": "Arrows",
+  "figmaId": "43:5794",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "transform",
+    "switch round boxed"
+  ]
+}

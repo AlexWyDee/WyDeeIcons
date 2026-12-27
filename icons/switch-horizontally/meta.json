@@ -1,0 +1,15 @@
+{
+  "name": "Switch Horizontally",
+  "component": "SwitchHorizontally",
+  "category": "Arrows",
+  "figmaId": "1:362",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "double arrow",
+    "switch-vertical",
+    "bi-directional"
+  ]
+}

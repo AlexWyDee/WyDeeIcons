@@ -1,0 +1,14 @@
+{
+  "name": "Justified",
+  "component": "Justified",
+  "category": "Writing",
+  "figmaId": "1:2032",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "text",
+    "align justified"
+  ]
+}

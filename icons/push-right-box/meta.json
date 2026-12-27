@@ -1,0 +1,18 @@
+{
+  "name": "Push Right Box",
+  "component": "PushRightBox",
+  "category": "Arrows",
+  "figmaId": "43:5590",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Pie Chart Uneven",
+  "component": "PieChartUneven",
+  "category": "Data",
+  "figmaId": "781:2532",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "wonky pie chart"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Command Key Box",
+  "component": "CommandKeyBox",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1137:178",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "command"
+  ]
+}

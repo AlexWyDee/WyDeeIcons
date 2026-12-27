@@ -1,0 +1,16 @@
+{
+  "name": "Design Token",
+  "component": "DesignToken",
+  "category": "Misc",
+  "figmaId": "1:4238",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "design decision",
+    "data"
+  ]
+}

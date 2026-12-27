@@ -1,0 +1,18 @@
+{
+  "name": "Reload Box",
+  "component": "ReloadBox",
+  "category": "Arrows",
+  "figmaId": "43:5666",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "reload boxed",
+    "restart refresh",
+    "box"
+  ]
+}

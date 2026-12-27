@@ -1,0 +1,14 @@
+{
+  "name": "Camera Capture",
+  "component": "CameraCapture",
+  "category": "Media",
+  "figmaId": "1:2125",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "camera subject",
+    "center"
+  ]
+}

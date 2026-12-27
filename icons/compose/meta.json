@@ -1,0 +1,18 @@
+{
+  "name": "Compose",
+  "component": "Compose",
+  "category": "General Actions",
+  "figmaId": "1:31",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "write",
+    "designer",
+    "edit",
+    "markup"
+  ]
+}

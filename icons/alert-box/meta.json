@@ -1,0 +1,17 @@
+{
+  "name": "Alert Box",
+  "component": "AlertBox",
+  "category": "Alerting",
+  "figmaId": "1:1948",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "help support",
+    "info",
+    "alert"
+  ]
+}

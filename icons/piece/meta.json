@@ -1,0 +1,17 @@
+{
+  "name": "Piece",
+  "component": "Piece",
+  "category": "Layout",
+  "figmaId": "698:332",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "part",
+    "subsection",
+    "portion"
+  ]
+}

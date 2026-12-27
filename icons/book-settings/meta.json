@@ -1,0 +1,17 @@
+{
+  "name": "Book Settings",
+  "component": "BookSettings",
+  "category": "Settings",
+  "figmaId": "2192:1130",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "configuration",
+    "adjustment",
+    "reading"
+  ]
+}

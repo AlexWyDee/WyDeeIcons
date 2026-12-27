@@ -1,0 +1,16 @@
+{
+  "name": "Turn Down and Left",
+  "component": "TurnDownAndLeft",
+  "category": "Arrows",
+  "figmaId": "1:251",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "turn",
+    "direction",
+    "navigation"
+  ]
+}

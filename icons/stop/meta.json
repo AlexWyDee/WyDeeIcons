@@ -1,0 +1,16 @@
+{
+  "name": "Stop",
+  "component": "Stop",
+  "category": "Playback",
+  "figmaId": "1:3416",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media stop",
+    "playback"
+  ]
+}

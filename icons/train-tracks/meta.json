@@ -1,0 +1,16 @@
+{
+  "name": "Train Tracks",
+  "component": "TrainTracks",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "760:553",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "train",
+    "railroad",
+    "transportation",
+    "travel"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Receipt",
+  "component": "Receipt",
+  "category": "Objects",
+  "figmaId": "1:889",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "license",
+    "sheet",
+    "paper",
+    "receipt",
+    "scroll"
+  ]
+}

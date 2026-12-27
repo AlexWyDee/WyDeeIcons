@@ -1,0 +1,16 @@
+{
+  "name": "Search Area",
+  "component": "SearchArea",
+  "category": "General Actions",
+  "figmaId": "789:71",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "scan",
+    "view",
+    "region",
+    "area"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Dashboard",
+  "component": "Dashboard",
+  "category": "Layout",
+  "figmaId": "1:1343",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "cards"
+  ]
+}

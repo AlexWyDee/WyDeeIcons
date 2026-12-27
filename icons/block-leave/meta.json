@@ -1,0 +1,16 @@
+{
+  "name": "Block Leave",
+  "component": "BlockLeave",
+  "category": "General Actions",
+  "figmaId": "319:2513",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "exit",
+    "leave",
+    "quit",
+    "terminate"
+  ]
+}

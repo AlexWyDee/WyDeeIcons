@@ -1,0 +1,14 @@
+{
+  "name": "Third Lines Horizontal",
+  "component": "ThirdLinesHorizontal",
+  "category": "Layout",
+  "figmaId": "1:1334",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout",
+    "third horizontal lines"
+  ]
+}

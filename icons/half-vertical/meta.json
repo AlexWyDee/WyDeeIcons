@@ -1,0 +1,16 @@
+{
+  "name": "Half Vertical",
+  "component": "HalfVertical",
+  "category": "Layout",
+  "figmaId": "1:1441",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "half vertical"
+  ]
+}

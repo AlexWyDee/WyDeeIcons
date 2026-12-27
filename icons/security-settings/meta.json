@@ -1,0 +1,19 @@
+{
+  "name": "Security Settings",
+  "component": "SecuritySettings",
+  "category": "Settings",
+  "figmaId": "2190:613",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "settings",
+    "preferences",
+    "configuration",
+    "security",
+    "shield"
+  ]
+}

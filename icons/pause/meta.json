@@ -1,0 +1,16 @@
+{
+  "name": "Pause",
+  "component": "Pause",
+  "category": "Playback",
+  "figmaId": "1:3325",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media pause",
+    "playback"
+  ]
+}

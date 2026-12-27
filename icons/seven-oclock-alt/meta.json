@@ -1,0 +1,17 @@
+{
+  "name": "Seven O'clock Alt",
+  "component": "SevenOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1648",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "07 o'click",
+    "time",
+    "round"
+  ]
+}

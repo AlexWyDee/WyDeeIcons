@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M7.5 19.25H13v-5h1.5v6.5H6v-6.5h1.5z"/>
+  <path d="M17.5 19.25h4v1.5H16v-6.5h1.5z"/>
+  <path d="M4 20.25H2.5v-1.5H4z"/>
+  <path d="M4 17.25H2.5v-1.5H4z"/>
+  <path d="M4 11.25h18v1.5H4v1.5H2.5v-4.5H4z"/>
+  <path d="M14.5 9.75H13v-5H7.5v5H6v-6.5h8.5z"/>
+  <path d="M21.5 4.75h-4v5H16v-6.5h5.5z"/>
+  <path d="M4 8.25H2.5v-1.5H4z"/>
+  <path d="M4 5.25H2.5v-1.5H4z"/>
+</svg>

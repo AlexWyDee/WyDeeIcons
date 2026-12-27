@@ -1,0 +1,17 @@
+{
+  "name": "Moon",
+  "component": "Moon",
+  "category": "Weather & Nature",
+  "figmaId": "1058:185",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dark mode",
+    "moon",
+    "snooze"
+  ]
+}

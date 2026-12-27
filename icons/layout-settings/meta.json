@@ -1,0 +1,18 @@
+{
+  "name": "Layout Settings",
+  "component": "LayoutSettings",
+  "category": "Settings",
+  "figmaId": "2192:1102",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "configuration",
+    "adjustment",
+    "arrangement",
+    "dashboard"
+  ]
+}

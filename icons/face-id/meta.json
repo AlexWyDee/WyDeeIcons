@@ -1,0 +1,16 @@
+{
+  "name": "Face-id",
+  "component": "FaceId",
+  "category": "People",
+  "figmaId": "1:3895",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "face id",
+    "unlock",
+    "recognize",
+    "authenticate"
+  ]
+}

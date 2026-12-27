@@ -1,0 +1,20 @@
+{
+  "name": "headphones off",
+  "component": "HeadphonesOff",
+  "category": "Audio",
+  "figmaId": "1:5083",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "earbuds",
+    "sound",
+    "noise cancel",
+    "off",
+    "silence",
+    "mute"
+  ]
+}

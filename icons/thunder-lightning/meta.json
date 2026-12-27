@@ -1,0 +1,17 @@
+{
+  "name": "Thunder Lightning",
+  "component": "ThunderLightning",
+  "category": "Weather & Nature",
+  "figmaId": "702:1441",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "lightning",
+    "thunderstorm",
+    "bad weather"
+  ]
+}

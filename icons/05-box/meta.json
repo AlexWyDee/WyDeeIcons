@@ -1,0 +1,16 @@
+{
+  "name": "05 Box",
+  "component": "Icon05Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1858",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number 5",
+    "#5"
+  ]
+}

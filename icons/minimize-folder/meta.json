@@ -1,0 +1,19 @@
+{
+  "name": "Minimize Folder",
+  "component": "MinimizeFolder",
+  "category": "Docs",
+  "figmaId": "1:562",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "folder minus",
+    "remove",
+    "organize",
+    "catalogue",
+    "minimize"
+  ]
+}

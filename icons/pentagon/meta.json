@@ -1,0 +1,17 @@
+{
+  "name": "Pentagon",
+  "component": "Pentagon",
+  "category": "Shapes",
+  "figmaId": "760:561",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "five",
+    "shape",
+    "polygon"
+  ]
+}

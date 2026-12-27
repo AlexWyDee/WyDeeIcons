@@ -1,0 +1,16 @@
+{
+  "name": "Justify Right",
+  "component": "JustifyRight",
+  "category": "Writing",
+  "figmaId": "1:2047",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "text",
+    "align",
+    "justify",
+    "right"
+  ]
+}

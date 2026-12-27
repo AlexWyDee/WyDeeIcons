@@ -1,0 +1,15 @@
+{
+  "name": "Left Panel Open",
+  "component": "LeftPanelOpen",
+  "category": "Layout",
+  "figmaId": "1907:90",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "panel",
+    "side",
+    "drawer"
+  ]
+}

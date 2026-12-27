@@ -1,0 +1,16 @@
+{
+  "name": "Full Refresh Alt",
+  "component": "FullRefreshAlt",
+  "category": "Arrows",
+  "figmaId": "1957:74",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "redo",
+    "reload",
+    "refresh",
+    "rotate"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Text Highlights Alt",
+  "component": "TextHighlightsAlt",
+  "category": "Writing",
+  "figmaId": "586:55723",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "text",
+    "read",
+    "callouts",
+    "references"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Component",
+  "component": "Component",
+  "category": "Misc",
+  "figmaId": "1:4118",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "diamond"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Person Off",
+  "component": "PersonOff",
+  "category": "People",
+  "figmaId": "1:2960",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user",
+    "person",
+    "head"
+  ]
+}

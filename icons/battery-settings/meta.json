@@ -1,0 +1,17 @@
+{
+  "name": "Battery Settings",
+  "component": "BatterySettings",
+  "category": "Settings",
+  "figmaId": "2193:1279",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "power",
+    "management",
+    "adjustment"
+  ]
+}

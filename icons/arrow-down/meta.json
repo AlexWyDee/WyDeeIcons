@@ -1,0 +1,15 @@
+{
+  "name": "Arrow Down",
+  "component": "ArrowDown",
+  "category": "Arrows",
+  "figmaId": "1:194",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point"
+  ]
+}

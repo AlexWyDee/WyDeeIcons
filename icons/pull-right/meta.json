@@ -1,0 +1,16 @@
+{
+  "name": "Pull Right",
+  "component": "PullRight",
+  "category": "Arrows",
+  "figmaId": "1:239",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

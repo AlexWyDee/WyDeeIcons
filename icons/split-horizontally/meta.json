@@ -1,0 +1,16 @@
+{
+  "name": "Split Horizontally",
+  "component": "SplitHorizontally",
+  "category": "Arrows",
+  "figmaId": "1:357",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "separator-horizontal",
+    "expand",
+    "split"
+  ]
+}

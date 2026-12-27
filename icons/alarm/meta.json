@@ -1,0 +1,15 @@
+{
+  "name": "Alarm",
+  "component": "Alarm",
+  "category": "Date & Time",
+  "figmaId": "1:2142",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "alarm clock"
+  ]
+}

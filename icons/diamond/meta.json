@@ -1,0 +1,16 @@
+{
+  "name": "Diamond",
+  "component": "Diamond",
+  "category": "Objects",
+  "figmaId": "1:4584",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "gem",
+    "tough"
+  ]
+}

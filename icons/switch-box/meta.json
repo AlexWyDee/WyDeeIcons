@@ -1,0 +1,16 @@
+{
+  "name": "Switch Box",
+  "component": "SwitchBox",
+  "category": "Arrows",
+  "figmaId": "43:5736",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "switch box"
+  ]
+}

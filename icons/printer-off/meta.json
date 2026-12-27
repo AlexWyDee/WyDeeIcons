@@ -1,0 +1,19 @@
+{
+  "name": "printer off",
+  "component": "PrinterOff",
+  "category": "Devices",
+  "figmaId": "1:4520",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "paper",
+    "ink",
+    "scanner",
+    "off",
+    "disconnected"
+  ]
+}

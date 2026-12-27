@@ -1,0 +1,15 @@
+{
+  "name": "Write Code",
+  "component": "WriteCode",
+  "category": "Development",
+  "figmaId": "1:370",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "terminal",
+    "code"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Activity",
+  "component": "Activity",
+  "category": "Misc",
+  "figmaId": "1:3994",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "heart beat"
+  ]
+}

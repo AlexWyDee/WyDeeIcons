@@ -1,0 +1,17 @@
+{
+  "name": "Layers",
+  "component": "Layers",
+  "category": "Shapes",
+  "figmaId": "1:3056",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layers intersect",
+    "copy",
+    "boolean"
+  ]
+}

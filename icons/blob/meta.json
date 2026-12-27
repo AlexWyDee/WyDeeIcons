@@ -1,0 +1,16 @@
+{
+  "name": "Blob",
+  "component": "Blob",
+  "category": "Shapes",
+  "figmaId": "214:2414",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "sample",
+    "image"
+  ]
+}

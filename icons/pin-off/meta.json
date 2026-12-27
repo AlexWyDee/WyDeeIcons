@@ -1,0 +1,15 @@
+{
+  "name": "Pin Off",
+  "component": "PinOff",
+  "category": "General Actions",
+  "figmaId": "1:4307",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "pinned"
+  ]
+}

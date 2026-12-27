@@ -1,0 +1,16 @@
+{
+  "name": "Keyboard Up",
+  "component": "KeyboardUp",
+  "category": "Devices",
+  "figmaId": "1:2783",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "keyboard show",
+    "up"
+  ]
+}

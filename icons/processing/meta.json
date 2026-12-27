@@ -1,0 +1,17 @@
+{
+  "name": "Processing",
+  "component": "Processing",
+  "category": "General Actions",
+  "figmaId": "805:25",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "processing",
+    "waiting",
+    "more"
+  ]
+}

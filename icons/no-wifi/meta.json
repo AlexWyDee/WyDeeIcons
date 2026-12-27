@@ -1,0 +1,15 @@
+{
+  "name": "No WiFi",
+  "component": "NoWiFi",
+  "category": "Connectivity",
+  "figmaId": "794:219",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "no internet",
+    "disconnection",
+    "no signal"
+  ]
+}

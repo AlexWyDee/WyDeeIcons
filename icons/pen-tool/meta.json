@@ -1,0 +1,16 @@
+{
+  "name": "Pen Tool",
+  "component": "PenTool",
+  "category": "Objects",
+  "figmaId": "915:152",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "ink",
+    "illustrator"
+  ]
+}

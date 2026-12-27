@@ -1,0 +1,16 @@
+{
+  "name": "Intersect",
+  "component": "Intersect",
+  "category": "Shapes",
+  "figmaId": "1:3044",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layers intersect",
+    "boolean"
+  ]
+}

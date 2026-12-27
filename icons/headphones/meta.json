@@ -1,0 +1,17 @@
+{
+  "name": "headphones",
+  "component": "Headphones",
+  "category": "Audio",
+  "figmaId": "1:5080",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "earbuds",
+    "sound",
+    "noise cancel"
+  ]
+}

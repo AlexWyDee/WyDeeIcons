@@ -1,0 +1,18 @@
+{
+  "name": "Cancel Event",
+  "component": "CancelEvent",
+  "category": "Date & Time",
+  "figmaId": "2231:66",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "add",
+    "new",
+    "plus"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Remove Person",
+  "component": "RemovePerson",
+  "category": "People",
+  "figmaId": "1:2951",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user minus",
+    "remove"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Shift",
+  "component": "Shift",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1157:559",
+  "width": 35,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key",
+    "shift",
+    "word"
+  ]
+}

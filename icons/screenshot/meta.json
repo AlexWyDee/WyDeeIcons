@@ -1,0 +1,15 @@
+{
+  "name": "Screenshot",
+  "component": "Screenshot",
+  "category": "Media",
+  "figmaId": "1:3067",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "screenshot",
+    "selection",
+    "capture"
+  ]
+}

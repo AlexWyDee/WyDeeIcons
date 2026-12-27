@@ -1,0 +1,19 @@
+{
+  "name": "Notification Settings",
+  "component": "NotificationSettings",
+  "category": "Settings",
+  "figmaId": "2190:641",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "settings",
+    "preferences",
+    "configuration",
+    "bell",
+    "alert"
+  ]
+}

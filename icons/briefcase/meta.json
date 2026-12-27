@@ -1,0 +1,16 @@
+{
+  "name": "Briefcase",
+  "component": "Briefcase",
+  "category": "Objects",
+  "figmaId": "1279:32",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "suitcase",
+    "job"
+  ]
+}

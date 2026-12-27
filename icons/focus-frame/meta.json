@@ -1,0 +1,13 @@
+{
+  "name": "Focus Frame",
+  "component": "FocusFrame",
+  "category": "Misc",
+  "figmaId": "1:5401",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "target"
+  ]
+}

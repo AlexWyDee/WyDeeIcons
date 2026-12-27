@@ -1,0 +1,16 @@
+{
+  "name": "Re-center",
+  "component": "ReCenter",
+  "category": "Arrows",
+  "figmaId": "2179:165",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "alignment",
+    "arrangement",
+    "design",
+    "layout"
+  ]
+}

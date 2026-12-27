@@ -1,0 +1,16 @@
+{
+  "name": "Search Clipboard",
+  "component": "SearchClipboard",
+  "category": "Docs",
+  "figmaId": "1:816",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "clipboard",
+    "report-search"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Calendar Double Day",
+  "component": "CalendarDoubleDay",
+  "category": "Date & Time",
+  "figmaId": "2238:161",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar view",
+    "two days"
+  ]
+}

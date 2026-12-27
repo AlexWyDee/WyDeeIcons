@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M14 7.75h-2v-1.5h2z"/>
+  <path d="M16 7.75h2v-1.5h-2z"/>
+  <path d="M18 11.75h-2v-1.5h2z"/>
+  <path d="M16 15.75h2v-1.5h-2z"/>
+  <path d="M5 17.5V19h6v-1.5h-1v.5H6v-.5z"/>
+  <path fill-rule="evenodd" d="M22 22H2v-8.5l6-6V2h14zM9.5 9V3.5h11v17H14v-7zm3 5.121V20.5h-9v-6.379l4.5-4.5z"/>
+</svg>

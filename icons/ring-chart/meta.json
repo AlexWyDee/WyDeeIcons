@@ -1,0 +1,17 @@
+{
+  "name": "Ring Chart",
+  "component": "RingChart",
+  "category": "Data",
+  "figmaId": "1:3474",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data visualization",
+    "ring chart",
+    "donut"
+  ]
+}

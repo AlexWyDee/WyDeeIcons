@@ -1,0 +1,17 @@
+{
+  "name": "Brush",
+  "component": "Brush",
+  "category": "Objects",
+  "figmaId": "6:3",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "edit",
+    "mark",
+    "paint brush"
+  ]
+}

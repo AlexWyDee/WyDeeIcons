@@ -1,0 +1,15 @@
+{
+  "name": "Atom",
+  "component": "Atom",
+  "category": "Objects",
+  "figmaId": "1:5133",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "chemistry"
+  ]
+}

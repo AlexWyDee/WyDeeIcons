@@ -1,0 +1,17 @@
+{
+  "name": "Search Bar",
+  "component": "SearchBar",
+  "category": "General Actions",
+  "figmaId": "1:116",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "enable atlas",
+    "search",
+    "find"
+  ]
+}

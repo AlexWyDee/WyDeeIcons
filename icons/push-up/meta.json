@@ -1,0 +1,16 @@
+{
+  "name": "Push Up",
+  "component": "PushUp",
+  "category": "Arrows",
+  "figmaId": "1:269",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Five O'clock",
+  "component": "FiveOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1820",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "05 o'click",
+    "time",
+    "square"
+  ]
+}

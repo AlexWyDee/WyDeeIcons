@@ -1,0 +1,15 @@
+{
+  "name": "Shopping Bag",
+  "component": "ShoppingBag",
+  "category": "Objects",
+  "figmaId": "1175:263",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "store"
+  ]
+}

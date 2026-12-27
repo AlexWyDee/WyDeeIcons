@@ -1,0 +1,17 @@
+{
+  "name": "ID Badge",
+  "component": "IDBadge",
+  "category": "Objects",
+  "figmaId": "1:5096",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "identification",
+    "profile",
+    "access"
+  ]
+}

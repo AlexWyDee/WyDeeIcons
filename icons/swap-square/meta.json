@@ -1,0 +1,14 @@
+{
+  "name": "Swap Square",
+  "component": "SwapSquare",
+  "category": "Arrows",
+  "figmaId": "1:347",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "switch square"
+  ]
+}

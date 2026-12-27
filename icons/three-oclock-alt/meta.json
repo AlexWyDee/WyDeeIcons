@@ -1,0 +1,17 @@
+{
+  "name": "Three O'clock Alt",
+  "component": "ThreeOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1672",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "03 o'click",
+    "time",
+    "round"
+  ]
+}

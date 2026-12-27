@@ -1,0 +1,15 @@
+{
+  "name": "Live Feed",
+  "component": "LiveFeed",
+  "category": "Connectivity",
+  "figmaId": "420:2451",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "news",
+    "realtime",
+    "wifi"
+  ]
+}

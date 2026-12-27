@@ -1,0 +1,16 @@
+{
+  "name": "Align to Bottom",
+  "component": "AlignToBottom",
+  "category": "Layout",
+  "figmaId": "1:1196",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-bottom"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Minimize Window",
+  "component": "MinimizeWindow",
+  "category": "Misc",
+  "figmaId": "972:181",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "minimize",
+    "hide"
+  ]
+}

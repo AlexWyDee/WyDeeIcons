@@ -1,0 +1,18 @@
+{
+  "name": "keyboard",
+  "component": "Keyboard",
+  "category": "Devices",
+  "figmaId": "1:4862",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "keys",
+    "type",
+    "write",
+    "device"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Double Chevron Circle Down",
+  "component": "DoubleChevronCircleDown",
+  "category": "Arrows",
+  "figmaId": "803:1381",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "double arrow",
+    "direction",
+    "point",
+    "chevron",
+    "circle"
+  ]
+}

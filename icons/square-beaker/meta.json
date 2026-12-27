@@ -1,0 +1,16 @@
+{
+  "name": "Square Beaker",
+  "component": "SquareBeaker",
+  "category": "Objects",
+  "figmaId": "2328:100",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "lab",
+    "science"
+  ]
+}

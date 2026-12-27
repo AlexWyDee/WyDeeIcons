@@ -1,0 +1,18 @@
+{
+  "name": "Message Comment",
+  "component": "MessageComment",
+  "category": "Communication",
+  "figmaId": "1:1053",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "message",
+    "thread",
+    "comment",
+    "typing"
+  ]
+}

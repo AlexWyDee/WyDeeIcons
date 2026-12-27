@@ -1,0 +1,17 @@
+{
+  "name": "Cloud Lock",
+  "component": "CloudLock",
+  "category": "Data",
+  "figmaId": "1:2521",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cloud lock",
+    "secure",
+    "privacy"
+  ]
+}

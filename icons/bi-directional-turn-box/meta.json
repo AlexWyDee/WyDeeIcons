@@ -1,0 +1,19 @@
+{
+  "name": "Bi-directional Turn Box",
+  "component": "BiDirectionalTurnBox",
+  "category": "Arrows",
+  "figmaId": "43:5652",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "double arrow",
+    "turn",
+    "direction",
+    "navigation",
+    "bi-directional"
+  ]
+}

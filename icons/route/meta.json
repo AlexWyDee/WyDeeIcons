@@ -1,0 +1,18 @@
+{
+  "name": "Route",
+  "component": "Route",
+  "category": "World & Navigation",
+  "figmaId": "1:3346",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "route",
+    "map",
+    "path",
+    "directions"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Atlas Data 04",
+  "component": "AtlasData04",
+  "category": "Misc",
+  "figmaId": "933:352",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data collection",
+    "group"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cloud Off",
+  "component": "CloudOff",
+  "category": "Data",
+  "figmaId": "1:2390",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cloud off"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Chevron Down",
+  "component": "ChevronDown",
+  "category": "Arrows",
+  "figmaId": "1:296",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron"
+  ]
+}

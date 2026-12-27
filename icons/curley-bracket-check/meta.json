@@ -1,0 +1,15 @@
+{
+  "name": "Curley Bracket Check",
+  "component": "CurleyBracketCheck",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "605:229",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "operation",
+    "math",
+    "parenthesis"
+  ]
+}

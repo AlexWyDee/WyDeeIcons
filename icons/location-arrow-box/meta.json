@@ -1,0 +1,16 @@
+{
+  "name": "Location Arrow Box",
+  "component": "LocationArrowBox",
+  "category": "World & Navigation",
+  "figmaId": "1:2564",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "gps",
+    "location"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "QR Code",
+  "component": "QRCode",
+  "category": "Communication",
+  "figmaId": "1:1025",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "qr code",
+    "message",
+    "camera"
+  ]
+}

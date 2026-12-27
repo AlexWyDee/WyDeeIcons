@@ -1,0 +1,14 @@
+{
+  "name": "Scope Sight",
+  "component": "ScopeSight",
+  "category": "Misc",
+  "figmaId": "600:4345",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "target",
+    "precision"
+  ]
+}

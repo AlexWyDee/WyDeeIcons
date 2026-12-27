@@ -1,0 +1,17 @@
+{
+  "name": "Alt Key Box 2",
+  "component": "AltKeyBox2",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1148:433",
+  "width": 27,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "alt",
+    "word"
+  ]
+}

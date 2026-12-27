@@ -1,0 +1,17 @@
+{
+  "name": "Folder Off",
+  "component": "FolderOff",
+  "category": "Docs",
+  "figmaId": "1:570",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "folder off",
+    "organize",
+    "catalogue"
+  ]
+}

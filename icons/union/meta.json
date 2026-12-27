@@ -1,0 +1,17 @@
+{
+  "name": "Union",
+  "component": "Union",
+  "category": "Shapes",
+  "figmaId": "1:3051",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layers union",
+    "boolean",
+    "merge"
+  ]
+}

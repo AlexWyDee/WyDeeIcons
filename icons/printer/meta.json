@@ -1,0 +1,17 @@
+{
+  "name": "printer",
+  "component": "Printer",
+  "category": "Devices",
+  "figmaId": "1:4508",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "paper",
+    "ink",
+    "scanner"
+  ]
+}

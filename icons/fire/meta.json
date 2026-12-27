@@ -1,0 +1,19 @@
+{
+  "name": "Fire",
+  "component": "Fire",
+  "category": "Weather & Nature",
+  "figmaId": "756:429",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "hot",
+    "heat",
+    "burning",
+    "flame",
+    "trending"
+  ]
+}

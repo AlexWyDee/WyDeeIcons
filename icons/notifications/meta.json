@@ -1,0 +1,16 @@
+{
+  "name": "Notifications",
+  "component": "Notifications",
+  "category": "Alerting",
+  "figmaId": "1:176",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "notification",
+    "alert"
+  ]
+}

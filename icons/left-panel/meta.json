@@ -1,0 +1,16 @@
+{
+  "name": "Left Panel",
+  "component": "LeftPanel",
+  "category": "Layout",
+  "figmaId": "746:2469",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "side bar",
+    "left"
+  ]
+}

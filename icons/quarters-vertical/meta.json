@@ -1,0 +1,16 @@
+{
+  "name": "Quarters Vertical",
+  "component": "QuartersVertical",
+  "category": "Layout",
+  "figmaId": "1:1459",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "quarter vertical"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Microphone",
+  "component": "Microphone",
+  "category": "Audio",
+  "figmaId": "1:3210",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "microphone",
+    "mic",
+    "audio"
+  ]
+}

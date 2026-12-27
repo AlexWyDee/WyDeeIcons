@@ -1,0 +1,19 @@
+{
+  "name": "Recipient",
+  "component": "Recipient",
+  "category": "People",
+  "figmaId": "1966:114",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "receiving",
+    "referred",
+    "inbound",
+    "to",
+    "receiver"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Wind",
+  "component": "Wind",
+  "category": "Weather & Nature",
+  "figmaId": "714:174",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "wind",
+    "gust",
+    "blustery",
+    "weather"
+  ]
+}

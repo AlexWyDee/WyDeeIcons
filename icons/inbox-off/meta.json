@@ -1,0 +1,16 @@
+{
+  "name": "Inbox Off",
+  "component": "InboxOff",
+  "category": "Communication",
+  "figmaId": "1:2582",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "inbox off",
+    "mail"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Add to Clipboard",
+  "component": "AddToClipboard",
+  "category": "Docs",
+  "figmaId": "1:459",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add to clipboard",
+    "copy",
+    "plus",
+    "new"
+  ]
+}

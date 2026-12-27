@@ -1,0 +1,16 @@
+{
+  "name": "Event Confirmed",
+  "component": "EventConfirmed",
+  "category": "Date & Time",
+  "figmaId": "561:120",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "week"
+  ]
+}

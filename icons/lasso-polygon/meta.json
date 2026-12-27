@@ -1,0 +1,13 @@
+{
+  "name": "Lasso Polygon",
+  "component": "LassoPolygon",
+  "category": "Misc",
+  "figmaId": "1:4273",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "selection"
+  ]
+}

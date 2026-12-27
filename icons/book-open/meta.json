@@ -1,0 +1,19 @@
+{
+  "name": "Book Open",
+  "component": "BookOpen",
+  "category": "Docs",
+  "figmaId": "1:5022",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "writing",
+    "literature",
+    "read",
+    "document",
+    "story"
+  ]
+}

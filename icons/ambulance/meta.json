@@ -1,0 +1,19 @@
+{
+  "name": "Ambulance",
+  "component": "Ambulance",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1962:112",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "health",
+    "emergency",
+    "care",
+    "emt",
+    "hospital"
+  ]
+}

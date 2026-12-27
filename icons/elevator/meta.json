@@ -1,0 +1,17 @@
+{
+  "name": "Elevator",
+  "component": "Elevator",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "600:4361",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "building",
+    "travel",
+    "floors"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Add Video",
+  "component": "AddVideo",
+  "category": "Media",
+  "figmaId": "2626:239",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add video",
+    "movie",
+    "motion picture",
+    "animation"
+  ]
+}

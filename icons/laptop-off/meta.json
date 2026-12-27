@@ -1,0 +1,17 @@
+{
+  "name": "Laptop Off",
+  "component": "LaptopOff",
+  "category": "Devices",
+  "figmaId": "1:3871",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "laptop off",
+    "computer off"
+  ]
+}

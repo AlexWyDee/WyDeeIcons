@@ -1,0 +1,18 @@
+{
+  "name": "Smart Watch Off",
+  "component": "SmartWatchOff",
+  "category": "Devices",
+  "figmaId": "1:3957",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "watch off",
+    "smart watch off",
+    "screen"
+  ]
+}

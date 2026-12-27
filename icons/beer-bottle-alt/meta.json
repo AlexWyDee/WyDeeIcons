@@ -1,0 +1,17 @@
+{
+  "name": "Beer Bottle Alt",
+  "component": "BeerBottleAlt",
+  "category": "Objects",
+  "figmaId": "698:70",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "glass bottle",
+    "beer",
+    "alcohol"
+  ]
+}

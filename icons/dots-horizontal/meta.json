@@ -1,0 +1,14 @@
+{
+  "name": "Dots Horizontal",
+  "component": "DotsHorizontal",
+  "category": "General Actions",
+  "figmaId": "63:2494",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "menu",
+    "options"
+  ]
+}

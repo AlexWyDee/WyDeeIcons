@@ -1,0 +1,19 @@
+{
+  "name": "Book",
+  "component": "Book",
+  "category": "Docs",
+  "figmaId": "1:4974",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "writing",
+    "literature",
+    "read",
+    "document",
+    "story"
+  ]
+}

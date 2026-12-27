@@ -1,0 +1,16 @@
+{
+  "name": "Filter",
+  "component": "Filter",
+  "category": "General Actions",
+  "figmaId": "1922:66",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "search",
+    "limit",
+    "criteria",
+    "filtering"
+  ]
+}

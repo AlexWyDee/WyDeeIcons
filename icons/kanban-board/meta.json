@@ -1,0 +1,18 @@
+{
+  "name": "Kanban Board",
+  "component": "KanbanBoard",
+  "category": "Layout",
+  "figmaId": "1:1185",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "kanban",
+    "cards",
+    "columns"
+  ]
+}

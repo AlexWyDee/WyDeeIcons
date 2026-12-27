@@ -1,0 +1,15 @@
+{
+  "name": "Grip Grid",
+  "component": "GripGrid",
+  "category": "Layout",
+  "figmaId": "1:4225",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "grid dots",
+    "dots",
+    "drag"
+  ]
+}

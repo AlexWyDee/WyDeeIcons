@@ -1,0 +1,19 @@
+{
+  "name": "Speaking",
+  "component": "Speaking",
+  "category": "People",
+  "figmaId": "1971:66",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "audio",
+    "speaking",
+    "talking",
+    "conversation",
+    "dialog"
+  ]
+}

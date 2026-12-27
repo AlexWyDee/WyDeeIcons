@@ -1,0 +1,15 @@
+{
+  "name": "Droplet Off",
+  "component": "DropletOff",
+  "category": "Objects",
+  "figmaId": "1:5033",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "water off"
+  ]
+}

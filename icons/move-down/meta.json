@@ -1,0 +1,19 @@
+{
+  "name": "Move Down",
+  "component": "MoveDown",
+  "category": "General Actions",
+  "figmaId": "1989:134",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shift",
+    "move",
+    "reorder",
+    "adjust",
+    "nudge"
+  ]
+}

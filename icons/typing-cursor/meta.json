@@ -1,0 +1,17 @@
+{
+  "name": "Typing Cursor",
+  "component": "TypingCursor",
+  "category": "Writing",
+  "figmaId": "600:4263",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "writing",
+    "text",
+    "typing",
+    "copy",
+    "content"
+  ]
+}

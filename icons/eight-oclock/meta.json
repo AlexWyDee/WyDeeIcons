@@ -1,0 +1,17 @@
+{
+  "name": "Eight O'clock",
+  "component": "EightOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1784",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "08 o'click",
+    "time",
+    "square"
+  ]
+}

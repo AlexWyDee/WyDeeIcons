@@ -1,0 +1,17 @@
+{
+  "name": "Delete",
+  "component": "Delete",
+  "category": "General Actions",
+  "figmaId": "1:2616",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "backspace",
+    "remove",
+    "delete"
+  ]
+}

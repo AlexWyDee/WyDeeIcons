@@ -1,0 +1,18 @@
+{
+  "name": "Plant",
+  "component": "Plant",
+  "category": "Weather & Nature",
+  "figmaId": "2573:204",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "leaf",
+    "green",
+    "meditate",
+    "growth"
+  ]
+}

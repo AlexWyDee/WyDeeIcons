@@ -1,0 +1,16 @@
+{
+  "name": "WiFi Off",
+  "component": "WiFiOff",
+  "category": "Connectivity",
+  "figmaId": "793:208",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "internet",
+    "connection",
+    "connectivity",
+    "signal"
+  ]
+}

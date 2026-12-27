@@ -1,0 +1,18 @@
+{
+  "name": "Tablet Landscape",
+  "component": "TabletLandscape",
+  "category": "Devices",
+  "figmaId": "1:3812",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "ipad-horizontal",
+    "tablet",
+    "screen"
+  ]
+}

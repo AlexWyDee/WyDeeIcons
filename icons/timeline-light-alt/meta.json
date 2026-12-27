@@ -1,0 +1,16 @@
+{
+  "name": "Timeline Light Alt",
+  "component": "TimelineLightAlt",
+  "category": "Data",
+  "figmaId": "2560:215",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "story",
+    "path",
+    "activity",
+    "time"
+  ]
+}

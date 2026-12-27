@@ -1,0 +1,17 @@
+{
+  "name": "Heart Off",
+  "component": "HeartOff",
+  "category": "General Actions",
+  "figmaId": "1:2334",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "heart",
+    "like",
+    "favorite off"
+  ]
+}

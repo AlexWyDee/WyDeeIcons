@@ -1,0 +1,15 @@
+{
+  "name": "Droplet",
+  "component": "Droplet",
+  "category": "Shapes",
+  "figmaId": "1:5028",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "water"
+  ]
+}

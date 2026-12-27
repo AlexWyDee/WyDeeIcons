@@ -1,0 +1,17 @@
+{
+  "name": "Maximize Box",
+  "component": "MaximizeBox",
+  "category": "Arrows",
+  "figmaId": "43:5765",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "maximize",
+    "expand box"
+  ]
+}

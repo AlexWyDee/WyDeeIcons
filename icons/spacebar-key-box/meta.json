@@ -1,0 +1,16 @@
+{
+  "name": "Spacebar Key Box",
+  "component": "SpacebarKeyBox",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1172:43",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "spacebar"
+  ]
+}

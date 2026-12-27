@@ -1,0 +1,17 @@
+{
+  "name": "Edit",
+  "component": "Edit",
+  "category": "General Actions",
+  "figmaId": "1:3112",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "edit",
+    "pencil",
+    "modify"
+  ]
+}

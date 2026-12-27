@@ -1,0 +1,16 @@
+{
+  "name": "08 Box",
+  "component": "Icon08Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1832",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number eight",
+    "#8"
+  ]
+}

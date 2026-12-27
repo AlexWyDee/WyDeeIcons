@@ -1,0 +1,16 @@
+{
+  "name": "Tornado",
+  "component": "Tornado",
+  "category": "Weather & Nature",
+  "figmaId": "714:188",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "tornado",
+    "destruction",
+    "wind",
+    "bad weather"
+  ]
+}

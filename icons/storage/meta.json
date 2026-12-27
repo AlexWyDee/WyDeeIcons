@@ -1,0 +1,17 @@
+{
+  "name": "Storage",
+  "component": "Storage",
+  "category": "Data",
+  "figmaId": "1:3718",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "storage",
+    "hard drive",
+    "saving"
+  ]
+}

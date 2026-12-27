@@ -1,0 +1,16 @@
+{
+  "name": "Dropdown Arrow Up",
+  "component": "DropdownArrowUp",
+  "category": "General Actions",
+  "figmaId": "1979:196",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dropdown",
+    "open"
+  ]
+}

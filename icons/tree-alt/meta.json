@@ -1,0 +1,19 @@
+{
+  "name": "Tree Alt",
+  "component": "TreeAlt",
+  "category": "Weather & Nature",
+  "figmaId": "714:118",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "nature",
+    "tree",
+    "elm",
+    "oak",
+    "wood"
+  ]
+}

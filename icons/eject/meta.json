@@ -1,0 +1,15 @@
+{
+  "name": "Eject",
+  "component": "Eject",
+  "category": "Playback",
+  "figmaId": "1:3315",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media eject"
+  ]
+}

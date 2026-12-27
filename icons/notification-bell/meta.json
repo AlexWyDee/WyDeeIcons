@@ -1,0 +1,15 @@
+{
+  "name": "Notification Bell",
+  "component": "NotificationBell",
+  "category": "Alerting",
+  "figmaId": "1:2186",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "notification bell"
+  ]
+}

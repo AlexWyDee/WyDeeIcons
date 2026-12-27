@@ -1,0 +1,15 @@
+{
+  "name": "Exclamation Point Off",
+  "component": "ExclamationPointOff",
+  "category": "Alerting",
+  "figmaId": "1:3600",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "exclamation-mark",
+    "factorial off",
+    "punctuation"
+  ]
+}

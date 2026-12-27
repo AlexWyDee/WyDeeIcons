@@ -1,0 +1,16 @@
+{
+  "name": "Option Key Box",
+  "component": "OptionKeyBox",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1137:184",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "option"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fold Box",
+  "component": "FoldBox",
+  "category": "Arrows",
+  "figmaId": "43:5777",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "fold",
+    "collapse box"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Equal Box",
+  "component": "EqualBox",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:2694",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "equals",
+    "circle"
+  ]
+}

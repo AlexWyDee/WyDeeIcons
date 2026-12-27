@@ -1,0 +1,18 @@
+{
+  "name": "Remove from Clipboard",
+  "component": "RemoveFromClipboard",
+  "category": "Docs",
+  "figmaId": "394:454",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "remove to clipboard",
+    "copy",
+    "x",
+    "close"
+  ]
+}

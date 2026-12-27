@@ -1,0 +1,15 @@
+{
+  "name": "Power",
+  "component": "Power",
+  "category": "General Actions",
+  "figmaId": "1:3130",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "power",
+    "start-up",
+    "turn on"
+  ]
+}

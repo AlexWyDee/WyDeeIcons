@@ -1,0 +1,15 @@
+{
+  "name": "Add Block",
+  "component": "AddBlock",
+  "category": "General Actions",
+  "figmaId": "1:3280",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "new",
+    "add section",
+    "plus"
+  ]
+}

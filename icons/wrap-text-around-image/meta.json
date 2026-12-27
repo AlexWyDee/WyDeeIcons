@@ -1,0 +1,17 @@
+{
+  "name": "Wrap Text Around Image",
+  "component": "WrapTextAroundImage",
+  "category": "Layout",
+  "figmaId": "1:101",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "format",
+    "text",
+    "enable insights"
+  ]
+}

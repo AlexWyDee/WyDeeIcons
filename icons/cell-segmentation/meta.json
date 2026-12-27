@@ -1,0 +1,15 @@
+{
+  "name": "Cell Segmentation",
+  "component": "CellSegmentation",
+  "category": "Shapes",
+  "figmaId": "118:2408",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "blob"
+  ]
+}

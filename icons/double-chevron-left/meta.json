@@ -1,0 +1,16 @@
+{
+  "name": "Double Chevron Left",
+  "component": "DoubleChevronLeft",
+  "category": "Arrows",
+  "figmaId": "1:201",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "All Directions",
+  "component": "AllDirections",
+  "category": "Arrows",
+  "figmaId": "1:308",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrows-move",
+    "all directions",
+    "move"
+  ]
+}

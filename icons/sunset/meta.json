@@ -1,0 +1,16 @@
+{
+  "name": "Sunset",
+  "component": "Sunset",
+  "category": "Weather & Nature",
+  "figmaId": "751:338",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "weather",
+    "sunset",
+    "astrological",
+    "dusk"
+  ]
+}

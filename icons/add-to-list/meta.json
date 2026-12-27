@@ -1,0 +1,16 @@
+{
+  "name": "Add to List",
+  "component": "AddToList",
+  "category": "Writing",
+  "figmaId": "218:2408",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "jot",
+    "point list",
+    "new",
+    "create"
+  ]
+}

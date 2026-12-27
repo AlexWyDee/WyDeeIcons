@@ -1,0 +1,17 @@
+{
+  "name": "Blender",
+  "component": "Blender",
+  "category": "Food & Dining",
+  "figmaId": "2565:184",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "kitchen",
+    "appliance smoothy",
+    "fruit"
+  ]
+}

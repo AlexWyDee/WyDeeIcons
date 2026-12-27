@@ -1,0 +1,13 @@
+{
+  "name": "Indent Decrease",
+  "component": "IndentDecrease",
+  "category": "Writing",
+  "figmaId": "1:2844",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "indent decrease"
+  ]
+}

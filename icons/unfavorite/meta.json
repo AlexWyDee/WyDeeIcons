@@ -1,0 +1,16 @@
+{
+  "name": "Unfavorite",
+  "component": "Unfavorite",
+  "category": "General Actions",
+  "figmaId": "781:2600",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "unfavorite",
+    "unstar"
+  ]
+}

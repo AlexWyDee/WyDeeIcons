@@ -1,0 +1,17 @@
+{
+  "name": "Shrink Box",
+  "component": "ShrinkBox",
+  "category": "Arrows",
+  "figmaId": "43:5771",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "minimize",
+    "collapse box"
+  ]
+}

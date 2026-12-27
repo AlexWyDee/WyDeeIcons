@@ -1,0 +1,16 @@
+{
+  "name": "Percentage",
+  "component": "Percentage",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "600:4056",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "math",
+    "split",
+    "portion",
+    "ratio"
+  ]
+}

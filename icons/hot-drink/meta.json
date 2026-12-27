@@ -1,0 +1,19 @@
+{
+  "name": "Hot Drink",
+  "component": "HotDrink",
+  "category": "Food & Dining",
+  "figmaId": "1:4707",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cup",
+    "drink",
+    "beverage",
+    "coffee",
+    "tea"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Hashtag",
+  "component": "Hashtag",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:3616",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "frame",
+    "hashtag",
+    "pound"
+  ]
+}

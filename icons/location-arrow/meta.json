@@ -1,0 +1,17 @@
+{
+  "name": "Location Arrow",
+  "component": "LocationArrow",
+  "category": "World & Navigation",
+  "figmaId": "1:3025",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "location arrow",
+    "map",
+    "directions"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Swap Square Box",
+  "component": "SwapSquareBox",
+  "category": "Arrows",
+  "figmaId": "43:5802",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "switch square boxed"
+  ]
+}

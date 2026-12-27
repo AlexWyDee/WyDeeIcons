@@ -1,0 +1,17 @@
+{
+  "name": "Geometry",
+  "component": "Geometry",
+  "category": "World & Navigation",
+  "figmaId": "1:5213",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "measure",
+    "precise",
+    "angle"
+  ]
+}

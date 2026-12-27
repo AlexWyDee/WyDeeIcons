@@ -1,0 +1,15 @@
+{
+  "name": "Right Panel Close",
+  "component": "RightPanelClose",
+  "category": "Layout",
+  "figmaId": "1907:69",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "panel",
+    "side",
+    "drawer"
+  ]
+}

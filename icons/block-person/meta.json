@@ -1,0 +1,16 @@
+{
+  "name": "Block Person",
+  "component": "BlockPerson",
+  "category": "People",
+  "figmaId": "1:3004",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "user x",
+    "remove"
+  ]
+}

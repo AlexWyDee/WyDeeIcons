@@ -1,0 +1,15 @@
+{
+  "name": "Hand Point",
+  "component": "HandPoint",
+  "category": "Objects",
+  "figmaId": "1:5108",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "point finger"
+  ]
+}

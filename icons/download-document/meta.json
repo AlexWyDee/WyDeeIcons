@@ -1,0 +1,16 @@
+{
+  "name": "Download Document",
+  "component": "DownloadDocument",
+  "category": "Docs",
+  "figmaId": "1:725",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file-download"
+  ]
+}

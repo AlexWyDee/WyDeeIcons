@@ -1,0 +1,15 @@
+{
+  "name": "Pin Alt",
+  "component": "PinAlt",
+  "category": "General Actions",
+  "figmaId": "1:4389",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "pinned"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Bus",
+  "component": "Bus",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "640:10767",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "travel",
+    "transportation",
+    "drive",
+    "road",
+    "vehicle"
+  ]
+}

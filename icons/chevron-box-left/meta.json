@@ -1,0 +1,19 @@
+{
+  "name": "Chevron Box Left",
+  "component": "ChevronBoxLeft",
+  "category": "Arrows",
+  "figmaId": "43:5505",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron",
+    "box"
+  ]
+}

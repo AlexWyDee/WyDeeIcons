@@ -1,0 +1,16 @@
+{
+  "name": "Visualize",
+  "component": "Visualize",
+  "category": "Misc",
+  "figmaId": "1:24",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "brightness",
+    "enable medicine visualizer"
+  ]
+}

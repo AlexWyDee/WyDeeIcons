@@ -1,0 +1,16 @@
+{
+  "name": "Waves",
+  "component": "Waves",
+  "category": "Weather & Nature",
+  "figmaId": "760:479",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "weather",
+    "waves",
+    "air",
+    "turbulence"
+  ]
+}

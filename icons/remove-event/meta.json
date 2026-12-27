@@ -1,0 +1,16 @@
+{
+  "name": "Remove Event",
+  "component": "RemoveEvent",
+  "category": "Date & Time",
+  "figmaId": "1:2422",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar",
+    "week"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Citation",
+  "component": "Citation",
+  "category": "Writing",
+  "figmaId": "857:14",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "quote"
+  ]
+}

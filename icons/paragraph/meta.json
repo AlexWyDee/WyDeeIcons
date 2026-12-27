@@ -1,0 +1,17 @@
+{
+  "name": "Paragraph",
+  "component": "Paragraph",
+  "category": "Layout",
+  "figmaId": "1:1203",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "float left",
+    "content block"
+  ]
+}

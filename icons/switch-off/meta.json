@@ -1,0 +1,17 @@
+{
+  "name": "Switch Off",
+  "component": "SwitchOff",
+  "category": "Objects",
+  "figmaId": "1:4823",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "toggle",
+    "left",
+    "switch"
+  ]
+}

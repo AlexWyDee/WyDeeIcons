@@ -1,0 +1,21 @@
+{
+  "name": "Small Medical Facility",
+  "component": "SmallMedicalFacility",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "826:187",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "start",
+    "base",
+    "landing",
+    "residence",
+    "family",
+    "medical",
+    "add"
+  ]
+}

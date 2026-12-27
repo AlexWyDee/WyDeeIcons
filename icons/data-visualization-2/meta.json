@@ -1,0 +1,14 @@
+{
+  "name": "Data Visualization 2",
+  "component": "DataVisualization2",
+  "category": "Data",
+  "figmaId": "1:3480",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "data visualization",
+    "graph 2"
+  ]
+}

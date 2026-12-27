@@ -1,0 +1,15 @@
+{
+  "name": "Swap Round",
+  "component": "SwapRound",
+  "category": "Arrows",
+  "figmaId": "1:342",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "transform",
+    "switch round"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cube Receive",
+  "component": "CubeReceive",
+  "category": "Data",
+  "figmaId": "1:3679",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package import",
+    "cube"
+  ]
+}

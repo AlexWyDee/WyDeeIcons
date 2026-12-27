@@ -1,0 +1,19 @@
+{
+  "name": "Add Document",
+  "component": "AddDocument",
+  "category": "Docs",
+  "figmaId": "1:947",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add paper",
+    "document",
+    "plus",
+    "file",
+    "new"
+  ]
+}

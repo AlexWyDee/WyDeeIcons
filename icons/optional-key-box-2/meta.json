@@ -1,0 +1,17 @@
+{
+  "name": "Optional Key Box 2",
+  "component": "OptionalKeyBox2",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1148:427",
+  "width": 32,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "option",
+    "word"
+  ]
+}

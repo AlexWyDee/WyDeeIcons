@@ -1,0 +1,16 @@
+{
+  "name": "Speedometer Off",
+  "component": "SpeedometerOff",
+  "category": "Data",
+  "figmaId": "1:3551",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dashboard",
+    "speedometer off"
+  ]
+}

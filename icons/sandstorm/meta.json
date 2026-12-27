@@ -1,0 +1,16 @@
+{
+  "name": "Sandstorm",
+  "component": "Sandstorm",
+  "category": "Weather & Nature",
+  "figmaId": "714:181",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "sandstorm",
+    "dust",
+    "wind",
+    "bad weather"
+  ]
+}

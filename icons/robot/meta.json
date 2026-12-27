@@ -1,0 +1,17 @@
+{
+  "name": "Robot",
+  "component": "Robot",
+  "category": "Misc",
+  "figmaId": "698:279",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "mechatronic",
+    "assistant",
+    "mechanical"
+  ]
+}

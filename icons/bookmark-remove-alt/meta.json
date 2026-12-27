@@ -1,0 +1,16 @@
+{
+  "name": "Bookmark Remove Alt",
+  "component": "BookmarkRemoveAlt",
+  "category": "General Actions",
+  "figmaId": "684:70",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bookmark",
+    "save"
+  ]
+}

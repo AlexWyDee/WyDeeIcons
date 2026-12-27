@@ -1,0 +1,17 @@
+{
+  "name": "Analyze",
+  "component": "Analyze",
+  "category": "Misc",
+  "figmaId": "1:4072",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "process",
+    "loading",
+    "circle"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Chevron Left",
+  "component": "ChevronLeft",
+  "category": "Arrows",
+  "figmaId": "1:290",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "direction",
+    "point",
+    "chevron"
+  ]
+}

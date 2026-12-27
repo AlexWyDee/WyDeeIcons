@@ -1,0 +1,14 @@
+{
+  "name": "Bullet List",
+  "component": "BulletList",
+  "category": "Writing",
+  "figmaId": "1:2900",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "jot",
+    "point list"
+  ]
+}

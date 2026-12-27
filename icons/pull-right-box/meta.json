@@ -1,0 +1,18 @@
+{
+  "name": "Pull Right Box",
+  "component": "PullRightBox",
+  "category": "Arrows",
+  "figmaId": "43:5565",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

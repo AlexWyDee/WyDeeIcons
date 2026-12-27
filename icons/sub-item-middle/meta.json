@@ -1,0 +1,13 @@
+{
+  "name": "Sub Item Middle",
+  "component": "SubItemMiddle",
+  "category": "Misc",
+  "figmaId": "843:45",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "child tree mid"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Backpack",
+  "component": "Backpack",
+  "category": "Objects",
+  "figmaId": "771:1270",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "school",
+    "carry",
+    "bag",
+    "store",
+    "travel"
+  ]
+}

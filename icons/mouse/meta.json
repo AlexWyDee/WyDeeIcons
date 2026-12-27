@@ -1,0 +1,19 @@
+{
+  "name": "Mouse",
+  "component": "Mouse",
+  "category": "Devices",
+  "figmaId": "511:132",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "cursor",
+    "click",
+    "pointer",
+    "navigate"
+  ]
+}

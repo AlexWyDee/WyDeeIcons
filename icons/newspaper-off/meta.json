@@ -1,0 +1,18 @@
+{
+  "name": "Newspaper Off",
+  "component": "NewspaperOff",
+  "category": "Docs",
+  "figmaId": "1:903",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "news",
+    "paper off",
+    "current",
+    "recent"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Camping",
+  "component": "Camping",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "751:286",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "book",
+    "notes",
+    "generate"
+  ]
+}

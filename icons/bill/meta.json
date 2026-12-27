@@ -1,0 +1,19 @@
+{
+  "name": "Bill",
+  "component": "Bill",
+  "category": "Monetary",
+  "figmaId": "780:3118",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "money",
+    "financial",
+    "dollar bill",
+    "paper",
+    "cash"
+  ]
+}

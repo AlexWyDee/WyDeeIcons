@@ -1,0 +1,16 @@
+{
+  "name": "API Key",
+  "component": "APIKey",
+  "category": "Misc",
+  "figmaId": "1014:181",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "api key",
+    "development"
+  ]
+}

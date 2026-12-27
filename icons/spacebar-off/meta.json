@@ -1,0 +1,13 @@
+{
+  "name": "Spacebar Off",
+  "component": "SpacebarOff",
+  "category": "Writing",
+  "figmaId": "1:3123",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "spacebar off"
+  ]
+}

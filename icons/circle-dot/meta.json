@@ -1,0 +1,15 @@
+{
+  "name": "Circle Dot",
+  "component": "CircleDot",
+  "category": "Misc",
+  "figmaId": "1:4018",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "point",
+    "center",
+    "dot"
+  ]
+}

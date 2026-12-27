@@ -1,0 +1,16 @@
+{
+  "name": "Division",
+  "component": "Division",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "600:4040",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "math",
+    "divide",
+    "split",
+    "separate"
+  ]
+}

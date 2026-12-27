@@ -1,0 +1,17 @@
+{
+  "name": "Schema",
+  "component": "Schema",
+  "category": "Data",
+  "figmaId": "1:3748",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "schema",
+    "information hierarchy",
+    "mind map"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Weight",
+  "component": "Weight",
+  "category": "Objects",
+  "figmaId": "807:67",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cow bell weight",
+    "heavy"
+  ]
+}

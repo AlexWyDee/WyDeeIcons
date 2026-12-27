@@ -1,0 +1,16 @@
+{
+  "name": "Turn Left and Up",
+  "component": "TurnLeftAndUp",
+  "category": "Arrows",
+  "figmaId": "1:275",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "turn",
+    "direction",
+    "navigation"
+  ]
+}

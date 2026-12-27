@@ -1,0 +1,17 @@
+{
+  "name": "Minus Box",
+  "component": "MinusBox",
+  "category": "General Actions",
+  "figmaId": "1:2686",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "minus",
+    "circle",
+    "remove"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Outgoing Call",
+  "component": "OutgoingCall",
+  "category": "Communication",
+  "figmaId": "1:1171",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "outgoing",
+    "outbound"
+  ]
+}

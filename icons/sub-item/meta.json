@@ -1,0 +1,17 @@
+{
+  "name": "Sub Item",
+  "component": "SubItem",
+  "category": "Data",
+  "figmaId": "1:3765",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "subtask",
+    "dependency",
+    "tree"
+  ]
+}

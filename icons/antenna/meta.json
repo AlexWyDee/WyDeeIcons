@@ -1,0 +1,11 @@
+{
+  "name": "Antenna",
+  "component": "Antenna",
+  "category": "Connectivity",
+  "figmaId": "768:1262",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": []
+}

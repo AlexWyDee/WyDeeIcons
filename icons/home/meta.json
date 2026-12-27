@@ -1,0 +1,19 @@
+{
+  "name": "Home",
+  "component": "Home",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1:16",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "start",
+    "base",
+    "landing",
+    "residence",
+    "family"
+  ]
+}

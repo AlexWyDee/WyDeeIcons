@@ -1,0 +1,16 @@
+{
+  "name": "Archive",
+  "component": "Archive",
+  "category": "Objects",
+  "figmaId": "1:4765",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "archive",
+    "box"
+  ]
+}

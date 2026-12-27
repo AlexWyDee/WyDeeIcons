@@ -1,0 +1,15 @@
+{
+  "name": "Expand Layers",
+  "component": "ExpandLayers",
+  "category": "Layout",
+  "figmaId": "698:1274",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "explode",
+    "expand",
+    "separate"
+  ]
+}

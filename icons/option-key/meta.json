@@ -1,0 +1,14 @@
+{
+  "name": "Option Key",
+  "component": "OptionKey",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1157:538",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key symbol",
+    "option"
+  ]
+}

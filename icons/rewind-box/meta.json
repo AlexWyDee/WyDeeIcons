@@ -1,0 +1,16 @@
+{
+  "name": "Rewind Box",
+  "component": "RewindBox",
+  "category": "Playback",
+  "figmaId": "2656:475",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "media play",
+    "playback"
+  ]
+}

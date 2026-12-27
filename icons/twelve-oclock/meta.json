@@ -1,0 +1,17 @@
+{
+  "name": "Twelve O'clock",
+  "component": "TwelveOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1772",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "12 o'click",
+    "time",
+    "square"
+  ]
+}

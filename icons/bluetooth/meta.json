@@ -1,0 +1,16 @@
+{
+  "name": "Bluetooth",
+  "component": "Bluetooth",
+  "category": "Connectivity",
+  "figmaId": "646:15666",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "connectivity",
+    "signal",
+    "wireless",
+    "stream"
+  ]
+}

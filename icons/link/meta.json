@@ -1,0 +1,15 @@
+{
+  "name": "link",
+  "component": "Link",
+  "category": "Communication",
+  "figmaId": "1:4831",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "hyperlink",
+    "url",
+    "web address"
+  ]
+}

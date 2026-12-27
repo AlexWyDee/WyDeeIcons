@@ -1,0 +1,19 @@
+{
+  "name": "Image Search",
+  "component": "ImageSearch",
+  "category": "Media",
+  "figmaId": "1:3385",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "image",
+    "photo",
+    "search",
+    "picture",
+    "visual"
+  ]
+}

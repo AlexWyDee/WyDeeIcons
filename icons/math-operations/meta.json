@@ -1,0 +1,16 @@
+{
+  "name": "Math Operations",
+  "component": "MathOperations",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "600:4244",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "does not equal",
+    "off",
+    "operation",
+    "math"
+  ]
+}

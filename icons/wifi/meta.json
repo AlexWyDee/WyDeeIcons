@@ -1,0 +1,16 @@
+{
+  "name": "WiFi",
+  "component": "WiFi",
+  "category": "Connectivity",
+  "figmaId": "793:200",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "internet",
+    "connection",
+    "connectivity",
+    "signal"
+  ]
+}

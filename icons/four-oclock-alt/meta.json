@@ -1,0 +1,17 @@
+{
+  "name": "Four O'clock Alt",
+  "component": "FourOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1664",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "04 o'click",
+    "time",
+    "round"
+  ]
+}

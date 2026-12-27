@@ -1,0 +1,16 @@
+{
+  "name": "Calendar Soon",
+  "component": "CalendarSoon",
+  "category": "Date & Time",
+  "figmaId": "1:2481",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "calendar time",
+    "range"
+  ]
+}

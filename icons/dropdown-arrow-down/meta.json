@@ -1,0 +1,16 @@
+{
+  "name": "Dropdown Arrow Down",
+  "component": "DropdownArrowDown",
+  "category": "General Actions",
+  "figmaId": "1:2643",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dropdown",
+    "open"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Conversation",
+  "component": "Conversation",
+  "category": "Communication",
+  "figmaId": "1:988",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "message",
+    "thread",
+    "comment",
+    "typing",
+    "conversation",
+    "discussion",
+    "chat"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Earthquake",
+  "component": "Earthquake",
+  "category": "Weather & Nature",
+  "figmaId": "790:93",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "ground shake",
+    "ricter scale"
+  ]
+}

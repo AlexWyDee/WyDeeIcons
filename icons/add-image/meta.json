@@ -1,0 +1,19 @@
+{
+  "name": "Add Image",
+  "component": "AddImage",
+  "category": "Media",
+  "figmaId": "1:2881",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add image",
+    "plus",
+    "picture",
+    "visual"
+  ]
+}

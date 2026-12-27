@@ -1,0 +1,16 @@
+{
+  "name": "Bottom Left Corner",
+  "component": "BottomLeftCorner",
+  "category": "Misc",
+  "figmaId": "123:2417",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "corner",
+    "anchor",
+    "resize",
+    "grab. bottom left"
+  ]
+}

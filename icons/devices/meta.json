@@ -1,0 +1,20 @@
+{
+  "name": "Devices",
+  "component": "Devices",
+  "category": "Devices",
+  "figmaId": "1:3837",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "devices",
+    "pair",
+    "connect",
+    "phone",
+    "tablet",
+    "screen"
+  ]
+}

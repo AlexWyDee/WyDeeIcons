@@ -1,0 +1,19 @@
+{
+  "name": "Stop Blocked",
+  "component": "StopBlocked",
+  "category": "General Actions",
+  "figmaId": "1004:181",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "stop",
+    "halt",
+    "end",
+    "warning",
+    "alert"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Offset Grid",
+  "component": "OffsetGrid",
+  "category": "Layout",
+  "figmaId": "1:1363",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "dashboard"
+  ]
+}

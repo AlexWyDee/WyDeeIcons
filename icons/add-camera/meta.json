@@ -1,0 +1,19 @@
+{
+  "name": "Add Camera",
+  "component": "AddCamera",
+  "category": "Media",
+  "figmaId": "1:2216",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "new",
+    "add camera",
+    "plus",
+    "picture",
+    "photography"
+  ]
+}

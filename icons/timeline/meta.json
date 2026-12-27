@@ -1,0 +1,19 @@
+{
+  "name": "Timeline",
+  "component": "Timeline",
+  "category": "Data",
+  "figmaId": "824:87",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "project",
+    "time",
+    "progression",
+    "track",
+    "deadline"
+  ]
+}

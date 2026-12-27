@@ -1,0 +1,15 @@
+{
+  "name": "Text Alt",
+  "component": "TextAlt",
+  "category": "Layout",
+  "figmaId": "27:37",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout alt",
+    "halfs horizontal lines",
+    "menu"
+  ]
+}

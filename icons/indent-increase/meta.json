@@ -1,0 +1,13 @@
+{
+  "name": "Indent Increase",
+  "component": "IndentIncrease",
+  "category": "Writing",
+  "figmaId": "1:2850",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "indent increase"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Accessibility",
+  "component": "Accessibility",
+  "category": "People",
+  "figmaId": "1:3997",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "person"
+  ]
+}

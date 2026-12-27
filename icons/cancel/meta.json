@@ -1,0 +1,19 @@
+{
+  "name": "Cancel",
+  "component": "Cancel",
+  "category": "General Actions",
+  "figmaId": "1:2197",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cancel",
+    "forbidden",
+    "not allowed",
+    "blocked",
+    "disabled"
+  ]
+}

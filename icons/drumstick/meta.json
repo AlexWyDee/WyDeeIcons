@@ -1,0 +1,17 @@
+{
+  "name": "Drumstick",
+  "component": "Drumstick",
+  "category": "Food & Dining",
+  "figmaId": "816:987",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "meat",
+    "deli",
+    "chicken wing"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Align to Right",
+  "component": "AlignToRight",
+  "category": "Layout",
+  "figmaId": "1:1498",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "align-right"
+  ]
+}

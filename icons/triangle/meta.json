@@ -1,0 +1,16 @@
+{
+  "name": "Triangle",
+  "component": "Triangle",
+  "category": "Shapes",
+  "figmaId": "1:4127",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "delta",
+    "polygon"
+  ]
+}

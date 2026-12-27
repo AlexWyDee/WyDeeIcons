@@ -1,0 +1,15 @@
+{
+  "name": "Left Panel Close",
+  "component": "LeftPanelClose",
+  "category": "Layout",
+  "figmaId": "1907:83",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "panel",
+    "side",
+    "drawer"
+  ]
+}

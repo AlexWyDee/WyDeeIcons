@@ -1,0 +1,17 @@
+{
+  "name": "Settings Box",
+  "component": "SettingsBox",
+  "category": "Settings",
+  "figmaId": "2191:885",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "settings",
+    "gear",
+    "preferences"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Boat",
+  "component": "Boat",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1987:66",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "aquatic vehicle",
+    "boat",
+    "motor",
+    "speed",
+    "ship",
+    "fishing",
+    "sea"
+  ]
+}

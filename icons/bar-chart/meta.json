@@ -1,0 +1,16 @@
+{
+  "name": "Bar Chart",
+  "component": "BarChart",
+  "category": "Data",
+  "figmaId": "1:3487",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data visualization",
+    "bar chart 2"
+  ]
+}

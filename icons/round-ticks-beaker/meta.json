@@ -1,0 +1,16 @@
+{
+  "name": "Round Ticks Beaker",
+  "component": "RoundTicksBeaker",
+  "category": "Objects",
+  "figmaId": "2328:189",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "lab",
+    "science"
+  ]
+}

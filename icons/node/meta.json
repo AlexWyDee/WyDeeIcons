@@ -1,0 +1,16 @@
+{
+  "name": "Node",
+  "component": "Node",
+  "category": "Data",
+  "figmaId": "1:3641",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "git-commit",
+    "connection node"
+  ]
+}

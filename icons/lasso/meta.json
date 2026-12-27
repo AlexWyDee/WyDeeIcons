@@ -1,0 +1,13 @@
+{
+  "name": "Lasso",
+  "component": "Lasso",
+  "category": "Misc",
+  "figmaId": "1:4278",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "selection"
+  ]
+}

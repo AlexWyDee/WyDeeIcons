@@ -1,0 +1,13 @@
+{
+  "name": "Scan",
+  "component": "Scan",
+  "category": "General Actions",
+  "figmaId": "1:2672",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "scan document"
+  ]
+}

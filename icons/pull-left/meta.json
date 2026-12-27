@@ -1,0 +1,16 @@
+{
+  "name": "Pull Left",
+  "component": "PullLeft",
+  "category": "Arrows",
+  "figmaId": "1:242",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "push",
+    "direction",
+    "pull"
+  ]
+}

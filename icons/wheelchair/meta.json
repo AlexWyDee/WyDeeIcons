@@ -1,0 +1,16 @@
+{
+  "name": "Wheelchair",
+  "component": "Wheelchair",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "764:688",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "accessibility",
+    "mobility",
+    "assistance",
+    "disabled"
+  ]
+}

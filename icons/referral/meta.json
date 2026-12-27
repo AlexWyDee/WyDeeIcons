@@ -1,0 +1,19 @@
+{
+  "name": "Referral",
+  "component": "Referral",
+  "category": "People",
+  "figmaId": "1966:92",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "sending",
+    "referring",
+    "outbound",
+    "from",
+    "sender"
+  ]
+}

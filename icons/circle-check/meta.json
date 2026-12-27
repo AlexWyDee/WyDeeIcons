@@ -1,0 +1,17 @@
+{
+  "name": "Circle Check",
+  "component": "CircleCheck",
+  "category": "General Actions",
+  "figmaId": "2596:227",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "check",
+    "complete",
+    "accept"
+  ]
+}

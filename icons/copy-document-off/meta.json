@@ -1,0 +1,17 @@
+{
+  "name": "Copy Document Off",
+  "component": "CopyDocumentOff",
+  "category": "Docs",
+  "figmaId": "1:695",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "files copy off",
+    "duplicate"
+  ]
+}

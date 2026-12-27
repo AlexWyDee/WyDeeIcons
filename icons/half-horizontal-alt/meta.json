@@ -1,0 +1,17 @@
+{
+  "name": "Half Horizontal Alt",
+  "component": "HalfHorizontalAlt",
+  "category": "Layout",
+  "figmaId": "1:1315",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "half",
+    "split horizontal"
+  ]
+}

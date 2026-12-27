@@ -1,0 +1,17 @@
+{
+  "name": "Webcam",
+  "component": "Webcam",
+  "category": "Devices",
+  "figmaId": "1:3883",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "computer-camera",
+    "webcam"
+  ]
+}

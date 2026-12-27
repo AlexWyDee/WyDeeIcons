@@ -1,0 +1,15 @@
+{
+  "name": "TMA Collection",
+  "component": "TMACollection",
+  "category": "Misc",
+  "figmaId": "203:2408",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "group"
+  ]
+}

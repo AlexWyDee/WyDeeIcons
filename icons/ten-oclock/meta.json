@@ -1,0 +1,17 @@
+{
+  "name": "Ten O'clock",
+  "component": "TenOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1748",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "10 o'click",
+    "time",
+    "square"
+  ]
+}

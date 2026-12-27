@@ -1,0 +1,19 @@
+{
+  "name": "Maple Leaf",
+  "component": "MapleLeaf",
+  "category": "Weather & Nature",
+  "figmaId": "807:135",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "canada",
+    "nature",
+    "leaf",
+    "foliage",
+    "fall time"
+  ]
+}

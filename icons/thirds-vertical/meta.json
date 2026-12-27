@@ -1,0 +1,16 @@
+{
+  "name": "Thirds Vertical",
+  "component": "ThirdsVertical",
+  "category": "Layout",
+  "figmaId": "1:1449",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "third vertical"
+  ]
+}

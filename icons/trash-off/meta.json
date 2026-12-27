@@ -1,0 +1,19 @@
+{
+  "name": "Trash Off",
+  "component": "TrashOff",
+  "category": "General Actions",
+  "figmaId": "14:6227",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "trash",
+    "delete",
+    "remove",
+    "x",
+    "off"
+  ]
+}

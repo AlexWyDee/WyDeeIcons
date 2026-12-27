@@ -1,0 +1,17 @@
+{
+  "name": "11 O'clock Alt",
+  "component": "Icon11OclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1608",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "11 o'click",
+    "time",
+    "round"
+  ]
+}

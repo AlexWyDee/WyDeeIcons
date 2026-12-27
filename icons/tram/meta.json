@@ -1,0 +1,19 @@
+{
+  "name": "Tram",
+  "component": "Tram",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "640:10866",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "travel",
+    "transportation",
+    "train",
+    "rail",
+    "vehicle"
+  ]
+}

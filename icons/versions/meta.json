@@ -1,0 +1,17 @@
+{
+  "name": "Versions",
+  "component": "Versions",
+  "category": "Layout",
+  "figmaId": "1:1266",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "versions",
+    "stack",
+    "collection"
+  ]
+}

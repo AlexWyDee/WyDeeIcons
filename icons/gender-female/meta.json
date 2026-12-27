@@ -1,0 +1,14 @@
+{
+  "name": "gender female",
+  "component": "GenderFemale",
+  "category": "People",
+  "figmaId": "1:4196",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "bioliogical",
+    "indentity"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Help Box",
+  "component": "HelpBox",
+  "category": "Alerting",
+  "figmaId": "1:2052",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "help support",
+    "info",
+    "question"
+  ]
+}

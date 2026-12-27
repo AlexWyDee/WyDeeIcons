@@ -1,0 +1,16 @@
+{
+  "name": "Keyboard Down",
+  "component": "KeyboardDown",
+  "category": "Devices",
+  "figmaId": "1:2809",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "keyboard hide",
+    "down"
+  ]
+}

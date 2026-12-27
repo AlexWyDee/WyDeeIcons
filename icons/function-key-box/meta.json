@@ -1,0 +1,17 @@
+{
+  "name": "Function Key Box",
+  "component": "FunctionKeyBox",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1137:190",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "key symbol block",
+    "function",
+    "word"
+  ]
+}

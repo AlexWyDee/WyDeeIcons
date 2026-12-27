@@ -1,0 +1,19 @@
+{
+  "name": "Data Manager",
+  "component": "DataManager",
+  "category": "Data",
+  "figmaId": "1:66",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "stack",
+    "data",
+    "center",
+    "collection",
+    "group"
+  ]
+}

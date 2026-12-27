@@ -1,0 +1,19 @@
+{
+  "name": "Switch On",
+  "component": "SwitchOn",
+  "category": "Objects",
+  "figmaId": "1975:135",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "switch",
+    "toggle",
+    "ui control",
+    "interface",
+    "turn on"
+  ]
+}

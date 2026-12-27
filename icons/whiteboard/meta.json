@@ -1,0 +1,15 @@
+{
+  "name": "Whiteboard",
+  "component": "Whiteboard",
+  "category": "Objects",
+  "figmaId": "1123:393",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "ideation"
+  ]
+}

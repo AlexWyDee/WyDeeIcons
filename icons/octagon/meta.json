@@ -1,0 +1,16 @@
+{
+  "name": "Octagon",
+  "component": "Octagon",
+  "category": "Shapes",
+  "figmaId": "1:4137",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "eight",
+    "polygon"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Document",
+  "component": "Document",
+  "category": "Docs",
+  "figmaId": "1:767",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file-text",
+    "paper"
+  ]
+}

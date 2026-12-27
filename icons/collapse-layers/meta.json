@@ -1,0 +1,15 @@
+{
+  "name": "Collapse Layers",
+  "component": "CollapseLayers",
+  "category": "Layout",
+  "figmaId": "698:1267",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "merge",
+    "squish",
+    "combine"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Three O'clock",
+  "component": "ThreeOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1924",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "03 o'click",
+    "time",
+    "square"
+  ]
+}

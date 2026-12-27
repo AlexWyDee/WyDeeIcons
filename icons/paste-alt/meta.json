@@ -1,0 +1,16 @@
+{
+  "name": "Paste Alt",
+  "component": "PasteAlt",
+  "category": "Shapes",
+  "figmaId": "632:5512",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "drag drop-2",
+    "paste"
+  ]
+}

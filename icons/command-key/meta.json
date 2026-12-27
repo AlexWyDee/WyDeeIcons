@@ -1,0 +1,14 @@
+{
+  "name": "Command Key",
+  "component": "CommandKey",
+  "category": "Keys & Shortcuts",
+  "figmaId": "1157:528",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key symbol",
+    "command"
+  ]
+}

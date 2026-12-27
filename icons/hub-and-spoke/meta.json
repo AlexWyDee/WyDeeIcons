@@ -1,0 +1,18 @@
+{
+  "name": "Hub and Spoke",
+  "component": "HubAndSpoke",
+  "category": "Misc",
+  "figmaId": "1:5045",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "affiliate",
+    "hub spoke",
+    "connection",
+    "biology"
+  ]
+}

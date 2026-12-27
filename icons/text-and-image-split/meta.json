@@ -1,0 +1,17 @@
+{
+  "name": "Text and Image Split",
+  "component": "TextAndImageSplit",
+  "category": "Layout",
+  "figmaId": "1:1322",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "column",
+    "split"
+  ]
+}

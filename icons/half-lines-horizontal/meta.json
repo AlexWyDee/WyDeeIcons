@@ -1,0 +1,14 @@
+{
+  "name": "Half Lines Horizontal",
+  "component": "HalfLinesHorizontal",
+  "category": "Layout",
+  "figmaId": "1:1329",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout",
+    "halfs horizontal lines"
+  ]
+}

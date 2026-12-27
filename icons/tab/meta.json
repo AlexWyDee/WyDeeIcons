@@ -1,0 +1,15 @@
+{
+  "name": "Tab",
+  "component": "Tab",
+  "category": "Keys & Shortcuts",
+  "figmaId": "640:11046",
+  "width": 27,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "key",
+    "alt",
+    "word"
+  ]
+}

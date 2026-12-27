@@ -1,0 +1,16 @@
+{
+  "name": "Cloud",
+  "component": "Cloud",
+  "category": "Data",
+  "figmaId": "1:2401",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cloud",
+    "data"
+  ]
+}

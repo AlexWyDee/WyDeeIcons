@@ -1,0 +1,17 @@
+{
+  "name": "Battery Charge",
+  "component": "BatteryCharge",
+  "category": "Power",
+  "figmaId": "1:5164",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "battery",
+    "power",
+    "charge"
+  ]
+}

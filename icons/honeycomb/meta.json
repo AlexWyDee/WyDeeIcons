@@ -1,0 +1,15 @@
+{
+  "name": "Honeycomb",
+  "component": "Honeycomb",
+  "category": "Misc",
+  "figmaId": "1:4201",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "hexagons"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Link Off",
+  "component": "LinkOff",
+  "category": "Communication",
+  "figmaId": "1:4835",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "broken",
+    "hyperlink",
+    "url",
+    "web address",
+    "break",
+    "disconnect"
+  ]
+}

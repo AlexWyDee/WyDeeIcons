@@ -1,0 +1,14 @@
+{
+  "name": "Stethoscope",
+  "component": "Stethoscope",
+  "category": "Objects",
+  "figmaId": "301:2404",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "doctor",
+    "medicine"
+  ]
+}

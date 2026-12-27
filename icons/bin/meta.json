@@ -1,0 +1,17 @@
+{
+  "name": "Bin",
+  "component": "Bin",
+  "category": "Docs",
+  "figmaId": "1:861",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "bin",
+    "containers",
+    "organize"
+  ]
+}

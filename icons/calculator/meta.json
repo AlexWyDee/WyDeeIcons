@@ -1,0 +1,18 @@
+{
+  "name": "Calculator",
+  "component": "Calculator",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "600:4087",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "math",
+    "add up",
+    "calculate",
+    "school"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Active Call",
+  "component": "ActiveCall",
+  "category": "Communication",
+  "figmaId": "1:1128",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "signal",
+    "active"
+  ]
+}

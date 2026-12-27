@@ -1,0 +1,19 @@
+{
+  "name": "Dollar Circle",
+  "component": "DollarCircle",
+  "category": "Monetary",
+  "figmaId": "767:1154",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "america",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

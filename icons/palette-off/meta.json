@@ -1,0 +1,16 @@
+{
+  "name": "Palette Off",
+  "component": "PaletteOff",
+  "category": "Objects",
+  "figmaId": "1:4422",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "paint",
+    "color off"
+  ]
+}

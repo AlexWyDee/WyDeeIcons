@@ -1,0 +1,19 @@
+{
+  "name": "Copy Folder Off",
+  "component": "CopyFolderOff",
+  "category": "Docs",
+  "figmaId": "1:525",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "folders off",
+    "organize",
+    "catalogue",
+    "copy",
+    "duplicate"
+  ]
+}

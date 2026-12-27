@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path opacity="0.3" d="M20.5 2.5H22V4h-1.5z"/>
+  <path opacity="0.3" d="M11.5 2.5H10V4h1.5z"/>
+  <path opacity="0.3" d="M20.5 20H22v1.5h-1.5z"/>
+  <path opacity="0.3" d="M11.5 20H10v1.5h1.5z"/>
+  <path opacity="0.3" d="M20.5 16.5H22V18h-1.5z"/>
+  <path opacity="0.3" d="M15 20h-1.5v1.5H15z"/>
+  <path opacity="0.3" d="M18.5 20H17v1.5h1.5z"/>
+  <path opacity="0.3" d="M13.5 2.5H15V4h-1.5z"/>
+  <path opacity="0.3" d="M17 2.5h1.5V4H17z"/>
+  <path opacity="0.3" d="M20.5 13H22v1.5h-1.5z"/>
+  <path opacity="0.3" d="M22 9.5h-1.5V11H22z"/>
+  <path opacity="0.3" d="M20.5 6H22v1.5h-1.5z"/>
+  <path d="M14 7v10H2V7z"/>
+</svg>

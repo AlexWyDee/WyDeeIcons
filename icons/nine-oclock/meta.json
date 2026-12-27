@@ -1,0 +1,17 @@
+{
+  "name": "Nine O'clock",
+  "component": "NineOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1736",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "09 o'click",
+    "time",
+    "square"
+  ]
+}

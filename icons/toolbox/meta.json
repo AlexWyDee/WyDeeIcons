@@ -1,0 +1,15 @@
+{
+  "name": "Toolbox",
+  "component": "Toolbox",
+  "category": "Objects",
+  "figmaId": "1:4753",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "passport"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "02 Box",
+  "component": "Icon02Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1876",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number two",
+    "#2"
+  ]
+}

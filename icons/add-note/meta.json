@@ -1,0 +1,15 @@
+{
+  "name": "Add Note",
+  "component": "AddNote",
+  "category": "Writing",
+  "figmaId": "1034:203",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add new note"
+  ]
+}

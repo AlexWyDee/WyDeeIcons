@@ -1,0 +1,17 @@
+{
+  "name": "Eye",
+  "component": "Eye",
+  "category": "General Actions",
+  "figmaId": "1:1988",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "eye",
+    "visible",
+    "hide"
+  ]
+}

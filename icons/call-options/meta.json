@@ -1,0 +1,21 @@
+{
+  "name": "Call Options",
+  "component": "CallOptions",
+  "category": "Communication",
+  "figmaId": "1:1137",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "more",
+    "dots",
+    "options",
+    "ongoing"
+  ]
+}

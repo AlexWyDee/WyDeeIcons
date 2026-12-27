@@ -1,0 +1,14 @@
+{
+  "name": "Half Lines Vertical",
+  "component": "HalfLinesVertical",
+  "category": "Layout",
+  "figmaId": "1:1436",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "layout",
+    "halfs vertical lines"
+  ]
+}

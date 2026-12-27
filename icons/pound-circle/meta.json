@@ -1,0 +1,19 @@
+{
+  "name": "Pound Circle",
+  "component": "PoundCircle",
+  "category": "Monetary",
+  "figmaId": "767:1219",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "uk",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

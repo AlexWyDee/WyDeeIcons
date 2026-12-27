@@ -1,0 +1,14 @@
+{
+  "name": "Review Text",
+  "component": "ReviewText",
+  "category": "Writing",
+  "figmaId": "1:2250",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "check list",
+    "review"
+  ]
+}

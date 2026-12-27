@@ -1,0 +1,16 @@
+{
+  "name": "Distribute Horizontally",
+  "component": "DistributeHorizontally",
+  "category": "Layout",
+  "figmaId": "1:1408",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "distribute"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "New Processing",
+  "component": "NewProcessing",
+  "category": "Misc",
+  "figmaId": "698:1230",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "add",
+    "new",
+    "process",
+    "load"
+  ]
+}

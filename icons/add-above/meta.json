@@ -1,0 +1,18 @@
+{
+  "name": "Add Above",
+  "component": "AddAbove",
+  "category": "Layout",
+  "figmaId": "1:1275",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "row insert-top",
+    "add",
+    "new",
+    "plus"
+  ]
+}

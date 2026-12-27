@@ -1,0 +1,17 @@
+{
+  "name": "tags",
+  "component": "Tags",
+  "category": "Objects",
+  "figmaId": "1:4608",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "label",
+    "meta data",
+    "group"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cloud Compute",
+  "component": "CloudCompute",
+  "category": "Data",
+  "figmaId": "965:156",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "data",
+    "cloud compute"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Database",
+  "component": "Database",
+  "category": "Data",
+  "figmaId": "1:3496",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "database",
+    "stack",
+    "collection",
+    "cms"
+  ]
+}

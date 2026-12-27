@@ -1,0 +1,15 @@
+{
+  "name": "Template",
+  "component": "Template",
+  "category": "Layout",
+  "figmaId": "1:1523",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "template"
+  ]
+}

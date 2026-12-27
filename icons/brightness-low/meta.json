@@ -1,0 +1,17 @@
+{
+  "name": "Brightness Low",
+  "component": "BrightnessLow",
+  "category": "Weather & Nature",
+  "figmaId": "1:3157",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "brightness",
+    "sun",
+    "minimum"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Add New Collection",
+  "component": "AddNewCollection",
+  "category": "Layout",
+  "figmaId": "207:2434",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "add new section",
+    "new group"
+  ]
+}

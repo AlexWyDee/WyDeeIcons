@@ -1,0 +1,13 @@
+{
+  "name": "Bold",
+  "component": "Bold",
+  "category": "Writing",
+  "figmaId": "791:65",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "rich text bold"
+  ]
+}

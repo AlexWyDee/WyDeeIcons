@@ -1,0 +1,17 @@
+{
+  "name": "Ruler",
+  "component": "Ruler",
+  "category": "Objects",
+  "figmaId": "1:4554",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "measure",
+    "length",
+    "distance"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tree",
+  "component": "Tree",
+  "category": "Weather & Nature",
+  "figmaId": "714:76",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "nature",
+    "tree",
+    "pine",
+    "spruce",
+    "wood"
+  ]
+}

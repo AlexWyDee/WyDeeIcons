@@ -1,0 +1,17 @@
+{
+  "name": "Document Alert",
+  "component": "DocumentAlert",
+  "category": "Docs",
+  "figmaId": "1:975",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file-alert",
+    "warning"
+  ]
+}

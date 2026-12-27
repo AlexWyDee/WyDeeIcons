@@ -1,0 +1,19 @@
+{
+  "name": "New Template",
+  "component": "NewTemplate",
+  "category": "Layout",
+  "figmaId": "2198:110",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "dashboard",
+    "layout",
+    "new",
+    "add",
+    "create"
+  ]
+}

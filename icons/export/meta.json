@@ -1,0 +1,15 @@
+{
+  "name": "Export",
+  "component": "Export",
+  "category": "General Actions",
+  "figmaId": "670:2517",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "export",
+    "share",
+    "send"
+  ]
+}

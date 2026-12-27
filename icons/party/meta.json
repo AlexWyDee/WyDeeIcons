@@ -1,0 +1,16 @@
+{
+  "name": "Party",
+  "component": "Party",
+  "category": "Misc",
+  "figmaId": "826:47",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "celebrate",
+    "confetti"
+  ]
+}

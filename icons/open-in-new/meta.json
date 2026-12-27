@@ -1,0 +1,13 @@
+{
+  "name": "Open In New",
+  "component": "OpenInNew",
+  "category": "General Actions",
+  "figmaId": "309:2404",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "open in new window"
+  ]
+}

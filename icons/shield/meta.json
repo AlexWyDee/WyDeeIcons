@@ -1,0 +1,17 @@
+{
+  "name": "Shield",
+  "component": "Shield",
+  "category": "Misc",
+  "figmaId": "1:4322",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shield",
+    "security",
+    "safety"
+  ]
+}

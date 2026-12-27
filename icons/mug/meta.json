@@ -1,0 +1,19 @@
+{
+  "name": "Mug",
+  "component": "Mug",
+  "category": "Food & Dining",
+  "figmaId": "812:895",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "cup",
+    "drink",
+    "beverage",
+    "coffee",
+    "tea"
+  ]
+}

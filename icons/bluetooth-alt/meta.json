@@ -1,0 +1,16 @@
+{
+  "name": "Bluetooth Alt",
+  "component": "BluetoothAlt",
+  "category": "Connectivity",
+  "figmaId": "646:15697",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "connectivity",
+    "signal",
+    "wireless",
+    "stream"
+  ]
+}

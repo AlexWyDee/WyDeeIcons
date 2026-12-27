@@ -1,0 +1,21 @@
+{
+  "name": "Couch",
+  "component": "Couch",
+  "category": "Objects",
+  "figmaId": "779:3095",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "furniture",
+    "furnishing",
+    "home",
+    "comfy",
+    "movie",
+    "theatre",
+    "seat"
+  ]
+}

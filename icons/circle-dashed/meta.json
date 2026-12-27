@@ -1,0 +1,13 @@
+{
+  "name": "Circle Dashed",
+  "component": "CircleDashed",
+  "category": "Shapes",
+  "figmaId": "1:4015",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "dotted big"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Temple",
+  "component": "Temple",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "2248:68",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "worship",
+    "religion",
+    "pagoda",
+    "architecture"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Pop Out Window",
+  "component": "PopOutWindow",
+  "category": "Layout",
+  "figmaId": "797:40",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "popout window"
+  ]
+}

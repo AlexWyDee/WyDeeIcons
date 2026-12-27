@@ -1,0 +1,19 @@
+{
+  "name": "Search Document",
+  "component": "SearchDocument",
+  "category": "Docs",
+  "figmaId": "1:960",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "search paper",
+    "document",
+    "file",
+    "paper",
+    "page"
+  ]
+}

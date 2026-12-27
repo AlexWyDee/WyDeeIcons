@@ -1,0 +1,16 @@
+{
+  "name": "Column Vertical",
+  "component": "ColumnVertical",
+  "category": "Layout",
+  "figmaId": "2238:66",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "layout",
+    "half vertical"
+  ]
+}

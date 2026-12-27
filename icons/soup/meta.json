@@ -1,0 +1,18 @@
+{
+  "name": "Soup",
+  "component": "Soup",
+  "category": "Food & Dining",
+  "figmaId": "821:92",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "meal",
+    "dinner",
+    "hot food",
+    "steaming soup"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Add TMA Collection",
+  "component": "AddTMACollection",
+  "category": "Misc",
+  "figmaId": "203:2457",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "create new group"
+  ]
+}

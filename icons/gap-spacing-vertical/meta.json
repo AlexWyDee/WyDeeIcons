@@ -1,0 +1,13 @@
+{
+  "name": "Gap Spacing Vertical",
+  "component": "GapSpacingVertical",
+  "category": "Layout",
+  "figmaId": "1:1358",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "spacing horizontal"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Blocked Box",
+  "component": "BlockedBox",
+  "category": "General Actions",
+  "figmaId": "1:3302",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "square",
+    "stop",
+    "x",
+    "box",
+    "close"
+  ]
+}

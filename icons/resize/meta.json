@@ -1,0 +1,17 @@
+{
+  "name": "Resize",
+  "component": "Resize",
+  "category": "Layout",
+  "figmaId": "1:3287",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "resize",
+    "expand",
+    "re-shape"
+  ]
+}

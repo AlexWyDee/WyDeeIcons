@@ -1,0 +1,17 @@
+{
+  "name": "Unfold Box",
+  "component": "UnfoldBox",
+  "category": "Arrows",
+  "figmaId": "43:5784",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "arrow",
+    "fold",
+    "expand boxed"
+  ]
+}

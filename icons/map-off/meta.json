@@ -1,0 +1,19 @@
+{
+  "name": "map off",
+  "component": "MapOff",
+  "category": "World & Navigation",
+  "figmaId": "1:4476",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "navigation",
+    "guide",
+    "travel",
+    "off",
+    "disconnected"
+  ]
+}

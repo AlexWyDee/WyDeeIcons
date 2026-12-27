@@ -1,0 +1,19 @@
+{
+  "name": "Rombus",
+  "component": "Rombus",
+  "category": "Shapes",
+  "figmaId": "586:55825",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shape",
+    "diamond",
+    "square",
+    "diagonal",
+    "polygon"
+  ]
+}

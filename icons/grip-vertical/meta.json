@@ -1,0 +1,14 @@
+{
+  "name": "Grip Vertical",
+  "component": "GripVertical",
+  "category": "Layout",
+  "figmaId": "1:4219",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "dots",
+    "drag"
+  ]
+}

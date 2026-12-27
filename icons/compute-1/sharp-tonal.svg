@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path opacity="0.3" d="M3.538 3.538V2H2v1.538z"/>
+  <path opacity="0.3" d="M6.359 3.538H8.41V2H6.36z"/>
+  <path opacity="0.3" d="M10.974 3.538h2.052V2h-2.052z"/>
+  <path opacity="0.3" d="M15.59 3.538h2.051V2H15.59z"/>
+  <path opacity="0.3" d="M22 3.538V2h-1.538v1.538z"/>
+  <path opacity="0.3" d="M3.538 22v-1.538H2V22z"/>
+  <path opacity="0.3" d="M6.359 22H8.41v-1.538H6.36z"/>
+  <path opacity="0.3" d="M10.974 22h2.052v-1.538h-2.052z"/>
+  <path opacity="0.3" d="M15.59 22h2.051v-1.538H15.59z"/>
+  <path opacity="0.3" d="M22 22v-1.538h-1.538V22z"/>
+  <path opacity="0.3" d="M20.462 6.359V8.41H22V6.36z"/>
+  <path opacity="0.3" d="M20.462 10.974v2.052H22v-2.052z"/>
+  <path opacity="0.3" d="M20.462 15.59v2.051H22V15.59z"/>
+  <path opacity="0.3" d="M2 6.359V8.41h1.538V6.36z"/>
+  <path opacity="0.3" d="M2 10.974v2.052h1.538v-2.052z"/>
+  <path opacity="0.3" d="M2 15.59v2.051h1.538V15.59z"/>
+  <path d="M6 6h12v12H6z"/>
+</svg>

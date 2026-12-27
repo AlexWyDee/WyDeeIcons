@@ -1,0 +1,19 @@
+{
+  "name": "pill off",
+  "component": "PillOff",
+  "category": "Objects",
+  "figmaId": "1:4446",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "medication",
+    "drug",
+    "dose",
+    "off",
+    "none"
+  ]
+}

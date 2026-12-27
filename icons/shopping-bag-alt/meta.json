@@ -1,0 +1,15 @@
+{
+  "name": "Shopping Bag Alt",
+  "component": "ShoppingBagAlt",
+  "category": "Objects",
+  "figmaId": "1275:18",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "store"
+  ]
+}

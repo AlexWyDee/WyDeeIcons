@@ -1,0 +1,18 @@
+{
+  "name": "Letter Z",
+  "component": "LetterZ",
+  "category": "Letters",
+  "figmaId": "2205:745",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "alphabet",
+    "romanic",
+    "type",
+    "lettering"
+  ]
+}

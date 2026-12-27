@@ -1,0 +1,16 @@
+{
+  "name": "Right Panel",
+  "component": "RightPanel",
+  "category": "Layout",
+  "figmaId": "746:2464",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "side bar",
+    "right"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Open File",
+  "component": "OpenFile",
+  "category": "Docs",
+  "figmaId": "1988:89",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "action",
+    "document",
+    "open",
+    "click",
+    "focus"
+  ]
+}

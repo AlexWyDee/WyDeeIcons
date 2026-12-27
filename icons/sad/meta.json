@@ -1,0 +1,17 @@
+{
+  "name": "Sad",
+  "component": "Sad",
+  "category": "People",
+  "figmaId": "791:101",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "unhappy",
+    "emotion",
+    "upset"
+  ]
+}

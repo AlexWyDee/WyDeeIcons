@@ -1,0 +1,18 @@
+{
+  "name": "Presentation Chart",
+  "component": "PresentationChart",
+  "category": "Data",
+  "figmaId": "1:4371",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "showcase",
+    "present",
+    "bar graph",
+    "slideshow"
+  ]
+}

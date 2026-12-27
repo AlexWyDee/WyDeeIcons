@@ -1,0 +1,19 @@
+{
+  "name": "Confirm Call",
+  "component": "ConfirmCall",
+  "category": "Communication",
+  "figmaId": "1:1148",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "call",
+    "phone",
+    "telephone",
+    "check",
+    "confirm"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mode",
+  "component": "Mode",
+  "category": "Misc",
+  "figmaId": "1:2318",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "light mode",
+    "dark mode",
+    "brightness"
+  ]
+}

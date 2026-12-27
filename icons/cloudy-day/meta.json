@@ -1,0 +1,17 @@
+{
+  "name": "Cloudy Day",
+  "component": "CloudyDay",
+  "category": "Weather & Nature",
+  "figmaId": "702:1541",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "clouds",
+    "day",
+    "weather"
+  ]
+}

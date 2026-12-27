@@ -1,0 +1,15 @@
+{
+  "name": "Unfold",
+  "component": "Unfold",
+  "category": "Arrows",
+  "figmaId": "19:76",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "fold",
+    "expand"
+  ]
+}

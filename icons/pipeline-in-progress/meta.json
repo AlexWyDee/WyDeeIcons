@@ -1,0 +1,16 @@
+{
+  "name": "Pipeline in progress",
+  "component": "PipelineInProgress",
+  "category": "Writing",
+  "figmaId": "603:2811",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "in progress",
+    "processing"
+  ]
+}

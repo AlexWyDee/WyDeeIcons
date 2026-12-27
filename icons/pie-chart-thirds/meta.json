@@ -1,0 +1,15 @@
+{
+  "name": "Pie Chart Thirds",
+  "component": "PieChartThirds",
+  "category": "Data",
+  "figmaId": "781:2527",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "wonky pie chart"
+  ]
+}

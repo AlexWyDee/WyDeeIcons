@@ -1,0 +1,17 @@
+{
+  "name": "Box Seam",
+  "component": "BoxSeam",
+  "category": "Objects",
+  "figmaId": "1:4935",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "package",
+    "ship",
+    "cardboard"
+  ]
+}

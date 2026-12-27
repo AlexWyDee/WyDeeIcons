@@ -1,0 +1,13 @@
+{
+  "name": "Italic",
+  "component": "Italic",
+  "category": "Writing",
+  "figmaId": "791:68",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "rich text italic"
+  ]
+}

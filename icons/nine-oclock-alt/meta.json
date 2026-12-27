@@ -1,0 +1,17 @@
+{
+  "name": "Nine O'clock Alt",
+  "component": "NineOclockAlt",
+  "category": "Date & Time",
+  "figmaId": "1:1624",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "09 o'click",
+    "time",
+    "round"
+  ]
+}

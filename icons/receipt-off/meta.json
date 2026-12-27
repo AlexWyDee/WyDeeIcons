@@ -1,0 +1,18 @@
+{
+  "name": "Receipt Off",
+  "component": "ReceiptOff",
+  "category": "Objects",
+  "figmaId": "1:869",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "license",
+    "sheet",
+    "paper off",
+    "receipt"
+  ]
+}

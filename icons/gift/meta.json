@@ -1,0 +1,17 @@
+{
+  "name": "Gift",
+  "component": "Gift",
+  "category": "Objects",
+  "figmaId": "603:15102",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "present",
+    "reward",
+    "birthday"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Wind Turbine",
+  "component": "WindTurbine",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "1:5144",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "building",
+    "wind-turbine"
+  ]
+}

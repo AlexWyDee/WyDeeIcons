@@ -1,0 +1,17 @@
+{
+  "name": "Six O'clock",
+  "component": "SixOclock",
+  "category": "Date & Time",
+  "figmaId": "1:1808",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "06 o'click",
+    "time",
+    "square"
+  ]
+}

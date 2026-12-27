@@ -1,0 +1,19 @@
+{
+  "name": "Confirm Document",
+  "component": "ConfirmDocument",
+  "category": "Docs",
+  "figmaId": "1:420",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "document",
+    "file-check",
+    "confirm",
+    "page",
+    "paper"
+  ]
+}

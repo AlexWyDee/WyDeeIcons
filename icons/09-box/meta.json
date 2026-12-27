@@ -1,0 +1,16 @@
+{
+  "name": "09 Box",
+  "component": "Icon09Box",
+  "category": "Numeric & Mathmatical",
+  "figmaId": "1:1696",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "number nine",
+    "#9"
+  ]
+}

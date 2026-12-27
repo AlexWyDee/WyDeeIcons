@@ -1,0 +1,16 @@
+{
+  "name": "Notification Bell Off",
+  "component": "NotificationBellOff",
+  "category": "Alerting",
+  "figmaId": "1:2300",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "notification bell off",
+    "silence"
+  ]
+}

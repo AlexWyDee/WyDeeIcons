@@ -1,0 +1,17 @@
+{
+  "name": "Heart",
+  "component": "Heart",
+  "category": "Shapes",
+  "figmaId": "1:2357",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "heart",
+    "like",
+    "favorite"
+  ]
+}

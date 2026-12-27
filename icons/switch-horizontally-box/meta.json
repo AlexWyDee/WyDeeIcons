@@ -1,0 +1,16 @@
+{
+  "name": "Switch Horizontally Box",
+  "component": "SwitchHorizontallyBox",
+  "category": "Arrows",
+  "figmaId": "43:5724",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "double arrow",
+    "switch-horizontal box"
+  ]
+}

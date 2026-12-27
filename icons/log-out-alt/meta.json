@@ -1,0 +1,15 @@
+{
+  "name": "Log Out Alt",
+  "component": "LogOutAlt",
+  "category": "General Actions",
+  "figmaId": "1:2775",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "logout",
+    "sign off",
+    "sign out"
+  ]
+}

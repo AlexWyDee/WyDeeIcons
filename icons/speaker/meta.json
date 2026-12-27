@@ -1,0 +1,19 @@
+{
+  "name": "Speaker",
+  "component": "Speaker",
+  "category": "Devices",
+  "figmaId": "1:3827",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "device",
+    "speaker",
+    "sound",
+    "volume",
+    "loud"
+  ]
+}

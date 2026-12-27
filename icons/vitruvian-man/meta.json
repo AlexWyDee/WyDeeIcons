@@ -1,0 +1,15 @@
+{
+  "name": "Vitruvian Man",
+  "component": "VitruvianMan",
+  "category": "People",
+  "figmaId": "215:2429",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "human being"
+  ]
+}

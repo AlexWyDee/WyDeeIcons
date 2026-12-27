@@ -1,0 +1,18 @@
+{
+  "name": "Letter J",
+  "component": "LetterJ",
+  "category": "Letters",
+  "figmaId": "2205:521",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "alphabet",
+    "romanic",
+    "type",
+    "lettering"
+  ]
+}

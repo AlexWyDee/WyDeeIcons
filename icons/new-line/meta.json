@@ -1,0 +1,15 @@
+{
+  "name": "New Line",
+  "component": "NewLine",
+  "category": "Writing",
+  "figmaId": "698:1259",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "new line",
+    "paragraph",
+    "formatting"
+  ]
+}

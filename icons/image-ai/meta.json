@@ -1,0 +1,19 @@
+{
+  "name": "Image AI",
+  "component": "ImageAI",
+  "category": "AI Related",
+  "figmaId": "577:708",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "magic",
+    "ai",
+    "generate",
+    "image",
+    "picture"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Text Input",
+  "component": "TextInput",
+  "category": "Writing",
+  "figmaId": "600:4276",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "writing",
+    "text",
+    "compose",
+    "input"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Drag Anchor",
+  "component": "DragAnchor",
+  "category": "Layout",
+  "figmaId": "1225:38",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "drag anchor"
+  ]
+}

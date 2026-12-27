@@ -1,0 +1,16 @@
+{
+  "name": "Switch Vertically Box",
+  "component": "SwitchVerticallyBox",
+  "category": "Arrows",
+  "figmaId": "43:5718",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "double arrow",
+    "switch-vertical box"
+  ]
+}

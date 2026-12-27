@@ -1,0 +1,17 @@
+{
+  "name": "Shield Off",
+  "component": "ShieldOff",
+  "category": "Misc",
+  "figmaId": "1:4327",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "shield",
+    "security",
+    "safety"
+  ]
+}

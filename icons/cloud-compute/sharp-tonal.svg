@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path opacity="0.3" d="M3.538 3.538V2H2v1.538z"/>
+  <path opacity="0.3" d="M6.359 3.538H8.41V2H6.36z"/>
+  <path opacity="0.3" d="M10.974 3.538h2.052V2h-2.052z"/>
+  <path opacity="0.3" d="M15.59 3.538h2.051V2H15.59z"/>
+  <path opacity="0.3" d="M22 3.538V2h-1.538v1.538z"/>
+  <path opacity="0.3" d="M3.538 22v-1.538H2V22z"/>
+  <path opacity="0.3" d="M6.359 22H8.41v-1.538H6.36z"/>
+  <path opacity="0.3" d="M10.974 22h2.052v-1.538h-2.052z"/>
+  <path opacity="0.3" d="M15.59 22h2.051v-1.538H15.59z"/>
+  <path opacity="0.3" d="M22 22v-1.538h-1.538V22z"/>
+  <path opacity="0.3" d="M20.462 6.359V8.41H22V6.36z"/>
+  <path opacity="0.3" d="M20.462 10.974v2.052H22v-2.052z"/>
+  <path opacity="0.3" d="M20.462 15.59v2.051H22V15.59z"/>
+  <path opacity="0.3" d="M2 6.359V8.41h1.538V6.36z"/>
+  <path opacity="0.3" d="M2 10.974v2.052h1.538v-2.052z"/>
+  <path opacity="0.3" d="M2 15.59v2.051h1.538V15.59z"/>
+  <path d="M8.794 16C7.251 16 6 14.765 6 13.241s1.251-2.758 2.794-2.758C9.03 9.4 9.871 8.513 11 8.161s2.374-.119 3.267.613 1.297 1.85 1.062 2.935h.594c1.147 0 2.078.96 2.078 2.145S17.07 16 15.921 16z"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "Branches",
+  "component": "Branches",
+  "category": "Layout",
+  "figmaId": "408:2403",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "connections",
+    "network"
+  ]
+}

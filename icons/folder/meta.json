@@ -1,0 +1,17 @@
+{
+  "name": "Folder",
+  "component": "Folder",
+  "category": "Docs",
+  "figmaId": "1:547",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "folder",
+    "organize",
+    "catelogue"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Euro",
+  "component": "Euro",
+  "category": "Monetary",
+  "figmaId": "767:1168",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "uuro",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

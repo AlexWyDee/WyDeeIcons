@@ -1,0 +1,19 @@
+{
+  "name": "Paintbrush",
+  "component": "Paintbrush",
+  "category": "Objects",
+  "figmaId": "429:2240",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "art",
+    "creative",
+    "color",
+    "paint",
+    "stain"
+  ]
+}

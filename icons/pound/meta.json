@@ -1,0 +1,19 @@
+{
+  "name": "Pound",
+  "component": "Pound",
+  "category": "Monetary",
+  "figmaId": "767:1212",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "uk",
+    "currency",
+    "money",
+    "exchange",
+    "value",
+    "pay",
+    "buy"
+  ]
+}

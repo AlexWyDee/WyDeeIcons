@@ -1,0 +1,13 @@
+{
+  "name": "Crop",
+  "component": "Crop",
+  "category": "General Actions",
+  "figmaId": "1:2653",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "crop image"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Subway Train",
+  "component": "SubwayTrain",
+  "category": "Buildings, Vehicles, & Travel",
+  "figmaId": "640:10816",
+  "width": 24,
+  "fills": [
+    "outline",
+    "solid",
+    "tonal"
+  ],
+  "tags": [
+    "travel",
+    "transportation",
+    "train",
+    "rail",
+    "vehicle"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Maximize Arrows",
+  "component": "MaximizeArrows",
+  "category": "Arrows",
+  "figmaId": "1:314",
+  "width": 24,
+  "fills": [
+    "outline"
+  ],
+  "tags": [
+    "arrow",
+    "maximize",
+    "expand"
+  ]
+}
