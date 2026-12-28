@@ -406,7 +406,7 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 .plan .number { margin: 0; line-height: normal; }
 .plan .number, .plan small { text-box: trim-both cap alphabetic; }
 .plan small { margin-left: 4px; font-size: 14px; }
-.plan ul { display: grid; flex: 1; align-content: start; gap: 2px; margin: 0; padding: 12px 0 0; border-top: 1px solid #0000001a; list-style: none; }
+.plan ul { display: grid; flex: 1; align-content: start; gap: 2px; margin: 0; padding: 12px 0 0; border-top: 1px solid #0000001a; font-weight: 400; list-style: none; }
 .links { display: grid; gap: 16px; margin: 0; padding: 0; line-height: 27px; list-style: none; }
 .links li { display: flex; align-items: center; gap: 8px; }
 .links svg { flex: none; color: #363738; }
