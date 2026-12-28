@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import { StrictMode, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { createRoot } from 'react-dom/client';
 import * as round from 'wydee-icons/round';
 import * as sharp from 'wydee-icons/sharp';
@@ -6,6 +6,7 @@ import * as soft from 'wydee-icons/soft';
 import '../scroll.js';
 import '../transitions.js';
 import { CategoryChips, CategorySheet } from './categories.jsx';
+import { INK, StyleBar } from './stylebar.jsx';
 import icons from '../../dist/generated/icons.json';
 import freeIcons from '../free-icons.json';
 
@@ -38,6 +39,7 @@ function Library() {
   const [query, setQuery] = useState('');
   const [shape, setShape] = useState('round');
   const [fill, setFill] = useState('outline');
+  const color = useRef(INK);
   const [active, setActive] = useState([]); // categories switched on; none means all
   const [sheetOpen, setSheetOpen] = useState(false);
   const isSmall = useSyncExternalStore(watchSmall, () => small.matches);
@@ -73,7 +75,8 @@ function Library() {
   const copy = async (icon, used) => {
     setWanted(null);
     const attr = used === 'outline' ? '' : ` fill="${used}"`;
-    const code = `import { ${icon.component} } from 'wydee-icons/${shape}';\n\n<${icon.component}${attr} />`;
+    const tint = color.current === INK ? '' : ` color="${color.current}"`;
+    const code = `import { ${icon.component} } from 'wydee-icons/${shape}';\n\n<${icon.component}${attr}${tint} />`;
     let ok = true;
     try {
       await navigator.clipboard.writeText(code);
@@ -97,8 +100,6 @@ function Library() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <Choice label="Shape" options={['sharp', 'soft', 'round']} value={shape} onChange={setShape} />
-          <Choice label="Fill" options={['outline', 'solid', 'tonal']} value={fill} onChange={setFill} />
           <Choice label="Access" options={['all', 'free']} value={access} onChange={setAccess} />
         </div>
         {!isSmall && <CategoryChips categories={CATEGORIES} active={active} onChange={setActive} />}
@@ -134,6 +135,7 @@ function Library() {
             <p className="muted">No icons match “{query}”{active.length > 0 && ' in the selected categories'}.</p>
           </div>
         )}
+        <StyleBar sets={SETS} shape={shape} setShape={setShape} fill={fill} setFill={setFill} color={color} />
       </div>
       <div className="notice" role="status">
         {wanted && <p>{wanted.name} is a Pro icon. <a href="../#plans">See plans</a></p>}

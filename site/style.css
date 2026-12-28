@@ -205,7 +205,7 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 .hero-icons.fading { opacity: 0; }
 .hero-icons[data-size='large'] { --pitch: 72px; --between: 36px; --full: 1116px; max-height: 324px; }
 
-/* Icon controls */
+/* Icon controls, on Home and in the Library */
 .controls {
   --pill: #fff;
   --pill-line: #0000001a;
@@ -368,6 +368,15 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 }
 .picker button:hover { background: var(--field); }
 .picker :focus-visible { outline: 2px solid var(--icon); outline-offset: 2px; }
+/* In the Library the bar is always there, with words in place of icons where they fit. */
+.docked { position: fixed; z-index: 1; --pad: 8px; bottom: 24px; border-radius: 16px; background: #ededed; box-shadow: 0 6px 24px #0000001f; }
+.docked .pill { height: calc(32px + 2 * var(--pad)); padding: var(--pad); opacity: 1; pointer-events: auto; }
+.docked .pill:first-child { border-radius: 16px 2px 2px 16px; }
+.docked .pill.color { gap: 6px; padding: 0 calc(var(--pad) + 4px); border-radius: 2px 16px 16px 2px; }
+.docked .pill label { width: auto; padding: 0 12px; color: var(--muted); font-size: 16px; line-height: 1; letter-spacing: 0; transition: color 0.2s; }
+.docked .pill label:is(:hover, :has(:checked)) { color: var(--ink); }
+.docked label svg { display: none; }
+.docked .picker { box-shadow: inset 0 0 0 0.5px var(--pill-line), 0 6px 24px #0000001f; }
 .content { display: grid; gap: 120px; padding: 64px var(--gap-x); }
 .content.below-header { padding-top: calc(var(--gap-y) + 64px); }
 .content section { display: grid; gap: 12px; width: 100%; max-width: 900px; }
@@ -436,7 +445,9 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 }
 
 /* Library */
-.library { padding: calc(var(--gap-y) + 64px) var(--gap-x) 96px; }
+.library { padding: calc(var(--gap-y) + 64px) var(--gap-x) 128px; }
+/* Keeps the icon you tab to out from under the header and the style bar. */
+html:has(.library) { scroll-padding: calc(var(--gap-y) + 16px) 0 96px; }
 .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; margin-bottom: 24px; }
 .tools input[type='search'] {
   flex: 1 1 280px;
@@ -587,15 +598,22 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   line-height: 1.4;
   cursor: pointer;
 }
+.grid svg { color: var(--icon-color, var(--ink)); }
+.pale-icons .grid svg { border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 10px var(--ink); }
 .grid button:hover { background: var(--surface); }
 .grid button:focus-visible { outline-offset: -2px; }
 .grid .name { margin-top: 20px; }
 .grid button:has(.pro) { position: relative; }
-.pro { position: absolute; top: 8px; right: 10px; color: var(--muted); font-size: 11px; }
+/* Shows on hover or focus. Touch screens have no hover, so there it stays, very light. */
+.pro { position: absolute; top: 8px; right: 10px; color: var(--muted); font-size: 11px; opacity: 0; transition: opacity 0.15s; }
+.grid button:is(:hover, :focus-visible) .pro { opacity: 1; }
+@media (hover: none) {
+  .grid .pro { opacity: 0.35; }
+}
 .notice {
   position: fixed;
   z-index: 1;
-  bottom: 12px;
+  bottom: 84px;
   left: 50%;
   width: max-content;
   max-width: calc(100vw - 32px);
@@ -615,7 +633,11 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(140px, auto); }
   .styles, .styles + .callout { grid-column: 1 / -1; }
   .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .notice { bottom: 76px; }
+  /* Above the pull bar of the filters. */
+  .docked { bottom: 72px; }
+  .notice { bottom: 128px; }
+  .library { padding-bottom: 160px; }
+  html:has(.library) { scroll-padding-bottom: 128px; }
   .tools { margin-bottom: 40px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
 }
@@ -623,12 +645,25 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 @media (max-width: 460px) {
   .plans { grid-template-columns: minmax(0, 1fr); }
   .hero-pin { --bar: 82px; }
-  .controls { display: grid; grid-template-columns: 108px 108px; }
-  .pill label { flex: 1; }
-  .pill:first-child { border-radius: 12px 2px 2px 2px; }
-  .pill:nth-child(2) { border-radius: 2px 12px 2px 2px; }
-  .pill:nth-child(3) { border-radius: 2px 2px 2px 12px; }
-  .pill.color { border-radius: 2px 2px 12px 2px; }
+  .controls:not(.docked) { display: grid; grid-template-columns: 108px 108px; }
+  .controls:not(.docked) .pill label { flex: 1; }
+  .controls:not(.docked) .pill:first-child { border-radius: 12px 2px 2px 2px; }
+  .controls:not(.docked) .pill:nth-child(2) { border-radius: 2px 12px 2px 2px; }
+  .controls:not(.docked) .pill:nth-child(3) { border-radius: 2px 2px 2px 12px; }
+  .controls:not(.docked) .pill.color { border-radius: 2px 2px 12px 2px; }
+}
+
+/* The Library's bar needs about 540px for words. */
+@media (max-width: 580px) {
+  .docked { --pad: 6px; }
+  .docked .pill label { width: 32px; padding: 0; color: var(--icon); }
+  .docked label span { display: none; }
+  .docked label svg { display: block; }
+}
+
+/* The narrowest phones have no room for the hex field; the swatch still opens the picker. */
+@media (max-width: 359px) {
+  .docked .color input { display: none; }
 }
 
 /* Change log on small screens: the two columns become tabs, which stand in for their headings. */
