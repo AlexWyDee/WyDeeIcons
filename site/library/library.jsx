@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { StrictMode, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { createRoot } from 'react-dom/client';
 import * as round from 'wydee-icons/round';
 import * as sharp from 'wydee-icons/sharp';
@@ -21,20 +21,6 @@ const watchSmall = (update) => {
   return () => small.removeEventListener('change', update);
 };
 
-function Choice({ label, options, value, onChange }) {
-  return (
-    <fieldset className="choice">
-      <legend className="hidden">{label}</legend>
-      {options.map((option) => (
-        <label key={option}>
-          <input type="radio" name={label} checked={value === option} onChange={() => onChange(option)} />
-          <span>{option[0].toUpperCase() + option.slice(1)}</span>
-        </label>
-      ))}
-    </fieldset>
-  );
-}
-
 function Library() {
   const [query, setQuery] = useState('');
   const [shape, setShape] = useState('round');
@@ -55,6 +41,13 @@ function Library() {
       (!active.length || active.includes(i.category)) &&
       (!q || [i.name, ...i.tags].some((t) => t.toLowerCase().includes(q))));
   }, [query, active, freeOnly]);
+
+  // New results start from the top. The search stays where it is, stuck under the header.
+  const tools = useRef(null);
+  useLayoutEffect(() => {
+    const stuckAt = tools.current.parentElement.offsetTop - parseFloat(getComputedStyle(tools.current).top);
+    if (scrollY > stuckAt) scrollTo(0, stuckAt);
+  }, [shown]);
 
   useEffect(() => {
     if (!isSmall) setSheetOpen(false);
@@ -92,7 +85,7 @@ function Library() {
     <>
       <div inert={isSmall && sheetOpen ? '' : undefined}>
         <h1 className="hidden">Library</h1>
-        <div className="tools">
+        <div className="tools" ref={tools}>
           <input
             type="search"
             aria-label="Search icons"
@@ -100,7 +93,6 @@ function Library() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <Choice label="Access" options={['all', 'free']} value={access} onChange={setAccess} />
         </div>
         {!isSmall && <CategoryChips categories={CATEGORIES} active={active} onChange={setActive} />}
         <p className="hidden" role="status">{message || ((query || active.length > 0 || freeOnly) && `${shown.length} icons found`)}</p>
@@ -135,7 +127,7 @@ function Library() {
             <p className="muted">No icons match “{query}”{active.length > 0 && ' in the selected categories'}.</p>
           </div>
         )}
-        <StyleBar sets={SETS} shape={shape} setShape={setShape} fill={fill} setFill={setFill} color={color} />
+        <StyleBar sets={SETS} access={access} setAccess={setAccess} shape={shape} setShape={setShape} fill={fill} setFill={setFill} color={color} />
       </div>
       <div className="notice" role="status">
         {wanted && <p>{wanted.name} is a Pro icon. <a href="../#plans">See plans</a></p>}

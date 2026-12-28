@@ -7,21 +7,21 @@ const title = (word) => word[0].toUpperCase() + word.slice(1);
 
 function Pill({ label, options, value, onChange, icon }) {
   return (
-    <fieldset className="pill">
+    <fieldset className={icon ? 'pill' : 'pill words'}>
       <legend className="hidden">{label}</legend>
       {options.map((option) => (
         <label key={option} title={title(option)}>
           <input type="radio" name={label} aria-label={title(option)} checked={value === option} onChange={() => onChange(option)} />
           <span aria-hidden="true">{title(option)}</span>
-          {icon(option)}
+          {icon?.(option)}
         </label>
       ))}
     </fieldset>
   );
 }
 
-// The bar at the bottom of the page. Words on larger screens, icons on phones.
-export function StyleBar({ sets, shape, setShape, fill, setFill, color }) {
+// The bar at the bottom of the page. Styles are words on larger screens and icons on smaller ones.
+export function StyleBar({ sets, access, setAccess, shape, setShape, fill, setFill, color }) {
   const form = useRef(null);
 
   useEffect(() => {
@@ -42,7 +42,8 @@ export function StyleBar({ sets, shape, setShape, fill, setFill, color }) {
   }, []);
 
   return (
-    <form className="controls docked" aria-label="Icon style" autoComplete="off" ref={form}>
+    <form className="controls docked" aria-label="Show and style icons" autoComplete="off" ref={form}>
+      <Pill label="Access" options={['all', 'free']} value={access} onChange={setAccess} />
       <Pill
         label="Fill"
         options={['outline', 'solid', 'tonal']}

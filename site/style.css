@@ -446,12 +446,15 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 
 /* Library */
 .library { padding: calc(var(--gap-y) + 64px) var(--gap-x) 128px; }
-/* Keeps the icon you tab to out from under the header and the style bar. */
-html:has(.library) { scroll-padding: calc(var(--gap-y) + 16px) 0 96px; }
-.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; margin-bottom: 24px; }
+/* Always tall enough for the search to stay stuck, even with few results. */
+.library { min-height: calc(100vh + 64px); }
+/* Keeps the icon you tab to out from under the search and the style bar. */
+.library .grid button { scroll-margin: calc(var(--gap-y) + 64px) 0 96px; }
+/* The search sticks under the header. It covers the icons' full width, which is 8px wider each side. */
+.tools { position: sticky; z-index: 1; top: var(--gap-y); margin: 0 -8px 24px; padding: 0 8px; background: #fff; }
 .tools input[type='search'] {
-  flex: 1 1 280px;
-  min-width: 0;
+  display: block;
+  width: 100%;
   padding: 8px 0;
   border: 0;
   border-bottom: 1px solid var(--ink);
@@ -503,6 +506,8 @@ html:has(.library) { scroll-padding: calc(var(--gap-y) + 16px) 0 96px; }
   letter-spacing: 0.01em;
   cursor: pointer;
 }
+a.action { justify-self: start; text-decoration: none; }
+.contact .action { margin-top: 12px; }
 .action:disabled { opacity: 0.5; cursor: default; }
 
 /* Filters on mobile: only the pull bar shows until the sheet is pulled up. */
@@ -637,7 +642,7 @@ html:has(.library) { scroll-padding: calc(var(--gap-y) + 16px) 0 96px; }
   .docked { bottom: 72px; }
   .notice { bottom: 128px; }
   .library { padding-bottom: 160px; }
-  html:has(.library) { scroll-padding-bottom: 128px; }
+  .library .grid button { scroll-margin-bottom: 128px; }
   .tools { margin-bottom: 40px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
 }
@@ -653,17 +658,22 @@ html:has(.library) { scroll-padding: calc(var(--gap-y) + 16px) 0 96px; }
   .controls:not(.docked) .pill.color { border-radius: 2px 2px 12px 2px; }
 }
 
-/* The Library's bar needs about 540px for words. */
-@media (max-width: 580px) {
+/* The Library's bar needs about 660px for words. All and Free have no icons, so they stay words. */
+@media (max-width: 700px) {
   .docked { --pad: 6px; }
-  .docked .pill label { width: 32px; padding: 0; color: var(--icon); }
-  .docked label span { display: none; }
+  .docked .pill:not(.words) label { width: 32px; padding: 0; color: var(--icon); }
+  .docked .pill:not(.words) label span { display: none; }
   .docked label svg { display: block; }
 }
-
-/* The narrowest phones have no room for the hex field; the swatch still opens the picker. */
-@media (max-width: 359px) {
+/* Phones have no room for the hex field; the swatch still opens the picker. */
+@media (max-width: 480px) {
+  .docked { --pad: 4px; }
+  .docked .pill:not(.words) label { width: 30px; }
+  .docked .words label { padding: 0 8px; font-size: 15px; }
   .docked .color input { display: none; }
+}
+@media (max-width: 359px) {
+  .docked .pill:not(.words) label { width: 24px; }
 }
 
 /* Change log on small screens: the two columns become tabs, which stand in for their headings. */
