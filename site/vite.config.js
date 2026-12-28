@@ -22,18 +22,32 @@ const iconCounts = {
   },
 };
 
-// Puts the passcode screen, locked until the code is entered, and the version switch on every page.
-const everyPage = {
-  name: 'every-page',
+// Puts the passcode screen, locked until the code is entered, on every page.
+const passcode = {
+  name: 'passcode',
+  async transformIndexHtml(html) {
+    const gate = await readFile(new URL('./gate.html', import.meta.url), 'utf8');
+    return html.replace('<html', '<html class="locked"').replace(/<body[^>]*>/, (body) => `${body}\n${gate}`);
+  },
+};
+
+// Turns <!-- icons sharp-outline home,camera --> into those icons, drawn in that style. Icons that are
+// only in Figma so far come from changelog/next/ until they are synced.
+const iconRows = {
+  name: 'icon-rows',
   async transformIndexHtml(html) {
     const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
-    const [gate, versions] = await Promise.all([read('./gate.html'), read('./versions.html')]);
-    return html.replace('<html', '<html class="locked"').replace(/<body[^>]*>/, (body) => `${body}\n${gate}${versions}`);
+    const rows = [...html.matchAll(/<!-- icons (\S+) (\S+) -->/g)];
+    for (const [comment, style, slugs] of rows) {
+      const files = slugs.split(',').map((slug) => read(`../icons/${slug}/${style}.svg`).catch(() => read(`./changelog/next/${slug}.svg`)));
+      html = html.replace(comment, (await Promise.all(files)).join(''));
+    }
+    return html;
   },
 };
 
 export default defineConfig({
-  plugins: [iconCounts, everyPage],
+  plugins: [iconCounts, iconRows, passcode],
   root: fileURLToPath(new URL('.', import.meta.url)),
   resolve: {
     alias: {
@@ -48,6 +62,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: fileURLToPath(new URL('./index.html', import.meta.url)),
+        changelog: fileURLToPath(new URL('./changelog/index.html', import.meta.url)),
         license: fileURLToPath(new URL('./license/index.html', import.meta.url)),
         library: fileURLToPath(new URL('./library/index.html', import.meta.url)),
       },

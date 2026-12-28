@@ -20,13 +20,6 @@ const watchSmall = (update) => {
   return () => small.removeEventListener('change', update);
 };
 
-// The switch in versions.html decides which version of the site is showing.
-const watchVersion = (update) => {
-  document.addEventListener('versionchange', update);
-  return () => document.removeEventListener('versionchange', update);
-};
-const isPaidVersion = () => document.documentElement.dataset.version === 'paid';
-
 function Choice({ label, options, value, onChange }) {
   return (
     <fieldset className="choice">
@@ -49,10 +42,9 @@ function Library() {
   const [sheetOpen, setSheetOpen] = useState(false);
   const isSmall = useSyncExternalStore(watchSmall, () => small.matches);
   const [copied, setCopied] = useState(null); // { slug, ok }
-  const paid = useSyncExternalStore(watchVersion, isPaidVersion);
-  const [access, setAccess] = useState('all'); // all or free; only offered in the paid version
+  const [access, setAccess] = useState('all'); // all or free
   const [wanted, setWanted] = useState(null); // the Pro icon that was just clicked
-  const freeOnly = paid && access === 'free';
+  const freeOnly = access === 'free';
 
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -77,7 +69,6 @@ function Library() {
     const timer = setTimeout(() => setWanted(null), 5000);
     return () => clearTimeout(timer);
   }, [wanted]);
-  useEffect(() => setWanted(null), [paid]);
 
   const copy = async (icon, used) => {
     setWanted(null);
@@ -108,7 +99,7 @@ function Library() {
           />
           <Choice label="Shape" options={['sharp', 'soft', 'round']} value={shape} onChange={setShape} />
           <Choice label="Fill" options={['outline', 'solid', 'tonal']} value={fill} onChange={setFill} />
-          {paid && <Choice label="Access" options={['all', 'free']} value={access} onChange={setAccess} />}
+          <Choice label="Access" options={['all', 'free']} value={access} onChange={setAccess} />
         </div>
         {!isSmall && <CategoryChips categories={CATEGORIES} active={active} onChange={setActive} />}
         <p className="hidden" role="status">{message || ((query || active.length > 0 || freeOnly) && `${shown.length} icons found`)}</p>
@@ -116,7 +107,7 @@ function Library() {
           {shown.map((icon) => {
             const Icon = SETS[shape][icon.component];
             const used = icon.fills.includes(fill) ? fill : 'outline';
-            const pro = paid && !FREE.has(icon.slug);
+            const pro = !FREE.has(icon.slug);
             return (
               <button
                 key={icon.slug}

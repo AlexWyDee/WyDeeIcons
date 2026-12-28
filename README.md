@@ -43,6 +43,13 @@ Other props, including `ref`, go to the `<svg>`.
 
 Every icon is a component set whose variants are labelled `Fill=Outline|Solid|Tonal, Style=Sharp|Soft|Round`. The set's description becomes its search tags, and the heading of the frame it sits in becomes its category. An icon with a problem is skipped and keeps its previous version.
 
+## Versions
+
+Every change to the icon library itself gets a new version, one thousandth up from the last: V1.002, then V1.003. Changes to the site alone don't.
+
+1. Add an entry at the top of `site/changelog/index.html`. The Figma and code badges sit on the version each one has reached.
+2. Once the change is in the code, set `version` in `package.json` with `npm version --no-git-tag-version`. npm can't store V1.002 as written, so it becomes `1.0.2`.
+
 ## Site
 
 Every push to `main` tests the library and publishes the site to https://alexwydee.github.io/WyDeeIcons/.
@@ -51,7 +58,7 @@ The home page's large icon grids are drawn by `npm run grids`, from the list in 
 
 Every page asks for a passcode, set in `site/gate.html`, and each browser remembers it once entered. It keeps casual visitors out but is not real security: this repo, including the passcode, is public.
 
-The switch on every page flips between today's site and the paid version being prepared. Both live in the same pages: `site/versions.html` holds the switch, and `site/free-icons.json` lists the icons that would be free. Marking an icon as Pro only changes what the Library shows; its artwork still reaches the browser.
+`site/free-icons.json` lists the free icons; the Library marks the rest as Pro and doesn't copy them. Marking an icon as Pro only changes what the Library shows; its artwork still reaches the browser.
 
 ## License
 
