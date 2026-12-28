@@ -5,21 +5,30 @@ import sandLight from './hero-light.jpg';
 const grids = import.meta.glob('./grids/*.svg', { eager: true, query: '?url', import: 'default' });
 const sands = { dark: sandDark, light: sandLight };
 const DEFAULT_COLOR = '#FFFFFF';
+const RANDOM_COLORS = ['#9B6AC7', '#103290', '#64B345', '#D0CA2E', '#B35100', '#D45757', '#950378', '#000000', '#FFFFFF'];
 
 const controls = document.querySelector('.controls');
-const { shape, fill, swatch, hex, hue } = controls.elements;
+const { size, shape, fill, swatch, hex, hue, randomize } = controls.elements;
 const shade = controls.querySelector('.shade');
 const icons = document.querySelector('.hero-icons');
 const frame = document.querySelector('.hero-frame');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 
-// Shape and fill: one drawing per combination, loaded when first chosen.
+// Size, shape and fill: one drawing per combination, loaded when first chosen.
+// A new size fades out and back in; shape and fill swap straight away.
+const FADE = 150; // matches .hero-icons in style.css
+const gridUrl = () => grids[`./grids/${shape.value}-${fill.value}${size.value === 'large' ? '-large' : ''}.svg`];
 async function showIcons() {
-  const url = grids[`./grids/${shape.value}-${fill.value}.svg`];
+  const url = gridUrl();
   const image = new Image();
   image.src = url;
-  await image.decode().catch(() => {});
-  if (url === grids[`./grids/${shape.value}-${fill.value}.svg`]) icons.style.maskImage = `url("${url}")`;
+  const fade = !still.matches && size.value !== (icons.dataset.size ?? 'small');
+  icons.classList.toggle('fading', fade);
+  await Promise.all([image.decode().catch(() => {}), fade && new Promise((resolve) => setTimeout(resolve, FADE))]);
+  if (url !== gridUrl()) return; // something else was chosen meanwhile
+  icons.style.maskImage = `url("${url}")`;
+  icons.dataset.size = size.value;
+  icons.classList.remove('fading');
 }
 
 // Color: the default keeps the tan sand. Any other goes on white or black, whichever contrasts more.
@@ -153,6 +162,11 @@ hue.addEventListener('input', () => {
   // White, black and gray look the same in every hue, so start from the full color instead.
   const plain = picked.s === 0 || picked.v === 0;
   pick({ h: Number(hue.value), ...(plain && { s: 1, v: 1 }) });
+});
+
+randomize.addEventListener('click', () => {
+  const others = RANDOM_COLORS.filter((option) => option !== color);
+  typeColor(others[Math.floor(Math.random() * others.length)]);
 });
 
 // Accepts "#0560BA", "0560ba" or "#05b".

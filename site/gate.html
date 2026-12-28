@@ -1,0 +1,56 @@
+<div class="gate">
+  <p class="gate-logo">WyDee Icons</p>
+  <form autocomplete="off">
+    <input type="password" name="passcode" inputmode="numeric" maxlength="4" placeholder="Passcode" aria-label="Passcode" aria-describedby="gate-error" autofocus />
+    <p id="gate-error" role="alert"><noscript>Turn on JavaScript to open this site.</noscript></p>
+  </form>
+</div>
+<script>
+  // Inline so it works before the rest of the page has loaded, and an unlocked page never flashes the gate.
+  // This only keeps casual visitors out: the passcode and the site's files are public.
+  {
+    const PASSCODE = '1289';
+    const KEY = 'wydee-icons-passcode';
+    const root = document.documentElement;
+    const gate = document.querySelector('.gate');
+    const form = gate.querySelector('form');
+    const input = form.elements.passcode;
+    const error = gate.querySelector('[role="alert"]');
+
+    // Storage can be blocked, in which case each page asks again.
+    let saved;
+    try { saved = localStorage.getItem(KEY); } catch {}
+
+    const check = () => {
+      if (input.value === PASSCODE) {
+        try { localStorage.setItem(KEY, PASSCODE); } catch {}
+        input.blur();
+        root.classList.remove('locked');
+        gate.classList.add('open');
+        setTimeout(() => gate.remove(), 400);
+        document.dispatchEvent(new Event('unlock'));
+        return;
+      }
+      input.value = '';
+      error.textContent = 'That’s not right. Try again.';
+      form.classList.remove('wrong');
+      void form.offsetWidth; // restarts the shake
+      form.classList.add('wrong');
+    };
+
+    if (saved === PASSCODE) {
+      root.classList.remove('locked');
+      gate.remove();
+    } else {
+      error.textContent = '';
+      input.addEventListener('input', () => {
+        if (input.value.length === 4) check();
+        else if (input.value) error.textContent = '';
+      });
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        check();
+      });
+    }
+  }
+</script>

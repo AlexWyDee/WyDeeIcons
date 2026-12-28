@@ -47,6 +47,10 @@ Every icon is a component set whose variants are labelled `Fill=Outline|Solid|To
 
 Every push to `main` tests the library and publishes the site to https://alexwydee.github.io/WyDeeIcons/.
 
+The home page's large icon grids are drawn by `npm run grids`, from the list in `scripts/hero-grids.mjs`. Run it again if any of those icons change.
+
+Every page asks for a passcode, set in `site/gate.html`, and each browser remembers it once entered. It keeps casual visitors out but is not real security: this repo, including the passcode, is public.
+
 ## License
 
 MIT

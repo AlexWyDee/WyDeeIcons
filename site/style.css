@@ -78,6 +78,65 @@ a { color: inherit; }
 }
 .home .header a { color: transparent; }
 
+/* Passcode screen. The page behind keeps its layout but can't be seen, focused or scrolled. */
+.locked { overflow: hidden; }
+.locked body > :not(.gate) { visibility: hidden; }
+.gate {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  transition: opacity 0.35s ease-in;
+}
+.gate.open { opacity: 0; pointer-events: none; }
+/* Sits exactly where the header's logo is, so it stays put when the screen fades. */
+.gate-logo {
+  position: absolute;
+  top: 0;
+  left: 24px;
+  color: var(--header-ink);
+  font-size: 24px;
+  line-height: var(--gap-y);
+  letter-spacing: 0;
+}
+.gate form { position: relative; width: 200px; }
+.gate input {
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 24px;
+  text-align: center;
+  appearance: none;
+}
+.gate input:not(:placeholder-shown) { letter-spacing: 0.3em; text-indent: 0.3em; }
+.gate input:focus { outline: 0; box-shadow: 0 1px var(--ink); }
+.gate input::placeholder { color: var(--muted); opacity: 1; }
+.gate [role='alert'] {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  width: max-content;
+  color: var(--muted);
+  font-size: 16px;
+  translate: -50% 0;
+}
+.wrong input { animation: shake 0.35s; }
+@keyframes shake {
+  25% { translate: -6px 0; }
+  50% { translate: 5px 0; }
+  75% { translate: -3px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wrong input { animation: none; }
+}
+
 /* Page changes: content fades in on arrival (Home has its wipe instead) and out on leaving. */
 main { transition: opacity 0.35s ease-in; }
 body:not(.home) main { animation: fade-in 0.5s ease-out; }
@@ -123,25 +182,30 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   object-fit: cover;
   transform: scale(var(--image-scale, 1));
 }
-/* Icons sit on a 36px grid. Smaller screens show fewer whole columns and rows, never a cut icon. */
+/* Icons sit on a grid, one every --pitch. Smaller screens show fewer whole columns and rows, never a
+   cut icon, and always leave room for the controls. */
 .hero-icons {
+  --pitch: 36px;
+  --between: 18px;
+  --full: 1100px;
   position: absolute;
   inset: 0;
   margin: auto;
-  width: min(1100px, round(down, 100vw - 2 * var(--gap-x) - 2 * var(--icons-gap, 64px) + 18px, 36px) - 18px);
-  height: min(342px, round(down, 100svh - 2 * var(--gap-y) - 64px + 18px, 36px) - 18px);
+  width: min(var(--full), round(down, 100vw - 2 * var(--gap-x) - 2 * var(--icons-gap, 64px) + var(--between), var(--pitch)) - var(--between));
+  height: min(342px, round(down, 100svh - 2 * (var(--gap-y) + var(--bar, 40px) + 24px) + var(--between), var(--pitch)) - var(--between));
   background: var(--icon-color, #fff);
   mask: url('./grids/sharp-outline.svg') 0 0 no-repeat;
+  transition: opacity 0.15s;
 }
+.hero-icons.fading { opacity: 0; }
+.hero-icons[data-size='large'] { --pitch: 72px; --between: 36px; --full: 1116px; max-height: 324px; }
 
-/* Icon controls. The blur only works if nothing between a pill and the image has its own opacity
-   or filter, so each pill fades and casts its shadow by itself. */
+/* Icon controls */
 .controls {
-  --pill: #ffffff80;
-  --pill-line: transparent;
-  --active: #fff;
+  --pill: #fff;
+  --pill-line: #0000001a;
+  --active: #0000000d;
   --icon: #363738;
-  --idle: var(--icon);
   --field: #00000014;
   --field-ink: #505050;
   position: absolute;
@@ -151,32 +215,31 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   gap: 2px;
   translate: -50% 0;
 }
-[data-sand='light'] .controls { --pill-line: #0000001a; }
 [data-sand='dark'] .controls {
-  --pill: #00000080;
-  --pill-line: #ffffff26;
-  --active: #262626;
+  --pill: #1c1c1c;
+  --pill-line: #ffffff1a;
+  --active: #ffffff1a;
   --icon: #dcdcdc;
-  --idle: #6c6c6c;
   --field: #ffffff14;
-  --field-ink: #878787;
+  --field-ink: #a0a0a0;
 }
 .pill {
   display: flex;
   gap: 2px;
-  height: 36px;
+  height: 40px;
   min-width: 0;
   margin: 0;
-  padding: 2px;
+  padding: 4px;
   border: 0;
-  border-radius: 12px;
-  background: linear-gradient(#0000000d, #0000000d) var(--pill);
-  box-shadow: inset 0 0 0 0.5px var(--pill-line), 0 3px 6px #00000014;
-  backdrop-filter: blur(6px);
+  border-radius: 2px;
+  background: var(--pill);
+  box-shadow: inset 0 0 0 0.5px var(--pill-line);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s, background-color 0.4s;
 }
+.pill:first-child { border-radius: 12px 2px 2px 12px; }
+.pill.color { border-radius: 2px 12px 12px 2px; }
 .controls:is(.awake, .picking, :has(:focus-visible)) .pill { opacity: 1; pointer-events: auto; }
 @media (hover: none) {
   .pill { opacity: 1; pointer-events: auto; }
@@ -185,25 +248,26 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   position: relative;
   display: grid;
   place-items: center;
-  width: 44px;
+  width: 32px;
   height: 32px;
-  border-radius: 10px;
-  color: var(--idle);
+  border-radius: 8px;
+  color: var(--icon);
   cursor: pointer;
 }
-.pill label:is(:hover, :has(:checked)) { color: var(--icon); }
-.pill label:hover { background: var(--field); }
-.pill label:has(:checked) { background: var(--active); box-shadow: 0 0 2px #00000008, 0 1px 0.5px #00000014; }
-.pill label:has(:focus-visible) { outline: 2px solid var(--icon); }
+.pill label svg { opacity: 0.4; transition: opacity 0.2s; }
+.pill label:hover svg { opacity: 0.7; }
+.pill label:has(:checked) { background: var(--active); }
+.pill label:has(:is(:checked, :focus-visible)) svg { opacity: 1; }
+.pill label:has(:focus-visible) { outline: 2px solid var(--icon); outline-offset: -2px; }
 .pill input[type='radio'] { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: inherit; }
-.color { align-items: center; padding: 0 5.5px; }
-.color button, .color input { height: 25px; margin: 0; border: 0; border-radius: 6px; }
+.color { align-items: center; gap: 4px; padding: 8px; }
+.color button, .color input { height: 24px; margin: 0; border: 0; border-radius: 6px; }
 .color :focus-visible { outline: 1px solid var(--icon); outline-offset: 0; }
 .color button {
-  width: 25px;
+  width: 24px;
   padding: 0;
   background: var(--color, #fff);
-  box-shadow: inset 0 0 0 1px #ffffff1a, 0 0 0 0.5px #0000001a;
+  box-shadow: inset 0 0 0 1px var(--pill-line);
   cursor: pointer;
 }
 .color input[type='text'] {
@@ -222,11 +286,10 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   display: grid;
   gap: 10px;
   width: 208px;
-  padding: 8px 8px 12px;
-  border-radius: 16px;
-  background: linear-gradient(#0000000d, #0000000d) var(--pill);
-  box-shadow: inset 0 0 0 0.5px var(--pill-line), 0 3px 6px #00000014;
-  backdrop-filter: blur(12px);
+  padding: 8px;
+  border-radius: 12px;
+  background: var(--pill);
+  box-shadow: inset 0 0 0 0.5px var(--pill-line);
   opacity: 0;
   visibility: hidden;
   translate: 0 4px;
@@ -285,6 +348,20 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   background: hsl(var(--hue, 0) 100% 50%);
   box-shadow: 0 0 0 0.5px #00000040, 0 1px 3px #00000040;
 }
+.picker button {
+  height: 28px;
+  margin-top: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: var(--active);
+  color: var(--icon);
+  font: 400 13px/1.6 'Geist Web', system-ui, sans-serif;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.picker button:hover { background: var(--field); }
 .picker :focus-visible { outline: 2px solid var(--icon); outline-offset: 2px; }
 .content { display: grid; gap: 120px; padding: 64px var(--gap-x); }
 .content.below-header { padding-top: calc(var(--gap-y) + 64px); }
@@ -452,13 +529,23 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 @media (max-width: 700px) {
   :root { --gap-x: 24px; --icons-gap: 24px; }
   .bar { padding: 0 16px; }
-  .logo { font-size: 20px; }
+  .logo, .gate-logo { font-size: 20px; }
+  .gate-logo { left: 16px; }
   .header nav { gap: 0; margin-right: -8px; }
   .header nav a { font-size: 16px; }
-  .pill label { width: 34px; }
   .content { gap: 80px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(140px, auto); }
   .styles, .styles + .callout { grid-column: 1 / -1; }
   .tools { margin-bottom: 40px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+}
+/* Phones: the controls stack two by two. */
+@media (max-width: 460px) {
+  .hero-pin { --bar: 82px; }
+  .controls { display: grid; grid-template-columns: 108px 108px; }
+  .pill label { flex: 1; }
+  .pill:first-child { border-radius: 12px 2px 2px 2px; }
+  .pill:nth-child(2) { border-radius: 2px 12px 2px 2px; }
+  .pill:nth-child(3) { border-radius: 2px 2px 2px 12px; }
+  .pill.color { border-radius: 2px 2px 12px 2px; }
 }

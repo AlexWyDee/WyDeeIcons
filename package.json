@@ -48,6 +48,7 @@
     "generate": "node scripts/generate.mjs",
     "build": "npm run generate && rm -rf dist && tsc && cp src/generated/icons.json dist/generated/",
     "test": "npm run build && node --test && tsc -p test",
+    "grids": "node scripts/hero-grids.mjs",
     "site": "npm run build && vite --config site/vite.config.js",
     "site:build": "npm run build && vite build --config site/vite.config.js",
     "prepublishOnly": "npm test"

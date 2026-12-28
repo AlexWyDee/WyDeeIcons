@@ -17,8 +17,17 @@ const iconCounts = {
   },
 };
 
+// Puts the passcode screen at the top of every page, locked until the code is entered.
+const passcodeGate = {
+  name: 'passcode-gate',
+  async transformIndexHtml(html) {
+    const gate = await readFile(new URL('./gate.html', import.meta.url), 'utf8');
+    return html.replace('<html', '<html class="locked"').replace(/<body[^>]*>/, (body) => `${body}\n${gate}`);
+  },
+};
+
 export default defineConfig({
-  plugins: [iconCounts],
+  plugins: [iconCounts, passcodeGate],
   root: fileURLToPath(new URL('.', import.meta.url)),
   resolve: {
     alias: {

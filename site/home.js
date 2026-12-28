@@ -46,6 +46,11 @@ addEventListener('resize', queue);
 still.addEventListener('change', queue);
 update();
 
-// Wipe the image in once it has loaded, so the wipe never reveals a half-drawn picture.
+// Wipe the image in once it has loaded, so the wipe never reveals a half-drawn picture,
+// and once the passcode screen is out of the way.
 const reveal = () => document.body.classList.add('ready');
-image.decode().then(reveal, reveal);
+const unlocked = new Promise((resolve) => {
+  if (!document.documentElement.classList.contains('locked')) resolve();
+  else document.addEventListener('unlock', resolve, { once: true });
+});
+Promise.allSettled([image.decode(), unlocked]).then(reveal);
