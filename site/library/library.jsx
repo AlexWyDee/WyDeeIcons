@@ -21,6 +21,18 @@ const watchSmall = (update) => {
   return () => small.removeEventListener('change', update);
 };
 
+// The icon as it looks on the page, at its normal size. An unpicked color stays `currentColor`, so the
+// SVG takes the color of the text around it.
+function svgCode(drawn, color) {
+  const svg = drawn.cloneNode(true);
+  const [, , width, height] = svg.getAttribute('viewBox').split(' ');
+  svg.setAttribute('width', width);
+  svg.setAttribute('height', height);
+  if (color !== INK) svg.setAttribute('fill', color);
+  svg.removeAttribute('aria-hidden');
+  return new XMLSerializer().serializeToString(svg);
+}
+
 function Library() {
   const [query, setQuery] = useState('');
   const [shape, setShape] = useState('round');
@@ -65,11 +77,9 @@ function Library() {
     return () => clearTimeout(timer);
   }, [wanted]);
 
-  const copy = async (icon, used) => {
+  const copy = async (icon, button) => {
     setWanted(null);
-    const attr = used === 'outline' ? '' : ` fill="${used}"`;
-    const tint = color.current === INK ? '' : ` color="${color.current}"`;
-    const code = `import { ${icon.component} } from 'wydee-icons/${shape}';\n\n<${icon.component}${attr}${tint} />`;
+    const code = svgCode(button.querySelector('svg'), color.current);
     let ok = true;
     try {
       await navigator.clipboard.writeText(code);
@@ -79,7 +89,7 @@ function Library() {
     setCopied({ slug: icon.slug, ok });
   };
 
-  const message = copied && (copied.ok ? 'Code copied' : 'Couldn’t copy');
+  const message = copied && (copied.ok ? 'SVG copied' : 'Couldn’t copy');
 
   return (
     <>
@@ -105,8 +115,8 @@ function Library() {
               <button
                 key={icon.slug}
                 type="button"
-                title={pro ? 'Pro icon' : 'Copy code'}
-                onClick={() => (pro ? setWanted(icon) : copy(icon, used))}
+                title={pro ? 'Pro icon' : 'Copy SVG'}
+                onClick={(event) => (pro ? setWanted(icon) : copy(icon, event.currentTarget))}
               >
                 <Icon size={32} fill={used} />
                 <span className="name">{copied?.slug === icon.slug ? message : icon.name}</span>
