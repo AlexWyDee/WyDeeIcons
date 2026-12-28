@@ -1,0 +1,29 @@
+<fieldset class="versions">
+  <legend class="hidden">Site version</legend>
+  <label><input type="radio" name="version" value="current" checked /><span>Current</span></label>
+  <label><input type="radio" name="version" value="paid" /><span>Paid</span></label>
+</fieldset>
+<script>
+  // Flips the site between today's version and the paid one. Parts that belong to only one version are
+  // marked .only-current or .only-paid. Inline and first on the page, so the other version never flashes.
+  {
+    const KEY = 'wydee-icons-version';
+    const root = document.documentElement;
+    const radios = document.querySelectorAll('.versions input');
+    let saved;
+    try { saved = localStorage.getItem(KEY); } catch {}
+
+    const show = (version) => {
+      root.dataset.version = version;
+      for (const radio of radios) radio.checked = radio.value === version;
+    };
+    show(saved === 'paid' ? 'paid' : 'current');
+    for (const radio of radios) {
+      radio.addEventListener('change', () => {
+        show(radio.value);
+        try { localStorage.setItem(KEY, radio.value); } catch {}
+        document.dispatchEvent(new Event('versionchange'));
+      });
+    }
+  }
+</script>

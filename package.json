@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "description": "React icon library with sharp, soft and round shapes in outline, solid and tonal fills",
   "author": "AlexWyDee",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
   "repository": {
     "type": "git",
     "url": "https://github.com/AlexWyDee/WyDeeIcons.git"

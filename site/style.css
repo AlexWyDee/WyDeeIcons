@@ -137,6 +137,36 @@ a { color: inherit; }
   .wrong input { animation: none; }
 }
 
+/* Version switch: flips between today's site and the paid one. */
+:root[data-version='paid'] .only-current, :root:not([data-version='paid']) .only-paid { display: none; }
+.versions {
+  position: fixed;
+  z-index: 1;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 2px;
+  height: 40px;
+  margin: 0;
+  padding: 4px;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.5px #0000001a;
+  font: 400 13px/32px 'Geist Web', system-ui, sans-serif;
+  letter-spacing: 0;
+}
+.versions label { position: relative; padding: 0 10px; border-radius: 8px; color: #363738; cursor: pointer; }
+.versions label:has(:checked) { background: #0000000d; }
+.versions label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: -2px; }
+.versions span { opacity: 0.6; }
+.versions :checked + span, .versions label:hover span { opacity: 1; }
+.versions input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: inherit; }
+/* Where it would run into the icon controls or the filter sheet, it sits under the header instead. */
+@media (max-width: 900px) {
+  .versions { position: absolute; top: calc(var(--gap-y) + 8px); bottom: auto; }
+}
+
 /* Page changes: content fades in on arrival (Home has its wipe instead) and out on leaving. */
 main { transition: opacity 0.35s ease-in; }
 body:not(.home) main { animation: fade-in 0.5s ease-out; }
@@ -385,6 +415,17 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 .styles dd { white-space: pre-wrap; }
 .start { min-height: 120px; }
 
+/* Plans and license terms */
+#plans { scroll-margin-top: calc(var(--gap-y) + 32px); }
+.plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 12px 0; padding: 0; list-style: none; }
+.plan { flex-direction: column; padding: 16px; }
+.plan h3 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.plan .number { margin: 12px 0 0; }
+.plan small { font-size: 14px; line-height: 1; }
+.plan ul { flex: 1; margin: 16px 0 24px; padding: 12px 0 0; border-top: 1px solid var(--line); list-style: none; }
+.terms { display: grid; gap: 8px; margin: 0; padding-left: 20px; }
+.terms strong { font-weight: 600; }
+
 /* Library */
 .library { padding: calc(var(--gap-y) + 64px) var(--gap-x) 96px; }
 .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; margin-bottom: 24px; }
@@ -428,6 +469,21 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 .chips button[aria-pressed='true'] { background: var(--ink); color: #fff; }
 .chips .more { background: none; color: var(--ink); }
 .chips .more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Nothing found */
+.empty { display: grid; justify-items: start; gap: 20px; max-width: 480px; }
+.action {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+}
+.action:disabled { opacity: 0.5; cursor: default; }
 
 /* Filters on mobile: only the pull bar shows until the sheet is pulled up. */
 .sheet {
@@ -525,6 +581,18 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
 .grid button:hover { background: var(--surface); }
 .grid button:focus-visible { outline-offset: -2px; }
 .grid .name { margin-top: 20px; }
+.grid button:has(.pro) { position: relative; }
+.pro { position: absolute; top: 8px; right: 10px; color: var(--muted); font-size: 11px; }
+.notice {
+  position: fixed;
+  z-index: 1;
+  bottom: 12px;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  translate: -50% 0;
+}
+.notice p { padding: 9px 16px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 15px; animation: fade-in 0.2s; }
 
 @media (max-width: 700px) {
   :root { --gap-x: 24px; --icons-gap: 24px; }
@@ -536,11 +604,14 @@ body:not(.home) main { animation: fade-in 0.5s ease-out; }
   .content { gap: 80px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(140px, auto); }
   .styles, .styles + .callout { grid-column: 1 / -1; }
+  .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .notice { bottom: 76px; }
   .tools { margin-bottom: 40px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
 }
 /* Phones: the controls stack two by two. */
 @media (max-width: 460px) {
+  .plans { grid-template-columns: minmax(0, 1fr); }
   .hero-pin { --bar: 82px; }
   .controls { display: grid; grid-template-columns: 108px 108px; }
   .pill label { flex: 1; }

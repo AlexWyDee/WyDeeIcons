@@ -51,6 +51,8 @@ The home page's large icon grids are drawn by `npm run grids`, from the list in 
 
 Every page asks for a passcode, set in `site/gate.html`, and each browser remembers it once entered. It keeps casual visitors out but is not real security: this repo, including the passcode, is public.
 
+The switch on every page flips between today's site and the paid version being prepared. Both live in the same pages: `site/versions.html` holds the switch, and `site/free-icons.json` lists the icons that would be free. Marking an icon as Pro only changes what the Library shows; its artwork still reaches the browser.
+
 ## License
 
-MIT
+All rights reserved. See [LICENSE](LICENSE).

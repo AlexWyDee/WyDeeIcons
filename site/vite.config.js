@@ -10,24 +10,30 @@ const iconCounts = {
   name: 'icon-counts',
   async transformIndexHtml(html) {
     if (!html.includes('%PICTOGRAMS%')) return html;
-    const icons = JSON.parse(await readFile(new URL('../dist/generated/icons.json', import.meta.url), 'utf8'));
+    const read = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+    const icons = await read('../dist/generated/icons.json');
+    const free = await read('./free-icons.json');
+    const slugs = new Set(icons.map((icon) => icon.slug));
+    const unknown = free.filter((slug) => !slugs.has(slug));
+    if (unknown.length) throw new Error(`free-icons.json lists icons that don't exist: ${unknown.join(', ')}`);
     const variants = icons.reduce((sum, icon) => sum + icon.fills.length * 3, 0);
     const categories = new Set(icons.map((icon) => icon.category)).size;
-    return html.replace('%PICTOGRAMS%', icons.length).replace('%VARIANTS%', variants).replace('%CATEGORIES%', categories);
+    return html.replaceAll('%PICTOGRAMS%', icons.length).replaceAll('%FREE%', free.length).replace('%VARIANTS%', variants).replace('%CATEGORIES%', categories);
   },
 };
 
-// Puts the passcode screen at the top of every page, locked until the code is entered.
-const passcodeGate = {
-  name: 'passcode-gate',
+// Puts the passcode screen, locked until the code is entered, and the version switch on every page.
+const everyPage = {
+  name: 'every-page',
   async transformIndexHtml(html) {
-    const gate = await readFile(new URL('./gate.html', import.meta.url), 'utf8');
-    return html.replace('<html', '<html class="locked"').replace(/<body[^>]*>/, (body) => `${body}\n${gate}`);
+    const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
+    const [gate, versions] = await Promise.all([read('./gate.html'), read('./versions.html')]);
+    return html.replace('<html', '<html class="locked"').replace(/<body[^>]*>/, (body) => `${body}\n${gate}${versions}`);
   },
 };
 
 export default defineConfig({
-  plugins: [iconCounts, passcodeGate],
+  plugins: [iconCounts, everyPage],
   root: fileURLToPath(new URL('.', import.meta.url)),
   resolve: {
     alias: {
